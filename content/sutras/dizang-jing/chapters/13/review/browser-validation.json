@@ -1,0 +1,30 @@
+{
+  "status": "通过",
+  "number": 13,
+  "coverage": {
+    "chapter": 13,
+    "segments": 47,
+    "status": "通过"
+  },
+  "checks": [
+    "目录十三品平级入口，第十至十三品均可实际切换逐句场景",
+    "二百三十二屏原文与白话逐屏一致，角色消息框及叙述隐藏正确",
+    "各品读毕状态和下一品入口正确",
+    "地藏、坚牢、观音、虚空藏和佛陀消息框、原句及指定镜头一致",
+    "前后句、键盘推进、自由移动与回到讲述、繁简切换可用",
+    "手机关键角色与长经句无横向溢出，中文消息框可见",
+    "指定品句网址、刷新恢复、无参数恢复上次品目与经句正确"
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "environment": "本机谷歌浏览器，开发热更新消息在本次测试中屏蔽",
+  "screenshots": [
+    "work/screenshots/chapters-10-13/第十三品-虚空藏请问.png",
+    "work/screenshots/chapters-10-13/第十三品-地藏受嘱.png",
+    "work/screenshots/chapters-10-13/第十三品-佛陀付嘱.png",
+    "work/screenshots/chapters-10-13/第十三品-长经句.png",
+    "work/screenshots/chapters-10-13/第十三品-长经句手机.png"
+  ],
+  "actualVisualReview": true,
+  "combinedReport": "work/chapters-10-13-browser-report.json"
+}

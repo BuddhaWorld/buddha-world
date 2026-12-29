@@ -1,0 +1,1150 @@
+{
+  "version": 2,
+  "scope": "仅配音输入，不修改经文；佛菩萨完整名号按最长词组定位，保护发音并缩短内部过长空白",
+  "sourceUrl": "https://fodizi.net/fojing/23/7169.html",
+  "sourceImageCount": 83,
+  "rules": [
+    {
+      "from": "阿弥陀佛",
+      "to": "啊弥陀佛",
+      "tone": "啊弥陀佛/(a1)(mi2)(tuo2)(fo2)",
+      "source": "2026-12-10 用户指定阿弥陀佛的阿读 ā，不读 ē；仅修改合成输入"
+    },
+    {
+      "from": "忉利",
+      "to": "刀利",
+      "source": "用户指定同音字；忉读 dāo"
+    },
+    {
+      "from": "万行",
+      "to": "万横",
+      "tone": "万横/(wan4)(heng4)",
+      "source": "用户指定 hèng 四声"
+    },
+    {
+      "from": "向者",
+      "to": "像者",
+      "tone": "像者/(xiang4)(zhe3)",
+      "source": "佛弟子网注音图 page-2-069.jpg：xiàng zhě；用户指出旧音频误读为降"
+    },
+    {
+      "from": "重白",
+      "to": "崇白",
+      "tone": "崇白/(chong2)(bai2)",
+      "source": "2026-12-13 用户纠正重白菩萨的重读 chóng 二声，意为再次禀告；同时覆盖重白地藏菩萨，仅替换配音输入"
+    },
+    {
+      "from": "汝知数不",
+      "to": "汝知数否",
+      "tone": "汝知数否/(ru3)(zhi1)(shu4)(fou3)",
+      "source": "用户指定句末不读否 fǒu；只处理这个疑问词组"
+    },
+    {
+      "from": "是事实不？",
+      "to": "是事实否？",
+      "tone": "是事实否/(shi4)(shi4)(shi2)(fou3)",
+      "source": "佛弟子网注音图 page-0-013.jpg：shì shì shí fǒu；第一品圣女问无毒鬼王"
+    },
+    {
+      "from": "及解脱不？",
+      "to": "及解脱否？",
+      "tone": "及解脱否/(ji2)(jie3)(tuo1)(fou3)",
+      "source": "佛弟子网注音图 page-1-045.jpg：jí jiě tuō fǒu；第七品大辩长者问地藏"
+    },
+    {
+      "from": "知苦乐法",
+      "to": "知苦药法",
+      "tone": "知苦药法/(zhi1)(ku3)(yao4)(fa3)",
+      "source": "佛弟子网注音图 page-0-008.jpg：zhī kǔ yào fǎ；只按完整词组替换"
+    },
+    {
+      "from": "愿乐欲闻",
+      "to": "愿药欲闻",
+      "tone": "愿药欲闻/(yuan4)(yao4)(yu4)(wen2)",
+      "source": "佛弟子网注音图 page-0-024、page-1-038、page-2-063、page-2-069.jpg：yuàn yào yù wén"
+    },
+    {
+      "from": "伎乐",
+      "to": "技月",
+      "tone": "技月/(ji4)(yue4)",
+      "source": "佛弟子网注音图 page-1-039.jpg：jì yuè"
+    },
+    {
+      "from": "歌乐",
+      "to": "歌月",
+      "tone": "歌月/(ge1)(yue4)",
+      "source": "佛弟子网注音图 page-1-050.jpg：gē yuè；同一句的安乐仍读 lè"
+    },
+    {
+      "from": "阿僧祇",
+      "to": "阿僧奇",
+      "source": "佛弟子网注音图 page-0-011.jpg：ā sēng qí"
+    },
+    {
+      "from": "耨",
+      "to": "耨",
+      "source": "佛弟子网注音图 page-0-015.jpg：nòu",
+      "tone": "耨/(nou4)"
+    },
+    {
+      "from": "藐",
+      "to": "渺",
+      "source": "佛弟子网注音图 page-2-068.jpg：miǎo"
+    },
+    {
+      "from": "渧",
+      "to": "滴",
+      "source": "佛弟子网注音图 page-0-016.jpg：dī"
+    },
+    {
+      "from": "噉",
+      "to": "淡",
+      "source": "佛弟子网注音图 page-0-009.jpg：dàn"
+    },
+    {
+      "from": "愍",
+      "to": "敏",
+      "source": "佛弟子网注音图 page-0-012.jpg：mǐn"
+    },
+    {
+      "from": "攫",
+      "to": "决",
+      "source": "佛弟子网注音图 page-0-013.jpg：jué"
+    },
+    {
+      "from": "斫",
+      "to": "卓",
+      "source": "佛弟子网注音图 page-0-025.jpg：zhuó"
+    },
+    {
+      "from": "畋",
+      "to": "田",
+      "source": "佛弟子网注音图 page-0-025.jpg：tián"
+    },
+    {
+      "from": "瞋",
+      "to": "嗔",
+      "source": "佛弟子网注音图 page-1-036.jpg：chēn"
+    },
+    {
+      "from": "缯",
+      "to": "增",
+      "source": "佛弟子网注音图 page-1-039.jpg：zēng"
+    },
+    {
+      "from": "幢幡",
+      "to": "床帆",
+      "source": "佛弟子网注音图 page-1-039.jpg：chuáng fān"
+    },
+    {
+      "from": "幢旛",
+      "to": "床帆",
+      "source": "佛弟子网注音图 page-1-039.jpg：chuáng fān"
+    },
+    {
+      "from": "旛",
+      "to": "帆",
+      "source": "佛弟子网注音图 同字幡 fān"
+    },
+    {
+      "from": "尫",
+      "to": "汪",
+      "source": "佛弟子网注音图 page-1-040.jpg：尪 wāng；尫为同字"
+    },
+    {
+      "from": "尪",
+      "to": "汪",
+      "source": "佛弟子网注音图 page-1-040.jpg：wāng"
+    },
+    {
+      "from": "瘵",
+      "to": "债",
+      "source": "佛弟子网注音图 page-1-040.jpg：zhài"
+    },
+    {
+      "from": "魇",
+      "to": "眼",
+      "source": "佛弟子网注音图 page-1-040.jpg：yǎn"
+    },
+    {
+      "from": "蝮",
+      "to": "富",
+      "source": "佛弟子网注音图 page-1-048.jpg：fù"
+    },
+    {
+      "from": "癃",
+      "to": "龙",
+      "source": "佛弟子网注音图 page-2-063.jpg：lóng"
+    },
+    {
+      "from": "瘖",
+      "to": "音",
+      "source": "佛弟子网注音图 page-2-063.jpg：同字喑 yīn"
+    },
+    {
+      "from": "痖",
+      "to": "哑",
+      "source": "佛弟子网注音图 page-2-063.jpg：同字哑 yǎ"
+    },
+    {
+      "from": "伽蓝",
+      "to": "茄蓝",
+      "source": "佛弟子网注音图 page-0-017.jpg：qié lán",
+      "tone": "茄蓝/(qie2)(lan2)"
+    },
+    {
+      "from": "恣",
+      "to": "字",
+      "source": "佛弟子网注音图 page-0-017.jpg：zì"
+    },
+    {
+      "from": "辄",
+      "to": "哲",
+      "source": "佛弟子网注音图 page-1-039.jpg：zhé"
+    },
+    {
+      "from": "偈",
+      "to": "记",
+      "source": "佛弟子网注音图 page-0-004.jpg：jì"
+    },
+    {
+      "from": "娑",
+      "to": "缩",
+      "source": "佛弟子网注音图 page-0-003.jpg：suō"
+    },
+    {
+      "from": "摩诃",
+      "to": "摩喝",
+      "source": "佛弟子网注音图 page-0-002.jpg：mó hē",
+      "tone": "摩喝/(mo2)(he1)"
+    },
+    {
+      "from": "稣",
+      "to": "苏",
+      "source": "佛弟子网注音图 page-0-012.jpg：方苏；异体字"
+    },
+    {
+      "from": "麁",
+      "to": "粗",
+      "source": "佛弟子网注音图 page-0-019.jpg：粗说；异体字"
+    },
+    {
+      "from": "隣",
+      "to": "邻",
+      "source": "佛弟子网注音图 page-0-021.jpg：邻国；异体字"
+    },
+    {
+      "from": "彊",
+      "to": "强",
+      "source": "佛弟子网注音图 page-0-015.jpg：刚强；异体字"
+    },
+    {
+      "from": "鬪",
+      "to": "斗",
+      "source": "佛弟子网注音图 page-0-025.jpg：斗诤；异体字"
+    },
+    {
+      "from": "婬",
+      "to": "淫",
+      "source": "佛弟子网注音图 page-0-017.jpg：淫欲；异体字"
+    },
+    {
+      "from": "辠",
+      "to": "罪",
+      "source": "佛弟子网注音图 罪的古字"
+    },
+    {
+      "from": "恚",
+      "to": "会",
+      "source": "page-0-025.jpg：huì"
+    },
+    {
+      "from": "悭",
+      "to": "千",
+      "source": "page-0-025.jpg：qiān"
+    },
+    {
+      "from": "悋",
+      "to": "吝",
+      "source": "page-0-025.jpg：lìn"
+    },
+    {
+      "from": "诤",
+      "to": "争",
+      "source": "page-0-025.jpg：按用户指定注音图 zhēng"
+    },
+    {
+      "from": "蚖",
+      "to": "顽",
+      "source": "page-1-048.jpg：按用户指定注音图 wán"
+    },
+    {
+      "from": "咄",
+      "to": "多",
+      "source": "page-1-048.jpg：duō"
+    },
+    {
+      "from": "忤",
+      "to": "五",
+      "source": "page-2-072.jpg：wǔ"
+    },
+    {
+      "from": "傥",
+      "to": "倘",
+      "source": "page-0-012.jpg：tǎng"
+    },
+    {
+      "from": "戟",
+      "to": "几",
+      "source": "page-0-018.jpg：jǐ"
+    },
+    {
+      "from": "碓",
+      "to": "对",
+      "source": "page-0-019.jpg：duì"
+    },
+    {
+      "from": "剉",
+      "to": "挫",
+      "source": "page-0-019.jpg：cuò"
+    },
+    {
+      "from": "镬",
+      "to": "或",
+      "source": "page-1-037.jpg：huò"
+    },
+    {
+      "from": "啗",
+      "to": "淡",
+      "source": "同字噉 dàn"
+    },
+    {
+      "from": "醯",
+      "to": "西",
+      "source": "page-0-009.jpg：xī"
+    },
+    {
+      "from": "稼",
+      "to": "架",
+      "source": "page-0-009.jpg：jià"
+    },
+    {
+      "from": "羗",
+      "to": "羌",
+      "source": "异体字 qiāng"
+    },
+    {
+      "from": "鼈",
+      "to": "鳖",
+      "source": "异体字 biē"
+    },
+    {
+      "from": "氷",
+      "to": "冰",
+      "source": "异体字 bīng"
+    },
+    {
+      "from": "勅",
+      "to": "敕",
+      "source": "异体字 chì"
+    },
+    {
+      "from": "惛",
+      "to": "昏",
+      "source": "异体字 hūn"
+    },
+    {
+      "from": "槃",
+      "to": "盘",
+      "source": "涅槃 pán"
+    },
+    {
+      "from": "𨪏鏫",
+      "to": "吉梨",
+      "source": "page-1-037.jpg：jí lí"
+    },
+    {
+      "from": "𫓧",
+      "to": "斧",
+      "source": "page-1-036.jpg：同字鈇 fǔ"
+    },
+    {
+      "from": "羼提",
+      "to": "颤提",
+      "source": "page-0-008.jpg：chàn tí",
+      "tone": "颤提/(chan4)(ti2)"
+    },
+    {
+      "from": "毘",
+      "to": "皮",
+      "source": "page-0-008.jpg：pí"
+    },
+    {
+      "from": "般若",
+      "to": "波惹",
+      "source": "page-0-008.jpg：bō rě",
+      "tone": "波惹/(bo1)(re3)"
+    },
+    {
+      "from": "梵",
+      "to": "饭",
+      "source": "page-0-009.jpg：fàn"
+    },
+    {
+      "from": "谛",
+      "to": "地",
+      "source": "page-0-020.jpg：dì"
+    },
+    {
+      "from": "婢",
+      "to": "必",
+      "source": "page-0-022.jpg：bì"
+    },
+    {
+      "from": "迦",
+      "to": "加",
+      "source": "page-0-007.jpg：jiā"
+    },
+    {
+      "from": "姊",
+      "to": "紫",
+      "source": "page-2-070.jpg：zǐ"
+    },
+    {
+      "from": "镂",
+      "to": "漏",
+      "source": "page-0-010.jpg：lòu"
+    },
+    {
+      "from": "诳",
+      "to": "狂",
+      "source": "page-0-017.jpg：kuáng"
+    },
+    {
+      "from": "哽咽",
+      "to": "梗业",
+      "source": "page-0-022.jpg：gěng yè"
+    },
+    {
+      "from": "邃",
+      "to": "岁",
+      "source": "page-1-035.jpg：suì"
+    },
+    {
+      "from": "阙",
+      "to": "缺",
+      "source": "page-0-025.jpg：quē"
+    },
+    {
+      "from": "魍魉",
+      "to": "网两",
+      "source": "page-1-050.jpg：wǎng liǎng"
+    },
+    {
+      "from": "魅",
+      "to": "妹",
+      "source": "page-1-050.jpg：mèi"
+    },
+    {
+      "from": "泔",
+      "to": "甘",
+      "source": "page-1-046.jpg：gān"
+    },
+    {
+      "from": "咤",
+      "to": "乍",
+      "source": "page-1-046.jpg：阿那吒 zhà"
+    },
+    {
+      "from": "龛",
+      "to": "刊",
+      "source": "page-2-066.jpg：kān"
+    },
+    {
+      "from": "璎珞",
+      "to": "英落",
+      "source": "page-2-069.jpg：yīng luò"
+    },
+    {
+      "from": "须臾",
+      "to": "须于",
+      "source": "page-1-048.jpg：xū yú"
+    }
+  ],
+  "sacredNames": [
+    {
+      "name": "文殊师利法王子菩萨摩诃萨",
+      "syllables": [
+        "wen2",
+        "shu1",
+        "shi1",
+        "li4",
+        "fa3",
+        "wang2",
+        "zi3",
+        "pu2",
+        "sa4",
+        "mo2",
+        "he1",
+        "sa4"
+      ]
+    },
+    {
+      "name": "师子奋迅具足万行如来",
+      "syllables": [
+        "shi1",
+        "zi3",
+        "fen4",
+        "xun4",
+        "ju4",
+        "zu2",
+        "wan4",
+        "heng4",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "文殊师利法王子菩萨",
+      "syllables": [
+        "wen2",
+        "shu1",
+        "shi1",
+        "li4",
+        "fa3",
+        "wang2",
+        "zi3",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "文殊师利菩萨摩诃萨",
+      "syllables": [
+        "wen2",
+        "shu1",
+        "shi1",
+        "li4",
+        "pu2",
+        "sa4",
+        "mo2",
+        "he1",
+        "sa4"
+      ]
+    },
+    {
+      "name": "定自在王菩萨摩诃萨",
+      "syllables": [
+        "ding4",
+        "zi4",
+        "zai4",
+        "wang2",
+        "pu2",
+        "sa4",
+        "mo2",
+        "he1",
+        "sa4"
+      ]
+    },
+    {
+      "name": "觉华定自在王如来",
+      "syllables": [
+        "jue2",
+        "hua2",
+        "ding4",
+        "zi4",
+        "zai4",
+        "wang2",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "观世音菩萨摩诃萨",
+      "syllables": [
+        "guan1",
+        "shi4",
+        "yin1",
+        "pu2",
+        "sa4",
+        "mo2",
+        "he1",
+        "sa4"
+      ]
+    },
+    {
+      "name": "虚空藏菩萨摩诃萨",
+      "syllables": [
+        "xu1",
+        "kong1",
+        "zang4",
+        "pu2",
+        "sa4",
+        "mo2",
+        "he1",
+        "sa4"
+      ]
+    },
+    {
+      "name": "无尽意菩萨摩诃萨",
+      "syllables": [
+        "wu2",
+        "jin4",
+        "yi4",
+        "pu2",
+        "sa4",
+        "mo2",
+        "he1",
+        "sa4"
+      ]
+    },
+    {
+      "name": "一切智成就如来",
+      "syllables": [
+        "yi1",
+        "qie4",
+        "zhi4",
+        "cheng2",
+        "jiu4",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "清净莲华目如来",
+      "syllables": [
+        "qing1",
+        "jing4",
+        "lian2",
+        "hua2",
+        "mu4",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "文殊师利法王子",
+      "syllables": [
+        "wen2",
+        "shu1",
+        "shi1",
+        "li4",
+        "fa3",
+        "wang2",
+        "zi3"
+      ]
+    },
+    {
+      "name": "地藏菩萨摩诃萨",
+      "syllables": [
+        "di4",
+        "zang4",
+        "pu2",
+        "sa4",
+        "mo2",
+        "he1",
+        "sa4"
+      ]
+    },
+    {
+      "name": "普贤菩萨摩诃萨",
+      "syllables": [
+        "pu3",
+        "xian2",
+        "pu2",
+        "sa4",
+        "mo2",
+        "he1",
+        "sa4"
+      ]
+    },
+    {
+      "name": "弥勒菩萨摩诃萨",
+      "syllables": [
+        "mi2",
+        "le4",
+        "pu2",
+        "sa4",
+        "mo2",
+        "he1",
+        "sa4"
+      ]
+    },
+    {
+      "name": "财首菩萨摩诃萨",
+      "syllables": [
+        "cai2",
+        "shou3",
+        "pu2",
+        "sa4",
+        "mo2",
+        "he1",
+        "sa4"
+      ]
+    },
+    {
+      "name": "解脱菩萨摩诃萨",
+      "syllables": [
+        "jie3",
+        "tuo1",
+        "pu2",
+        "sa4",
+        "mo2",
+        "he1",
+        "sa4"
+      ]
+    },
+    {
+      "name": "普广菩萨摩诃萨",
+      "syllables": [
+        "pu3",
+        "guang3",
+        "pu2",
+        "sa4",
+        "mo2",
+        "he1",
+        "sa4"
+      ]
+    },
+    {
+      "name": "文殊师利菩萨",
+      "syllables": [
+        "wen2",
+        "shu1",
+        "shi1",
+        "li4",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "定自在王菩萨",
+      "syllables": [
+        "ding4",
+        "zi4",
+        "zai4",
+        "wang2",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "波头摩胜如来",
+      "syllables": [
+        "bo1",
+        "tou2",
+        "mo2",
+        "sheng4",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "大通山王如来",
+      "syllables": [
+        "da4",
+        "tong1",
+        "shan1",
+        "wang2",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "释迦牟尼佛",
+      "syllables": [
+        "shi4",
+        "jia1",
+        "mou2",
+        "ni2",
+        "fo2"
+      ]
+    },
+    {
+      "name": "观世音菩萨",
+      "syllables": [
+        "guan1",
+        "shi4",
+        "yin1",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "虚空藏菩萨",
+      "syllables": [
+        "xu1",
+        "kong1",
+        "zang4",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "无尽意菩萨",
+      "syllables": [
+        "wu2",
+        "jin4",
+        "yi4",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "无边身如来",
+      "syllables": [
+        "wu2",
+        "bian1",
+        "shen1",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "师子吼如来",
+      "syllables": [
+        "shi1",
+        "zi3",
+        "hou3",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "袈裟幢如来",
+      "syllables": [
+        "jia1",
+        "sha1",
+        "chuang2",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "地藏王菩萨",
+      "syllables": [
+        "di4",
+        "zang4",
+        "wang2",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "地藏菩萨",
+      "syllables": [
+        "di4",
+        "zang4",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "普贤菩萨",
+      "syllables": [
+        "pu3",
+        "xian2",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "弥勒菩萨",
+      "syllables": [
+        "mi2",
+        "le4",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "财首菩萨",
+      "syllables": [
+        "cai2",
+        "shou3",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "解脱菩萨",
+      "syllables": [
+        "jie3",
+        "tuo1",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "普广菩萨",
+      "syllables": [
+        "pu3",
+        "guang3",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "无相如来",
+      "syllables": [
+        "wu2",
+        "xiang4",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "宝性如来",
+      "syllables": [
+        "bao3",
+        "xing4",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "拘留孙佛",
+      "syllables": [
+        "ju1",
+        "liu2",
+        "sun1",
+        "fo2"
+      ]
+    },
+    {
+      "name": "毗婆尸佛",
+      "syllables": [
+        "pi2",
+        "po2",
+        "shi1",
+        "fo2"
+      ]
+    },
+    {
+      "name": "宝胜如来",
+      "syllables": [
+        "bao3",
+        "sheng4",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "宝相如来",
+      "syllables": [
+        "bao3",
+        "xiang4",
+        "ru2",
+        "lai2"
+      ]
+    },
+    {
+      "name": "净名王佛",
+      "syllables": [
+        "jing4",
+        "ming2",
+        "wang2",
+        "fo2"
+      ]
+    },
+    {
+      "name": "智成就佛",
+      "syllables": [
+        "zhi4",
+        "cheng2",
+        "jiu4",
+        "fo2"
+      ]
+    },
+    {
+      "name": "阿弥陀佛",
+      "syllables": [
+        "a1",
+        "mi2",
+        "tuo2",
+        "fo2"
+      ]
+    },
+    {
+      "name": "文殊师利",
+      "syllables": [
+        "wen2",
+        "shu1",
+        "shi1",
+        "li4"
+      ]
+    },
+    {
+      "name": "定自在王",
+      "syllables": [
+        "ding4",
+        "zi4",
+        "zai4",
+        "wang2"
+      ]
+    },
+    {
+      "name": "释迦牟尼",
+      "syllables": [
+        "shi4",
+        "jia1",
+        "mou2",
+        "ni2"
+      ]
+    },
+    {
+      "name": "观音菩萨",
+      "syllables": [
+        "guan1",
+        "yin1",
+        "pu2",
+        "sa4"
+      ]
+    },
+    {
+      "name": "毘婆尸",
+      "syllables": [
+        "pi2",
+        "po2",
+        "shi1"
+      ]
+    },
+    {
+      "name": "净月佛",
+      "syllables": [
+        "jing4",
+        "yue4",
+        "fo2"
+      ]
+    },
+    {
+      "name": "山王佛",
+      "syllables": [
+        "shan1",
+        "wang2",
+        "fo2"
+      ]
+    },
+    {
+      "name": "智胜佛",
+      "syllables": [
+        "zhi4",
+        "sheng4",
+        "fo2"
+      ]
+    },
+    {
+      "name": "无上佛",
+      "syllables": [
+        "wu2",
+        "shang4",
+        "fo2"
+      ]
+    },
+    {
+      "name": "妙声佛",
+      "syllables": [
+        "miao4",
+        "sheng1",
+        "fo2"
+      ]
+    },
+    {
+      "name": "满月佛",
+      "syllables": [
+        "man3",
+        "yue4",
+        "fo2"
+      ]
+    },
+    {
+      "name": "月面佛",
+      "syllables": [
+        "yue4",
+        "mian4",
+        "fo2"
+      ]
+    },
+    {
+      "name": "观世音",
+      "syllables": [
+        "guan1",
+        "shi4",
+        "yin1"
+      ]
+    },
+    {
+      "name": "虚空藏",
+      "syllables": [
+        "xu1",
+        "kong1",
+        "zang4"
+      ]
+    },
+    {
+      "name": "无尽意",
+      "syllables": [
+        "wu2",
+        "jin4",
+        "yi4"
+      ]
+    },
+    {
+      "name": "阿逸多",
+      "syllables": [
+        "a1",
+        "yi4",
+        "duo1"
+      ]
+    },
+    {
+      "name": "地藏",
+      "syllables": [
+        "di4",
+        "zang4"
+      ]
+    },
+    {
+      "name": "普贤",
+      "syllables": [
+        "pu3",
+        "xian2"
+      ]
+    },
+    {
+      "name": "弥勒",
+      "syllables": [
+        "mi2",
+        "le4"
+      ]
+    },
+    {
+      "name": "财首",
+      "syllables": [
+        "cai2",
+        "shou3"
+      ]
+    },
+    {
+      "name": "普广",
+      "syllables": [
+        "pu3",
+        "guang3"
+      ]
+    },
+    {
+      "name": "文殊",
+      "syllables": [
+        "wen2",
+        "shu1"
+      ]
+    },
+    {
+      "name": "观音",
+      "syllables": [
+        "guan1",
+        "yin1"
+      ]
+    }
+  ]
+}

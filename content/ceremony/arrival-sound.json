@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "clip": {
+    "src": "/soundscapes/arrival/crowd.mp3",
+    "sha256": "5cd873f9e1cd589f9872eb4f635b0d53e76b4ecf5c7eb65ad143e07e58c4cb69",
+    "durationSeconds": 19.2,
+    "sampleRate": 32000,
+    "channels": 2
+  },
+  "seatingCue": {
+    "stepId": "welcome-a",
+    "phrase": "这边请坐",
+    "timeSeconds": 2.92,
+    "voiceSha256": "40de9c984766a3ab48ff62d27b7c55d706ef4553155622c405e2e0d1ac6bc3fb"
+  },
+  "artistic": "合成人群环境声，用于模拟来会大众入场；不是在线会友麦克风或真人法会录音。"
+}

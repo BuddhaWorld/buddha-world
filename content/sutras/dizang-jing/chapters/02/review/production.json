@@ -1,0 +1,30 @@
+{
+  "status": "通过",
+  "number": 2,
+  "paragraphs": 4,
+  "segments": 15,
+  "sections": 4,
+  "scenes": 1,
+  "speakers": [
+    "narrator",
+    "shakyamuni",
+    "ksitigarbha"
+  ],
+  "sceneIds": [
+    "ch02-heaven"
+  ],
+  "maxScreenLength": 93,
+  "textHash": "1b0846ef0718900e9eaf2f15d0a3fd9136b89ffde776a73196650ff0d0584155",
+  "scriptureHash": "b5a70d7c23118575a5176729ecd7d1e50cbfaee1193dd241f12d7e96af7ef367",
+  "sourceHash": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520",
+  "checks": [
+    "原文逐段逐字拼接完整",
+    "网页字符偏移与原文切片一致",
+    "原句映射、源行号和段落标识完整",
+    "逐屏角色、场景、镜头与事件引用一致",
+    "逐屏独立白话完整",
+    "前后索引与每屏保存恢复一致",
+    "场景演员图集存在；新增演员待统一合入图谱"
+  ],
+  "artistic": "保持忉利法会问答，没有把地狱讲述当作人物离会实地游历。"
+}

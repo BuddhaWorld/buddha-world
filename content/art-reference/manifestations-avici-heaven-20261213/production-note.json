@@ -1,0 +1,17 @@
+{
+  "completed": "2026-12-14",
+  "scope": [
+    "第二品地藏分身随文聚集与共复一形",
+    "第三品五类罪业，五幅造业画面与五幅无间地狱画面",
+    "忉利天游览参照用户蓝金天宫图重建可行走场景"
+  ],
+  "scripture": "经文底本、逐句标识、文本、配音未因本次美术修改而改变。第三品前两类同屏配图可分别查看，不拆分经句。",
+  "files": "prompts.json、generated-files.json、heaven-reference.png、../chapter-three-karma.json",
+  "limitations": "分身为有限实例表达无量；造业画面未穷尽一类列举的全部行为。五类皆同一无间地狱，不是一类罪业对应一项专属刑罚。三维天宫还原主要可见构图与光色，非逐细节一比一；单图未显示的侧背面和尺度是艺术补全。花树、云天及建筑细部采用二维素材与贴图。",
+  "research": "仅参考公开博物馆目录的传统构图、色彩与描述，未导入馆藏图像，也不将其他经典的地狱名目写入第三品。",
+  "researchLinks": [
+    "https://www.metmuseum.org/art/collection/search/44509",
+    "https://emuseum.nich.go.jp/detail?content_base_id=100155&langId=en"
+  ],
+  "localOnly": true
+}

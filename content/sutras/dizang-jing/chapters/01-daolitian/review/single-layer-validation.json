@@ -1,0 +1,2435 @@
+{
+  "checks": [
+    "八位天宫主角保持单层彩绘；无毒鬼王为有体积的三维模型",
+    "六位主要菩萨仍为主佛一半高度",
+    "二十四个天宫角度没有启用挤压或叠层；十二个角度可观察鬼王模型"
+  ],
+  "angles": [
+    {
+      "angle": 0,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.2838978519395453
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.27138340088162416
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.34547282290826614
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.34547282290826614
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.15105527096418156
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.20784485925220758
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.2154030139424978
+        }
+      ]
+    },
+    {
+      "angle": 15,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.25749243301262353
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.6094308578363873
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.08017334533129943
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.5629427075581993
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.11280869019977087
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.10992002124862298
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.4132185845311663
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.009798423090830392
+        }
+      ]
+    },
+    {
+      "angle": 30,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.5152646641684445
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.896720655554749
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.4627554611631752
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.7697270746184798
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.14121014550778507
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.381874417755189
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.6141122139052848
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.20508698626359975
+        }
+      ]
+    },
+    {
+      "angle": 45,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.7735809224422773
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.1542191295793875
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.8571934776136507
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.9691441383774805
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.42465579109520335
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.6653639638307364
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.812511832670186
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.43316159065228604
+        }
+      ]
+    },
+    {
+      "angle": 60,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.0326745205006382
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.389846662437547
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.237725880956096
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.1637171443655772
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.7466145574214523
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.9597577564876856
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.0101893355604254
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.6796856536627591
+        }
+      ]
+    },
+    {
+      "angle": 75,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.2927331080439266
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.6097972539823833
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.5862412365823877
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.355470255519805
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.112928554137025
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.2628428910120393
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.2088552830029733
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.9515578353359088
+        }
+      ]
+    },
+    {
+      "angle": 90,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.5538851873277286
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.8186609101753004
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.898093977193969
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.5461486093117567
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.5169791683588134
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.5707963267948966
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.4103042733507085
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.256905676943352
+        }
+      ]
+    },
+    {
+      "angle": 105,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.8161888984770873
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.0198356672240467
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.1774132655866865
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.7373935477408324
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.9329605230974185
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.878749762577754
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.6165705291940937
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.6024840185046658
+        }
+      ]
+    },
+    {
+      "angle": 120,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.0796243882042376
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.2159094130119574
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.431058440584082
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.9309009472995717
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.327278681161275
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.1818348971021075
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.8301107899831237
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 1.9870411109503778
+        }
+      ]
+    },
+    {
+      "angle": 135,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.344091208072488
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.4089539317107365
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.6655058518502086
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.1285884376150443
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.6798651271066563
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.476228689759057
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.0540269065060963
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.3934779846896124
+        }
+      ]
+    },
+    {
+      "angle": 150,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.609412012210834
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.60074604090287
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.8859696533453794
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.3327984803464883
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.9890739690425994
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.759718235834604
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.2923196030860753
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.7920093107367094
+        }
+      ]
+    },
+    {
+      "angle": 165,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.875343254981166
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.792943557790779
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 3.0964436757374925
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.546567641198986
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -3.020673332661395
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 3.03167263234117
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.5500941173870957
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -3.125431368795557
+        }
+      ]
+    },
+    {
+      "angle": 180,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 3.141592653589793
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.987242619622566
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.9832010929322044
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.773990648020965
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.7739906480209653
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.990537382625612
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 2.833442557779654
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.8008656605912456
+        }
+      ]
+    },
+    {
+      "angle": 195,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.8753432549811664
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -3.097644280248865
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.784188682339108
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 3.0206733326613944
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.5465676411989864
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.7392702018592936
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -3.134871979809536
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.513573504759292
+        }
+      ]
+    },
+    {
+      "angle": 210,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.6094120122108344
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.8930523557976713
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.5877144272298
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.9890739690426
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.3327984803464883
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.4961023650093117
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.7859240407043577
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.2555554903315507
+        }
+      ]
+    },
+    {
+      "angle": 225,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.3440912080724883
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.679222647371588
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.392015616259884
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.6798651271066567
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.1285884376150443
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.2593254810259427
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.4091314977572638
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.019169724927826
+        }
+      ]
+    },
+    {
+      "angle": 240,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.0796243882042384
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.4522232390024397
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.195397994440263
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.327278681161276
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.9309009472995722
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.027252925859482
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.022457924330018
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.7983655074094071
+        }
+      ]
+    },
+    {
+      "angle": 255,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.8161888984770873
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -2.206721271456022
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.9960861412288406
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.9329605230974185
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.7373935477408324
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.7982629921094546
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.6490737336168044
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.5886189345376809
+        }
+      ]
+    },
+    {
+      "angle": 270,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.5538851873277288
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.935643377421833
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.7920629771047933
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.5169791683588136
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.546148609311757
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.5707963267948968
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.305274913724233
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.3865584375680922
+        }
+      ]
+    },
+    {
+      "angle": 285,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.292733108043927
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.6305052322821503
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.5808782817953775
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.1129285541370257
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.3554702555198053
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.343329661480339
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.995587054725866
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.189602990334707
+        }
+      ]
+    },
+    {
+      "angle": 300,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.0326745205006382
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.2839827642347614
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.3594086048215235
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.7466145574214523
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.1637171443655772
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.1143397277303118
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.7166102037595427
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.9956780300202787
+        }
+      ]
+    },
+    {
+      "angle": 315,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.7735809224422774
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.89683689489799
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -1.1235674893824277
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.42465579109520357
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.9691441383774806
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.8822671725638512
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.4622274457336141
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.8029991619660453
+        }
+      ]
+    },
+    {
+      "angle": 330,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.5152646641684451
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.48652574557116324
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.8680297934417701
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.14121014550778563
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.7697270746184802
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.6454902885804824
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.2264625546982432
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.6098985991325091
+        }
+      ]
+    },
+    {
+      "angle": 345,
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.25749243301262437
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.08425408986087372
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.5862324176779217
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.11280869019977002
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.5629427075582
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.4023224517305006
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.0043868837607162195
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.41466928107932516
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "status": "通过"
+}

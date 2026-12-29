@@ -1,0 +1,474 @@
+[
+  {
+    "id": "heaven",
+    "name": "忉利天宫",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      }
+    }
+  },
+  {
+    "id": "courtyard",
+    "name": "长者子往昔",
+    "environment": "courtyard",
+    "actors": [
+      {
+        "id": "lion-buddha",
+        "kind": "buddha",
+        "position": [
+          1,
+          0.66,
+          -4
+        ],
+        "scale": 0.93,
+        "assetId": "cast-buddhas-1"
+      },
+      {
+        "id": "elder",
+        "kind": "kneeling",
+        "position": [
+          -3,
+          0,
+          1.5
+        ],
+        "scale": 1.125,
+        "rotation": 0.6,
+        "assetId": "cast-story"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          4,
+          6.6,
+          24
+        ],
+        "target": [
+          0,
+          3.3,
+          -2
+        ]
+      },
+      "question": {
+        "position": [
+          2,
+          6.2,
+          22
+        ],
+        "target": [
+          -0.5,
+          3.3,
+          -2
+        ]
+      },
+      "speaker": {
+        "position": [
+          1,
+          6,
+          22
+        ],
+        "target": [
+          -0.5,
+          3.3,
+          -1
+        ]
+      }
+    }
+  },
+  {
+    "id": "temple",
+    "name": "觉华如来塔寺",
+    "environment": "temple",
+    "actors": [
+      {
+        "id": "flower-buddha",
+        "kind": "image",
+        "position": [
+          0,
+          0.88,
+          -8
+        ],
+        "scale": 0.91,
+        "assetId": "cast-buddhas-1"
+      },
+      {
+        "id": "brahmin",
+        "kind": "woman",
+        "position": [
+          -3,
+          0.02,
+          0
+        ],
+        "rotation": 0.45,
+        "scale": 1.05,
+        "assetId": "cast-story"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          4,
+          5.8,
+          22
+        ],
+        "target": [
+          0,
+          4.5,
+          -4
+        ]
+      },
+      "question": {
+        "position": [
+          2,
+          5.6,
+          20
+        ],
+        "target": [
+          -0.5,
+          4,
+          -4
+        ]
+      },
+      "speaker": {
+        "position": [
+          1,
+          5.5,
+          19
+        ],
+        "target": [
+          -1.0,
+          4,
+          -4
+        ]
+      }
+    }
+  },
+  {
+    "id": "home",
+    "name": "圣女居舍",
+    "environment": "home",
+    "actors": [
+      {
+        "id": "brahmin",
+        "kind": "woman-seated",
+        "position": [
+          0,
+          0.055,
+          -1
+        ],
+        "scale": 1.1700000000000002,
+        "assetId": "cast-brahmin-seated"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          1,
+          4.8,
+          16
+        ],
+        "target": [
+          0,
+          2.7,
+          -3
+        ]
+      },
+      "question": {
+        "position": [
+          1,
+          4.8,
+          16
+        ],
+        "target": [
+          0,
+          2.7,
+          -3
+        ]
+      },
+      "speaker": {
+        "position": [
+          1,
+          4.8,
+          16
+        ],
+        "target": [
+          0,
+          2.7,
+          -3
+        ]
+      }
+    }
+  },
+  {
+    "id": "sea",
+    "name": "铁围山西·业海",
+    "environment": "sea",
+    "actors": [
+      {
+        "id": "brahmin",
+        "kind": "woman-protected",
+        "position": [
+          -8,
+          5.35,
+          0
+        ],
+        "rotation": 0.6,
+        "scale": 1.35,
+        "assetId": "cast-story"
+      },
+      {
+        "id": "wudu",
+        "kind": "guardian",
+        "position": [
+          7,
+          5.35,
+          -3
+        ],
+        "rotation": -0.5,
+        "scale": 1.5,
+        "assetId": "first-chapter-animated-creatures-v2"
+      },
+      {
+        "id": "yuedili",
+        "kind": "woman-memory",
+        "position": [
+          14,
+          5.35,
+          -5
+        ],
+        "scale": 0.9,
+        "assetId": "cast-story"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          13,
+          36
+        ],
+        "target": [
+          0,
+          8,
+          -3
+        ]
+      },
+      "question": {
+        "position": [
+          2,
+          13,
+          36
+        ],
+        "target": [
+          0,
+          8,
+          -3
+        ]
+      },
+      "speaker": {
+        "position": [
+          2,
+          13,
+          36
+        ],
+        "target": [
+          0,
+          8,
+          -3
+        ]
+      }
+    }
+  },
+  {
+    "id": "family",
+    "name": "母女居舍往事",
+    "environment": "home",
+    "actors": [
+      {
+        "id": "brahmin",
+        "kind": "woman",
+        "position": [
+          -3,
+          0.055,
+          0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-story"
+      },
+      {
+        "id": "yuedili",
+        "kind": "woman",
+        "position": [
+          3,
+          0.055,
+          -1
+        ],
+        "scale": 1.05,
+        "assetId": "cast-story"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          1,
+          5.3,
+          20
+        ],
+        "target": [
+          0,
+          3.4,
+          -2
+        ]
+      },
+      "question": {
+        "position": [
+          1,
+          5.3,
+          20
+        ],
+        "target": [
+          0,
+          3.4,
+          -2
+        ]
+      },
+      "speaker": {
+        "position": [
+          1,
+          5.3,
+          20
+        ],
+        "target": [
+          0,
+          3.4,
+          -2
+        ]
+      }
+    }
+  }
+]

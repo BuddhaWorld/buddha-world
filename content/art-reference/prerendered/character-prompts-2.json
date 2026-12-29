@@ -1,0 +1,22 @@
+[
+  {
+    "role": "ksitigarbha",
+    "paths": [
+      "[本机目录]/Documents/Codex/2026-12-10/w/work/face-source/ksitigarbha-detail.png",
+      "[本机目录]/Documents/Codex/2026-12-10/w/work/characters/ksitigarbha/front.png"
+    ],
+    "prompt": "Create an exquisitely detailed cinematic full-body Ksitigarbha character cutout for a pre-rendered Buddhist assembly. Reference 1 is the APPROVED facial identity: preserve exactly this delicate serene East Asian face, closed lowered eyes, compassionate slight natural smile, bald head and long earlobes. Reference 2 defines layered slate blue and teal silk monk robes with fine gold embroidered edges and golden necklaces, tall gold ringed staff in right hand and translucent crystal wish-fulfilling orb resting on open left palm, feet on teal-gold lotus. Recreate the entire figure with the approved face, frontal upright body, subtle soft flowing robe edges, beautifully modeled fingers, realistic warm skin and silk, detailed goldwork. Premium photorealistic cinematic 3D-render look, alive and warm, not a monochrome statue, not a plastic doll. Full staff, head, hands, feet and lotus entirely in frame, transparent background including openings, 6 percent margin. Soft neutral frontal illumination with subtle warm rim. No baked aura, halo, beams, floor, scenery, glow cloud or shadow. Portrait composition, very high resolution, aim for 3072 by 4096 pixels with sharp face detail. No text or watermark."
+  },
+  {
+    "role": "manjushri",
+    "paths": [
+      "[本机目录]/Documents/Codex/2026-12-10/w/work/characters/manjushri/front.png"
+    ],
+    "prompt": "Recreate this exact full-body Manjushri Bodhisattva as an exquisitely detailed clean transparent character cutout for a pre-rendered Buddhist assembly. Keep the same handsome youthful East Asian face and tall filigree gold crown, black hair, layered pale jade-green and ivory embroidered silk robes with gold trim, elegant necklaces, pink-red lotus on open left palm and prayer beads held in right hand, pale lotus base under bare feet. Refine expression to a serene compassionate gentle closed-lip smile, soften the brows, eyes gently lowered; beautiful, calm, never stern. Straight frontal upright pose. Photorealistic cinematic 3D render appearance, lifelike warm skin and fine flowing fabric, fine jewelry, crisp face and five natural fingers on each hand, not a monochrome statue. Complete crown, fabric and lotus inside frame with 6 percent margin. Transparent background, no ground or shadow, no baked halo or glow, no beams, no scenery. Neutral soft studio light with subtle warm rim. Large portrait format, 3072 by 4096 if possible, exceptional eye and lip clarity. No text or watermark."
+  },
+  {
+    "role": "heaven-panorama",
+    "paths": [],
+    "prompt": "Ultra-wide cinematic environment matte painting, a photorealistic high-end pre-rendered celestial Buddhist assembly setting above a vast luminous cloud sea. No people, no statues, no Buddha figures or humanoid silhouettes anywhere. Panoramic composition about 2.4:1. Center has a broad peaceful opening of pale blue and warm white cloud layers and distant light; the central third is spacious and quiet for placing sacred figures later. On the left and right margins, magnificent distant Chinese celestial palace towers with delicate gilded eaves, pearl-white and pale jade stone, intricately carved balconies and hanging gold bells. Rich real architectural detail and luminous material, graceful curves, no blocky low-poly geometry. Layered rolling voluminous clouds below the palaces and in distant valleys; cerulean and deep cyan upper sky, subtle stars, warm sunlight through clouds from upper center-left, no visible sun disk or circular rainbow halo. Very fine gold-white dust in air. Atmosphere like an expensive mythological film still, detailed and beautiful but serenely restrained, ivory and gold against rich blue atmosphere. Place distant horizon in lower half; seamless natural atmosphere toward far edges. Clear central composition. No text, calligraphy, watermark, logo, frame, foreground railings or floor. Very high resolution, aim for 4096 pixels wide."
+  }
+]

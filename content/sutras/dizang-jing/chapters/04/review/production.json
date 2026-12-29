@@ -1,0 +1,41 @@
+{
+  "status": "通过",
+  "number": 4,
+  "paragraphs": 20,
+  "segments": 65,
+  "sections": 17,
+  "scenes": 6,
+  "speakers": [
+    "narrator",
+    "ksitigarbha",
+    "shakyamuni",
+    "dingzizai",
+    "arhat",
+    "guangmu",
+    "buddha-4",
+    "guangmu-child",
+    "dhritarashtra"
+  ],
+  "sceneIds": [
+    "ch04-heaven",
+    "ch04-kings",
+    "ch04-offering",
+    "ch04-image",
+    "ch04-dream",
+    "ch04-child"
+  ],
+  "maxScreenLength": 94,
+  "textHash": "f9f0e0f5fe81c75738be8ecd2030c87eaf56951b0ef31b9489382cd0a6bcc44d",
+  "scriptureHash": "6370badac5a9178011c807a70e3904cb2a2b67cebed94117b025f3bed47cd826",
+  "sourceHash": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520",
+  "checks": [
+    "原文逐段逐字拼接完整",
+    "网页字符偏移与原文切片一致",
+    "原句映射、源行号和段落标识完整",
+    "逐屏角色、场景、镜头与事件引用一致",
+    "逐屏独立白话完整",
+    "前后索引与每屏保存恢复一致",
+    "场景演员图集存在；新增演员待统一合入图谱"
+  ],
+  "artistic": "两王、光目供养、佛像、梦境与婢子使用不同场景；两张新增人物绘像为艺术设定。"
+}

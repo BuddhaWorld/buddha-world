@@ -1,0 +1,41 @@
+{
+  "status": "通过",
+  "sourceHash": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520",
+  "number": 7,
+  "title": "利益存亡品第七",
+  "paragraphs": 8,
+  "sentences": 45,
+  "segments": 48,
+  "sections": 8,
+  "scenes": 1,
+  "distinctActors": 9,
+  "speakerCounts": {
+    "narrator": 6,
+    "ksitigarbha": 40,
+    "daibian": 2
+  },
+  "quotedSegments": 0,
+  "scriptureHash": "849f2ea42a37f57179abcb6c3453e7572216e1d6e01e4faa0a5e75a28e28050f",
+  "checks": [
+    "同底本逐字覆盖",
+    "段落及原句偏移",
+    "段落内逐字行号",
+    "嵌套引语角色",
+    "所有白话独立且非空",
+    "人物与资产引用",
+    "镜头与事件引用",
+    "每屏恢复进度一致",
+    "主佛与主要菩萨尺度保留"
+  ],
+  "artistic": [],
+  "browserReview": {
+    "status": "通过",
+    "checkedSegments": 48,
+    "report": "work/chapters-06-09-browser-report.json",
+    "screenshotsViewed": true,
+    "mobileViewport": [
+      390,
+      844
+    ]
+  }
+}

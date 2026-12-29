@@ -1,0 +1,30 @@
+{
+  "status": "通过",
+  "number": 3,
+  "paragraphs": 10,
+  "segments": 33,
+  "sections": 7,
+  "scenes": 1,
+  "speakers": [
+    "narrator",
+    "maya",
+    "ksitigarbha"
+  ],
+  "sceneIds": [
+    "ch03-heaven"
+  ],
+  "maxScreenLength": 93,
+  "textHash": "a01599f07e3128069fd33504a01bd0c13731d5c8f704b96f449bbdd5905a7cf0",
+  "scriptureHash": "3a8a8fe27ad65bcdd2e713dc0e33a0b52c11e9b05599aa24579e505b2039a2b4",
+  "sourceHash": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520",
+  "checks": [
+    "原文逐段逐字拼接完整",
+    "网页字符偏移与原文切片一致",
+    "原句映射、源行号和段落标识完整",
+    "逐屏角色、场景、镜头与事件引用一致",
+    "逐屏独立白话完整",
+    "前后索引与每屏保存恢复一致",
+    "场景演员图集存在；新增演员待统一合入图谱"
+  ],
+  "artistic": "保持忉利法会问答，没有把地狱讲述当作人物离会实地游历。"
+}

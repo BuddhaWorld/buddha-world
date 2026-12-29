@@ -1,0 +1,202 @@
+{
+  "checks": [
+    "用户反馈经句的消息框连续一百八十帧保持可见且不跳动",
+    "长者子和佛陀消息框避开面容，桌面、窄屏与横屏无溢出",
+    "业海环境跨场景返回复用，人物数量与动画互动检查通过",
+    "业海拖动停手与松手后均无惯性漂移；帧间隔为本机采样"
+  ],
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 900,
+      "index": 41,
+      "visible": true,
+      "bounds": {
+        "x": 838.9168090820312,
+        "y": 311.04925537109375,
+        "width": 319.99993896484375,
+        "height": 95.09375
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "index": 44,
+      "visible": true,
+      "bounds": {
+        "x": 144.46435546875,
+        "y": 295.3153381347656,
+        "width": 320,
+        "height": 118.140625
+      }
+    },
+    {
+      "width": 825,
+      "height": 798,
+      "index": 66,
+      "visible": true,
+      "bounds": {
+        "x": 67.30752563476562,
+        "y": 218.61900329589844,
+        "width": 320,
+        "height": 95.09376525878906
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "index": 66,
+      "visible": true,
+      "bounds": {
+        "x": 67.30752563476562,
+        "y": 218.61900329589844,
+        "width": 260,
+        "height": 85.93751525878906
+      }
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "index": 44,
+      "visible": true,
+      "bounds": {
+        "x": 46,
+        "y": 158.75735473632812,
+        "width": 260,
+        "height": 85.9375
+      }
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "index": 66,
+      "visible": false,
+      "bounds": null
+    }
+  ],
+  "performance": [
+    {
+      "scene": "业海",
+      "browser": "158.0.8127.108",
+      "viewport": "1440×900",
+      "samples": 140,
+      "medianMs": 16.69999999999709,
+      "p95Ms": 16.700000000004366,
+      "over33ms": 0,
+      "state": {
+        "index": 89,
+        "chapter": 1,
+        "chapterId": "dizang-01",
+        "segmentCount": 139,
+        "sceneId": "sea",
+        "speakerId": "wudu",
+        "follow": false,
+        "camera": [
+          -24.43243650973298,
+          29.220980204724192,
+          45.6471142614076
+        ],
+        "calls": 98,
+        "triangles": 1427179,
+        "crowdCount": 0,
+        "dragons": 0,
+        "portals": [
+          "return"
+        ],
+        "voice": {
+          "enabled": false,
+          "available": false,
+          "status": "off",
+          "key": "dizang-01/dz01-pT13p0778c2311-c0055",
+          "message": "",
+          "elapsedSeconds": 0
+        },
+        "film": {
+          "open": false
+        },
+        "portalVideos": [
+          {
+            "id": "return"
+          }
+        ],
+        "figures": [
+          {
+            "id": "brahmin",
+            "height": 7.56,
+            "rays": false,
+            "halo": false,
+            "layers": 1,
+            "depth": 0,
+            "model": false,
+            "visible": true,
+            "devotional": false,
+            "facing": -0.34554540610590423
+          },
+          {
+            "id": "wudu",
+            "height": 8.399999999999999,
+            "rays": false,
+            "halo": false,
+            "layers": 0,
+            "depth": 0,
+            "model": true,
+            "visible": true,
+            "devotional": false,
+            "facing": -0.5
+          },
+          {
+            "id": "yuedili",
+            "height": 5.04,
+            "rays": false,
+            "halo": false,
+            "layers": 1,
+            "depth": 0,
+            "model": false,
+            "visible": false,
+            "devotional": false,
+            "facing": -0.5042368734015682
+          }
+        ],
+        "faces": [
+          {
+            "id": "brahmin",
+            "left": 736.3592694949031,
+            "top": 235.67353982969416,
+            "width": 61.80397429000334,
+            "height": 51.22566805620494
+          },
+          {
+            "id": "wudu",
+            "left": 1007.5136654466122,
+            "top": 221.3690818832683,
+            "width": 64.29396150271498,
+            "height": 50.06490227558547
+          }
+        ],
+        "sceneBuildMs": 28.099999994039536,
+        "backgroundId": "ea5790e9-372f-463d-92a3-c1e38a49a412",
+        "textures": 44,
+        "geometries": 137,
+        "adaptiveScale": 0.85,
+        "artReady": true,
+        "artFailed": false,
+        "damping": false,
+        "pixelRatio": 0.85,
+        "interacting": false,
+        "bloom": false,
+        "maxDistance": 240,
+        "sea": {
+          "people": 720,
+          "yakshas": 28,
+          "beasts": 20,
+          "interactions": 48,
+          "animatedPeople": 720,
+          "mountainRadius": 900,
+          "waterRadius": 1800
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "status": "通过"
+}

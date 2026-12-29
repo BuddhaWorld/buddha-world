@@ -1,0 +1,315 @@
+{
+  "checks": [
+    "前进、回退、首句边界",
+    "十三品平级目录、其余十二品原文逐段一致、返回保留场景进度",
+    "第一品十段叙事与五个场景切换",
+    "全部经文屏幕与原文简体转换一致、没有英文",
+    "刷新与再次打开恢复进度",
+    "键盘逐句操作",
+    "自由移动与回到讲述位置",
+    "声音主动开启与关闭",
+    "设置、简体转换、大字、来源面板全中文",
+    "操作帮助全中文",
+    "窄屏、长经句、按钮与移动控件不重叠"
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "screens": 139,
+  "pixels": [
+    {
+      "name": "天宫桌面",
+      "mean": 201,
+      "darkFraction": 0,
+      "range": 154
+    },
+    {
+      "name": "十三品目录",
+      "mean": 98,
+      "darkFraction": 0,
+      "range": 192
+    },
+    {
+      "name": "分身集会品阅读",
+      "mean": 177,
+      "darkFraction": 0,
+      "range": 163
+    },
+    {
+      "name": "彩光视角",
+      "mean": 205,
+      "darkFraction": 0,
+      "range": 157
+    },
+    {
+      "name": "天宫窄屏",
+      "mean": 191,
+      "darkFraction": 0,
+      "range": 136
+    },
+    {
+      "name": "品目阅读窄屏",
+      "mean": 190,
+      "darkFraction": 0,
+      "range": 188
+    },
+    {
+      "name": "业海窄屏",
+      "mean": 118,
+      "darkFraction": 0,
+      "range": 173
+    },
+    {
+      "name": "长者往昔",
+      "mean": 114,
+      "darkFraction": 0.000028935185185185186,
+      "range": 222
+    },
+    {
+      "name": "塔寺",
+      "mean": 109,
+      "darkFraction": 0,
+      "range": 206
+    },
+    {
+      "name": "居舍",
+      "mean": 86,
+      "darkFraction": 0.045891203703703705,
+      "range": 216
+    },
+    {
+      "name": "业海",
+      "mean": 118,
+      "darkFraction": 0.00005787037037037037,
+      "range": 192
+    }
+  ],
+  "firstSceneMs": 14610,
+  "performance": {
+    "browser": "158.0.8127.108",
+    "platform": "darwin",
+    "architecture": "arm64",
+    "viewport": "1440×900",
+    "frameSamples": 85,
+    "medianFrameMs": 16.7,
+    "averageFrameMs": 24.1,
+    "renderer": {
+      "index": 1,
+      "chapter": 1,
+      "chapterId": "dizang-01",
+      "segmentCount": 139,
+      "sceneId": "heaven",
+      "speakerId": "narrator",
+      "follow": true,
+      "camera": [
+        0,
+        18,
+        66
+      ],
+      "calls": 227,
+      "triangles": 1147917,
+      "crowdCount": 16863,
+      "dragons": 9,
+      "portals": [
+        "elder",
+        "brahmin"
+      ],
+      "voice": {
+        "enabled": false,
+        "available": false,
+        "status": "off",
+        "key": "dizang-01/dz01-pT13p0777c1205-c0000",
+        "message": "",
+        "elapsedSeconds": 0
+      },
+      "film": {
+        "open": false
+      },
+      "portalVideos": [
+        {
+          "id": "elder",
+          "time": 0,
+          "paused": true,
+          "ready": 4
+        },
+        {
+          "id": "brahmin",
+          "time": 0,
+          "paused": true,
+          "ready": 4
+        }
+      ],
+      "figures": [
+        {
+          "id": "shakyamuni",
+          "height": 22.4,
+          "rays": true,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0
+        },
+        {
+          "id": "manjushri",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.1825598531309068
+        },
+        {
+          "id": "ksitigarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.17722538494971946
+        },
+        {
+          "id": "guanyin",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.25326576623075286
+        },
+        {
+          "id": "samantabhadra",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.25326576623075286
+        },
+        {
+          "id": "maya",
+          "height": 6.4399999999999995,
+          "rays": false,
+          "halo": false,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.10801172470004632
+        },
+        {
+          "id": "maitreya",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": 0.15660187698201536
+        },
+        {
+          "id": "akasagarbha",
+          "height": 11.2,
+          "rays": false,
+          "halo": true,
+          "layers": 1,
+          "depth": 0,
+          "model": false,
+          "visible": true,
+          "devotional": false,
+          "facing": -0.16347643817069407
+        }
+      ],
+      "faces": [
+        {
+          "id": "shakyamuni",
+          "left": 667.8672039795424,
+          "top": 289.2897031157933,
+          "width": 104.26559204091518,
+          "height": 86.04785462409467
+        },
+        {
+          "id": "manjushri",
+          "left": 475.85266621633065,
+          "top": 489.37614226071287,
+          "width": 68.28592993223918,
+          "height": 55.96559855517887
+        },
+        {
+          "id": "ksitigarbha",
+          "left": 890.6618802067467,
+          "top": 487.8225447549261,
+          "width": 66.17567218901706,
+          "height": 54.244292979985914
+        },
+        {
+          "id": "guanyin",
+          "left": 398.48487156035605,
+          "top": 458.6515733407362,
+          "width": 53.32306844758824,
+          "height": 42.967006045648816
+        },
+        {
+          "id": "samantabhadra",
+          "left": 988.1917607370447,
+          "top": 458.6727703845959,
+          "width": 53.323004116696666,
+          "height": 42.967148260762485
+        },
+        {
+          "id": "maya",
+          "left": 827.9387461009292,
+          "top": 530.8834100033251,
+          "width": 30.26677736527529,
+          "height": 24.94347212371906
+        },
+        {
+          "id": "maitreya",
+          "left": 516.7197319899876,
+          "top": 447.822838678376,
+          "width": 46.5861147066704,
+          "height": 38.04107139723152
+        },
+        {
+          "id": "akasagarbha",
+          "left": 885.2061171384343,
+          "top": 444.89710029591294,
+          "width": 45.6992645405212,
+          "height": 37.2713144973597
+        }
+      ],
+      "sceneBuildMs": 18.599999994039536,
+      "backgroundId": "5b4c608d-622e-4a7a-bb82-48178345ad8b",
+      "textures": 35,
+      "geometries": 185,
+      "staticObjects": 162,
+      "prunedObjects": 283,
+      "adaptiveScale": 0.6,
+      "artReady": true,
+      "artFailed": false,
+      "damping": false,
+      "pixelRatio": 0.48,
+      "interacting": false,
+      "bloom": false,
+      "maxDistance": 160
+    },
+    "note": "隔离的本机浏览器短时测量，不能代表其他设备；使用已保存的画质设置。"
+  },
+  "status": "通过"
+}

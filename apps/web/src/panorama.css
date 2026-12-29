@@ -1,0 +1,80 @@
+#panorama, .panorama-dock button {
+  min-height:44px;
+  background:#17392df0;
+  color:#ffedc4;
+  border:1px solid #e3c37b99;
+  font-size:14px;
+  font-weight:500;
+  padding:8px 14px;
+  border-radius:7px;
+  letter-spacing:.04em;
+}
+#panorama {
+  position:absolute;
+  left:40px;
+  bottom:147px;
+  z-index:5;
+  display:flex;
+  align-items:center;
+  gap:6px;
+  box-shadow:0 2px 12px #12251f24;
+}
+#panorama svg {width:20px;height:20px}
+#panorama[hidden],#panorama-view[hidden],#flight-play[hidden],#flight-near[hidden],
+#app.is-flying > :not(#world,#panorama-view,#scene-error,dialog) {display:none!important}
+#panorama-view,#panorama-drag {position:absolute;inset:0;z-index:9;touch-action:none}
+#panorama-drag {cursor:grab;outline:none}
+#panorama-drag:active {cursor:grabbing}
+.panorama-dock {
+  position:absolute;
+  z-index:10;
+  bottom:max(22px,env(safe-area-inset-bottom));
+  left:50%;
+  transform:translateX(-50%);
+  text-align:center;
+  white-space:nowrap;
+}
+.panorama-dock p {
+  margin:0 auto 8px;
+  color:#fff7de;
+  background:#152f27b3;
+  width:max-content;
+  font-size:13px;
+  padding:5px 14px;
+  border-radius:20px;
+}
+.panorama-dock div {
+  display:flex;
+  gap:5px;
+  padding:5px;
+  border-radius:11px;
+  background:#112a21e6;
+  border:1px solid #f4dbac80;
+  box-shadow:0 4px 20px #12261730;
+}
+.panorama-dock button {min-width:48px;border-color:#f4dbac4a}
+#flight-return {color:#223a2b;background:#f4dbab}
+#panorama:hover,.panorama-dock button:hover {filter:brightness(1.15)}
+@media (max-width:700px),(max-height:580px){
+  #panorama {left:86px;top:212px;bottom:auto;padding:6px 10px;letter-spacing:0}
+  .in-ceremony #panorama {top:204px}
+  .in-ceremony[data-ceremony-phase=entry] #panorama {top:150px;left:14px}
+  .panorama-dock button {padding:7px 10px}
+}
+@media(max-width:700px) and (min-height:581px){
+  #app #panorama {top:17px;left:auto;right:14px}
+}
+@media(max-width:370px) and (min-height:581px){
+  #app #panorama {font-size:13px;padding:6px}
+  #panorama svg {display:none}
+}
+@media(max-height:580px){
+  #panorama {top:146px}
+  .in-ceremony #panorama {top:94px}
+  .in-ceremony[data-ceremony-phase=entry] #panorama {top:86px}
+  .panorama-dock {bottom:10px}
+  .panorama-dock p {display:none}
+}
+@media(max-width:350px){
+  .panorama-dock button {padding:6px}
+}

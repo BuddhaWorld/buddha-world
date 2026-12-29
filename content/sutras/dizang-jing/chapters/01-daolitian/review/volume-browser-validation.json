@@ -1,0 +1,521 @@
+{
+  "checks": [
+    "六位主要菩萨为佛陀一半高度、八位天宫人物均具有闭合前后侧面",
+    "绕到背面、侧面、斜侧面时人物保持固定朝向与实体厚度",
+    "最大拉远距离下四个方向的十二个画面区域均有分散群众",
+    "无毒鬼王约佛陀一半高度，有独立前后侧面及闭合网格"
+  ],
+  "views": [
+    {
+      "quadrant": 0,
+      "cells": [
+        538,
+        656,
+        665,
+        529,
+        109,
+        120,
+        120,
+        108,
+        33,
+        20,
+        20,
+        34
+      ],
+      "state": {
+        "index": 0,
+        "sceneId": "heaven",
+        "speakerId": "narrator",
+        "follow": false,
+        "camera": [
+          0,
+          78.35799054146518,
+          129.04223044168336
+        ],
+        "calls": 181,
+        "triangles": 1092144,
+        "crowdCount": 16863,
+        "dragons": 9,
+        "portals": [
+          "elder",
+          "brahmin"
+        ],
+        "volumes": [
+          {
+            "id": "shakyamuni",
+            "height": 22.399999618530273,
+            "depth": 7.422601699829102,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 11279,
+            "rearTriangles": 11279,
+            "sideTriangles": 870
+          },
+          {
+            "id": "manjushri",
+            "height": 11.199999809265137,
+            "depth": 5.375784635543823,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 16358,
+            "rearTriangles": 16358,
+            "sideTriangles": 2120
+          },
+          {
+            "id": "ksitigarbha",
+            "height": 11.199999809265137,
+            "depth": 3.734884738922119,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 11571,
+            "rearTriangles": 11571,
+            "sideTriangles": 1078
+          },
+          {
+            "id": "guanyin",
+            "height": 11.199999809265137,
+            "depth": 4.1362879276275635,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 10630,
+            "rearTriangles": 10630,
+            "sideTriangles": 1544
+          },
+          {
+            "id": "samantabhadra",
+            "height": 11.199999809265137,
+            "depth": 5.377237319946289,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 15245,
+            "rearTriangles": 15245,
+            "sideTriangles": 1886
+          },
+          {
+            "id": "maya",
+            "height": 6.439999890327453,
+            "depth": 2.146512722969055,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 11391,
+            "rearTriangles": 11391,
+            "sideTriangles": 838
+          },
+          {
+            "id": "maitreya",
+            "height": 11.199999809265137,
+            "depth": 4.087929010391235,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 12343,
+            "rearTriangles": 12343,
+            "sideTriangles": 2006
+          },
+          {
+            "id": "akasagarbha",
+            "height": 11.199999809265137,
+            "depth": 4.137839317321777,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 12291,
+            "rearTriangles": 12291,
+            "sideTriangles": 1698
+          }
+        ],
+        "maxDistance": 160
+      }
+    },
+    {
+      "quadrant": 1,
+      "cells": [
+        563,
+        681,
+        669,
+        545,
+        92,
+        107,
+        130,
+        105,
+        38,
+        33,
+        36,
+        33
+      ],
+      "state": {
+        "index": 0,
+        "sceneId": "heaven",
+        "speakerId": "narrator",
+        "follow": false,
+        "camera": [
+          146.04223044168336,
+          78.35799054146518,
+          -16.99999999999999
+        ],
+        "calls": 184,
+        "triangles": 1092150,
+        "crowdCount": 16863,
+        "dragons": 9,
+        "portals": [
+          "elder",
+          "brahmin"
+        ],
+        "volumes": [
+          {
+            "id": "shakyamuni",
+            "height": 22.399999618530273,
+            "depth": 7.422601699829102,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 11279,
+            "rearTriangles": 11279,
+            "sideTriangles": 870
+          },
+          {
+            "id": "manjushri",
+            "height": 11.199999809265137,
+            "depth": 5.375784635543823,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 16358,
+            "rearTriangles": 16358,
+            "sideTriangles": 2120
+          },
+          {
+            "id": "ksitigarbha",
+            "height": 11.199999809265137,
+            "depth": 3.734884738922119,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 11571,
+            "rearTriangles": 11571,
+            "sideTriangles": 1078
+          },
+          {
+            "id": "guanyin",
+            "height": 11.199999809265137,
+            "depth": 4.1362879276275635,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 10630,
+            "rearTriangles": 10630,
+            "sideTriangles": 1544
+          },
+          {
+            "id": "samantabhadra",
+            "height": 11.199999809265137,
+            "depth": 5.377237319946289,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 15245,
+            "rearTriangles": 15245,
+            "sideTriangles": 1886
+          },
+          {
+            "id": "maya",
+            "height": 6.439999890327453,
+            "depth": 2.146512722969055,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 11391,
+            "rearTriangles": 11391,
+            "sideTriangles": 838
+          },
+          {
+            "id": "maitreya",
+            "height": 11.199999809265137,
+            "depth": 4.087929010391235,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 12343,
+            "rearTriangles": 12343,
+            "sideTriangles": 2006
+          },
+          {
+            "id": "akasagarbha",
+            "height": 11.199999809265137,
+            "depth": 4.137839317321777,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 12291,
+            "rearTriangles": 12291,
+            "sideTriangles": 1698
+          }
+        ],
+        "maxDistance": 160
+      }
+    },
+    {
+      "quadrant": 2,
+      "cells": [
+        571,
+        698,
+        703,
+        570,
+        118,
+        111,
+        110,
+        118,
+        35,
+        35,
+        33,
+        38
+      ],
+      "state": {
+        "index": 0,
+        "sceneId": "heaven",
+        "speakerId": "narrator",
+        "follow": false,
+        "camera": [
+          1.7885015005074766e-14,
+          78.35799054146518,
+          -163.04223044168336
+        ],
+        "calls": 188,
+        "triangles": 1092158,
+        "crowdCount": 16863,
+        "dragons": 9,
+        "portals": [
+          "elder",
+          "brahmin"
+        ],
+        "volumes": [
+          {
+            "id": "shakyamuni",
+            "height": 22.399999618530273,
+            "depth": 7.422601699829102,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 11279,
+            "rearTriangles": 11279,
+            "sideTriangles": 870
+          },
+          {
+            "id": "manjushri",
+            "height": 11.199999809265137,
+            "depth": 5.375784635543823,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 16358,
+            "rearTriangles": 16358,
+            "sideTriangles": 2120
+          },
+          {
+            "id": "ksitigarbha",
+            "height": 11.199999809265137,
+            "depth": 3.734884738922119,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 11571,
+            "rearTriangles": 11571,
+            "sideTriangles": 1078
+          },
+          {
+            "id": "guanyin",
+            "height": 11.199999809265137,
+            "depth": 4.1362879276275635,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 10630,
+            "rearTriangles": 10630,
+            "sideTriangles": 1544
+          },
+          {
+            "id": "samantabhadra",
+            "height": 11.199999809265137,
+            "depth": 5.377237319946289,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 15245,
+            "rearTriangles": 15245,
+            "sideTriangles": 1886
+          },
+          {
+            "id": "maya",
+            "height": 6.439999890327453,
+            "depth": 2.146512722969055,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 11391,
+            "rearTriangles": 11391,
+            "sideTriangles": 838
+          },
+          {
+            "id": "maitreya",
+            "height": 11.199999809265137,
+            "depth": 4.087929010391235,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 12343,
+            "rearTriangles": 12343,
+            "sideTriangles": 2006
+          },
+          {
+            "id": "akasagarbha",
+            "height": 11.199999809265137,
+            "depth": 4.137839317321777,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 12291,
+            "rearTriangles": 12291,
+            "sideTriangles": 1698
+          }
+        ],
+        "maxDistance": 160
+      }
+    },
+    {
+      "quadrant": 3,
+      "cells": [
+        545,
+        671,
+        683,
+        563,
+        102,
+        128,
+        110,
+        92,
+        34,
+        36,
+        37,
+        35
+      ],
+      "state": {
+        "index": 0,
+        "sceneId": "heaven",
+        "speakerId": "narrator",
+        "follow": false,
+        "camera": [
+          -146.04223044168336,
+          78.35799054146518,
+          -17.000000000000025
+        ],
+        "calls": 188,
+        "triangles": 1092158,
+        "crowdCount": 16863,
+        "dragons": 9,
+        "portals": [
+          "elder",
+          "brahmin"
+        ],
+        "volumes": [
+          {
+            "id": "shakyamuni",
+            "height": 22.399999618530273,
+            "depth": 7.422601699829102,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 11279,
+            "rearTriangles": 11279,
+            "sideTriangles": 870
+          },
+          {
+            "id": "manjushri",
+            "height": 11.199999809265137,
+            "depth": 5.375784635543823,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 16358,
+            "rearTriangles": 16358,
+            "sideTriangles": 2120
+          },
+          {
+            "id": "ksitigarbha",
+            "height": 11.199999809265137,
+            "depth": 3.734884738922119,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 11571,
+            "rearTriangles": 11571,
+            "sideTriangles": 1078
+          },
+          {
+            "id": "guanyin",
+            "height": 11.199999809265137,
+            "depth": 4.1362879276275635,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 10630,
+            "rearTriangles": 10630,
+            "sideTriangles": 1544
+          },
+          {
+            "id": "samantabhadra",
+            "height": 11.199999809265137,
+            "depth": 5.377237319946289,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 15245,
+            "rearTriangles": 15245,
+            "sideTriangles": 1886
+          },
+          {
+            "id": "maya",
+            "height": 6.439999890327453,
+            "depth": 2.146512722969055,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 11391,
+            "rearTriangles": 11391,
+            "sideTriangles": 838
+          },
+          {
+            "id": "maitreya",
+            "height": 11.199999809265137,
+            "depth": 4.087929010391235,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 12343,
+            "rearTriangles": 12343,
+            "sideTriangles": 2006
+          },
+          {
+            "id": "akasagarbha",
+            "height": 11.199999809265137,
+            "depth": 4.137839317321777,
+            "rotation": 0,
+            "closed": true,
+            "nonManifoldEdges": 0,
+            "frontTriangles": 12291,
+            "rearTriangles": 12291,
+            "sideTriangles": 1698
+          }
+        ],
+        "maxDistance": 160
+      }
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "status": "通过"
+}

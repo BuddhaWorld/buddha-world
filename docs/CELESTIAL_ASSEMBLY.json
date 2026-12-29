@@ -1,0 +1,1473 @@
+{
+  "generator": "内置 image_gen，六十个独立角色分别生成；保留透明背景",
+  "direction": "与已确认主角统一写实二维风格；华冠、织金、宝石、璎珞与明确族类形貌。全部会众替换为本套六十张立绘；圆场内部不放小立绘，六十个外围中景位置逐张各出现一次，八位座席旁小会众也移至圆场外。",
+  "references": [
+    "./apps/web/public/cast/prerendered/manjushri.png",
+    "./apps/web/public/cast/prerendered/wudu.png"
+  ],
+  "artistic": "依据本经诸天、龙众、鬼神、十四类自然神众及天龙八部名目设计；八部形貌参考佛教造像传统。六十位均为匿名会众，冠服、容貌、配色、持物和具体数量为艺术设定，不是经文规定。独立二维透明立绘，无真实侧背面或骨骼。",
+  "sources": [
+    {
+      "paragraph": "pT13p0777c2705",
+      "text": "出如是等不可說不可說音已，娑婆世界及他方國土，有無量億天龍鬼神，亦集到忉利天宮。所謂四天王天、忉利天、須焰摩天、兜率陀天、化樂天、他化自在天、梵眾天、梵輔天、大梵天、少光天、無量光天、光音天、少淨天、無量淨天、遍淨天、福生天、福愛天、廣果天、無想天、無煩天、無熱天、善見天、善現天、色究竟天、摩醯首羅天，乃至非想非非想處天，一切天眾、龍眾、鬼神等眾，悉來集會。"
+    },
+    {
+      "paragraph": "pT13p0778a2105",
+      "text": "文殊師利白佛言：「世尊！我已過去久修善根，證無礙智，聞佛所言，即當信受。小果聲聞、天龍八部，及未來世諸眾生等，雖聞如來誠實之語，必懷疑惑，設使頂受，未免興謗。唯願世尊，廣說地藏菩薩摩訶薩因地作何行、立何願，而能成就不思議事？」"
+    },
+    {
+      "paragraph": "pT13p0778a0616",
+      "text": "復有他方國土，及娑婆世界海神、江神、河神、樹神、山神、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+    },
+    {
+      "paragraph": "pT13p0778a0916",
+      "text": "復有他方國土，及娑婆世界諸大鬼王——所謂惡目鬼王、噉血鬼王、噉精氣鬼王、噉胎卵鬼王、行病鬼王、攝毒鬼王、慈心鬼王、福利鬼王、大愛敬鬼王，如是等鬼王，皆來集會。"
+    }
+  ],
+  "supplementarySource": "https://www.baus-ebs.org/sutra/jan-read/002/09.htm",
+  "entries": [
+    {
+      "id": "celestial-01",
+      "name": "忉利天·华冠供花",
+      "family": "天众",
+      "description": "Male deva of the Trayastrimsa heaven, youthful East Asian face, splendid tall tiered gold crown set with rubies, peacock-blue and vermilion robe with broad gold lotus-brocade borders, layered jewel chains, white-and-gold shoulder ribbons, gilded sash with emerald pendant. Holds a golden dish of pink flowers.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 01: Male deva of the Trayastrimsa heaven, youthful East Asian face with a gentle smile, splendid tall tiered gold crown set with rubies, peacock-blue and vermilion robe with broad gold lotus-brocade borders, layered jewel chains across the chest, white-and-gold floating shoulder ribbons, gilded sash with emerald pendant. Holds a small golden dish with bright pink flowers at the waist. Clearly a celestial noble in extremely lavish regalia, not an ordinary robed human.",
+      "file": "apps/web/public/cast/celestial/celestial-01.png",
+      "sha256": "fb4321563aa6d5a42fddc255ba7b3b977e670c76367219488c310b57d03ac51f"
+    },
+    {
+      "id": "celestial-02",
+      "name": "四天王天·白金宝甲",
+      "family": "天众",
+      "description": "Broad-shouldered middle-aged male celestial guard, pearl-white and cobalt gilded lamellar ceremonial armor, winged gold helmet, crimson silk cloak, cloud-shaped shoulder guards, jeweled boots. Both hands rest on a sheathed sword held vertically, peaceful listening pose.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 02: Broad-shouldered middle-aged male celestial guard, pearl-white and cobalt gilded lamellar ceremonial armor, winged gold helmet, crimson silk cloak, cloud-shaped shoulder guards, jeweled boots. Both hands rest on a sheathed sword held vertically, peaceful listening pose.",
+      "file": "apps/web/public/cast/celestial/celestial-02.png",
+      "sha256": "1c255ea6950440e79dcef8f9deff5f5a0c3c694e42c73728beafadbd30aae89f"
+    },
+    {
+      "id": "celestial-03",
+      "name": "四天王天·青璎宝卫",
+      "family": "天众",
+      "description": "Slender female celestial guardian, emerald and rose-gold segmented armor over a flowing deep-green skirt, elaborate jade diadem and long black braids, pearl fringes, blue silk scarf looping over forearms, holding a ceremonial golden standard with a small jewel finial.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 03: Slender female celestial guardian, emerald and rose-gold segmented armor over a flowing deep-green skirt, elaborate jade diadem and long black braids, pearl fringes, blue silk scarf looping over forearms, holding a ceremonial golden standard with a small jewel finial.",
+      "file": "apps/web/public/cast/celestial/celestial-03.png",
+      "sha256": "c7ca52a6e1dc16a925647c0be59bf8d53038ab9408c7360b4407c452cc17f106"
+    },
+    {
+      "id": "celestial-04",
+      "name": "忉利天·绛紫天女",
+      "family": "天众",
+      "description": "Regal adult celestial woman, high lotus-shaped amethyst crown, opulent violet and coral court dress with dense golden peony embroidery and layered translucent silk sleeves, elaborate waist jewelry and pearl chains, carrying a small carved incense censer.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 04: Regal adult celestial woman, high lotus-shaped amethyst crown, opulent violet and coral court dress with dense golden peony embroidery and layered translucent silk sleeves, elaborate waist jewelry and pearl chains, carrying a small carved incense censer.",
+      "file": "apps/web/public/cast/celestial/celestial-04.png",
+      "sha256": "6de03b1af905a81b6528aa625e0ca4ccce9eefd50fcf1bbb24240cbbd455a1de"
+    },
+    {
+      "id": "celestial-05",
+      "name": "须焰摩天·赤金日纹",
+      "family": "天众",
+      "description": "Warm bronze-skinned male deva with curled black hair and soft smile, low sunburst gold crown, saffron and garnet heavily brocaded wrapped robes, jeweled shoulder collar and broad golden belt, palms joined respectfully.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 05: Warm bronze-skinned male deva with curled black hair and soft smile, low sunburst gold crown, saffron and garnet heavily brocaded wrapped robes, jeweled shoulder collar and broad golden belt, palms joined respectfully.",
+      "file": "apps/web/public/cast/celestial/celestial-05.png",
+      "sha256": "f09e1d0f4fe1046e081191bb5e555fb6e8fddecc5891d1c4c735c83474026e4b"
+    },
+    {
+      "id": "celestial-06",
+      "name": "兜率陀天·莲青宝衣",
+      "family": "天众",
+      "description": "Graceful feminine deva, turquoise and fuchsia multilayer skirt with ornate lotus goldwork, gem-encrusted domed crown, pearl shoulder chains, long rainbow silk stole, holding a bowl of white blossoms.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 06: Graceful feminine deva, turquoise and fuchsia multilayer skirt with ornate lotus goldwork, gem-encrusted domed crown, pearl shoulder chains, long rainbow silk stole, holding a bowl of white blossoms.",
+      "file": "apps/web/public/cast/celestial/celestial-06.png",
+      "sha256": "558883b93d8731b7747d7210a5e8d762297b69bcc176371f42411e534219e3bd"
+    },
+    {
+      "id": "celestial-07",
+      "name": "化乐天·五色缨络",
+      "family": "天众",
+      "description": "Young male celestial courtier, flamboyant five-color draped ceremonial silks dominated by lapis and ruby, asymmetrical gold embroidered cape, braided high hair with golden feather-shaped hair ornaments, tiered beaded pectoral, presents a golden fruit tray.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 07: Young male celestial courtier, flamboyant five-color draped ceremonial silks dominated by lapis and ruby, asymmetrical gold embroidered cape, braided high hair with golden feather-shaped hair ornaments, tiered beaded pectoral, presents a golden fruit tray.",
+      "file": "apps/web/public/cast/celestial/celestial-07.png",
+      "sha256": "d2d0d2dd3d2ef0d7253fcd842884de557b1c5cfee01817a06d25169ed8532d16"
+    },
+    {
+      "id": "celestial-08",
+      "name": "他化自在天·紫曜天冠",
+      "family": "天众",
+      "description": "Mature handsome male deva, deep aubergine velvet-like silk and gold damask long ceremonial robes, tall black-gold crown set with sapphires, emerald jewelry, broad pleated sleeves, holding a closed gold-ribbed fan.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 08: Mature handsome male deva, deep aubergine velvet-like silk and gold damask long ceremonial robes, tall black-gold crown set with sapphires, emerald jewelry, broad pleated sleeves, holding a closed gold-ribbed fan.",
+      "file": "apps/web/public/cast/celestial/celestial-08.png",
+      "sha256": "a2e30388024f71dc2cb4bd5703b04f5f1d47259638fdd51e1370ee24e1ee546e"
+    },
+    {
+      "id": "celestial-09",
+      "name": "梵众天·绣金长帛",
+      "family": "天众",
+      "description": "Tall serene feminine celestial attendant with darker warm brown skin, cream-gold silk richly woven with fine lotus vines, saturated carmine inner skirt, elaborate ruby neckpiece and golden waist belt, long elegant headdress with pearl cascades, carrying a small jeweled flask.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 09: Tall serene feminine celestial attendant with darker warm brown skin, cream-gold silk richly woven with fine lotus vines, saturated carmine inner skirt, elaborate ruby neckpiece and golden waist belt, long elegant headdress with pearl cascades, carrying a small jeweled flask.",
+      "file": "apps/web/public/cast/celestial/celestial-09.png",
+      "sha256": "d706544e46690175e243502b2615635cf94dc2ee7d869c2b57523e4a7f503c2c"
+    },
+    {
+      "id": "celestial-10",
+      "name": "梵辅天·碧玉佩绶",
+      "family": "天众",
+      "description": "Mature male deva with a neatly groomed short beard, jade-green and burnished-gold heavy brocade, architectural stepped golden coronet, layered amber necklaces, wide red ornamental sash, hands respectfully folded at the chest.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 10: Mature male deva with a neatly groomed short beard, jade-green and burnished-gold heavy brocade, architectural stepped golden coronet, layered amber necklaces, wide red ornamental sash, hands respectfully folded at the chest.",
+      "file": "apps/web/public/cast/celestial/celestial-10.png",
+      "sha256": "4f6c76c619c7710dd9dbaaa1e8ee58c3cb8002b25f2d7421bd06ec50f7298b90"
+    },
+    {
+      "id": "celestial-11",
+      "name": "大梵天·宝冠侍众",
+      "family": "天众",
+      "description": "Noble middle-aged anonymous celestial attendant, dark brown skin and wavy black hair, three-tiered gold jeweled crown, brilliant crimson and ivory-gold drapery with embroidered medallions, oversize circular gold earrings, carrying a golden ceremonial water vessel.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 11: Noble middle-aged anonymous celestial attendant, dark brown skin and wavy black hair, three-tiered gold jeweled crown, brilliant crimson and ivory-gold drapery with embroidered medallions, oversize circular gold earrings, carrying a golden ceremonial water vessel.",
+      "file": "apps/web/public/cast/celestial/celestial-11.png",
+      "sha256": "40d821e31ba6545eefeff33af0fc92d4b2f4697f1549f8a505537182a3200529"
+    },
+    {
+      "id": "celestial-12",
+      "name": "少光天·银蓝珠衣",
+      "family": "天众",
+      "description": "Youthful female deva with oval face, silver-gold star-shaped tiara studded with aquamarines, richly patterned sapphire and pearl-white silk robes, fine silver bead lattice over shoulders, light blue long streamers, holding a pale blue crystal offering.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 12: Youthful female deva with oval face, silver-gold star-shaped tiara studded with aquamarines, richly patterned sapphire and pearl-white silk robes, fine silver bead lattice over shoulders, light blue long streamers, holding a pale blue crystal offering.",
+      "file": "apps/web/public/cast/celestial/celestial-12.png",
+      "sha256": "38635981a9432b236e830e6eb7be4c9775098fb75e2df250a7c743a0df878936"
+    },
+    {
+      "id": "celestial-13",
+      "name": "无量光天·琥珀金绣",
+      "family": "天众",
+      "description": "Male deva with long flowing dark hair, amber radiant crown, luminous orange-gold and deep turquoise embroidered formal robes, concentric gold necklaces with large citrine pendants, maroon draped mantle, holding an unlit ornate golden lamp.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 13: Male deva with long flowing dark hair, amber radiant crown, luminous orange-gold and deep turquoise embroidered formal robes, concentric gold necklaces with large citrine pendants, maroon draped mantle, holding an unlit ornate golden lamp.",
+      "file": "apps/web/public/cast/celestial/celestial-13.png",
+      "sha256": "9f82c1e623f6b38bc226b2fbb821450cc3c08672d09c4dd4c8aae4cc08731448"
+    },
+    {
+      "id": "celestial-14",
+      "name": "光音天·瑶琴供养",
+      "family": "天众",
+      "description": "Female deva with tall elaborate golden floral coiffure, iridescent emerald and lilac silk dress densely embroidered in gold, gemstone body chains and silver anklets, holding a small ornate string instrument close to the body with composed hands.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 14: Female deva with tall elaborate golden floral coiffure, iridescent emerald and lilac silk dress densely embroidered in gold, gemstone body chains and silver anklets, holding a small ornate string instrument close to the body with composed hands.",
+      "file": "apps/web/public/cast/celestial/celestial-14.png",
+      "sha256": "3ca6ecf7ce306afbea95f4e93bad9649ca314a54fdf0eccef66db8d7ca30a307"
+    },
+    {
+      "id": "celestial-15",
+      "name": "遍净天·青莲织锦",
+      "family": "天众",
+      "description": "Androgynous adult deva with a distinct long oval face, a crown of gold lotus petals and turquoise, luxuriant indigo and pale jade ceremonial silk with silver-gold woven lotus motifs, multiple long pearl garlands, hands crossed gently over heart.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 15: Androgynous adult deva with a distinct long oval face, a crown of gold lotus petals and turquoise, luxuriant indigo and pale jade ceremonial silk with silver-gold woven lotus motifs, multiple long pearl garlands, hands crossed gently over heart.",
+      "file": "apps/web/public/cast/celestial/celestial-15.png",
+      "sha256": "b4e19a3fb40376bd79746f188b0622093bd4e72c9b0f7ce40cd4fdda8b8d42ab"
+    },
+    {
+      "id": "celestial-16",
+      "name": "广果天·朱金宝幢",
+      "family": "天众",
+      "description": "Stately feminine celestial attendant with a round face and warm brown skin, tall jeweled gold crown, scarlet and emerald floor-length ceremonial dress with dense golden seed-pod embroidery, golden armlets, small silk shoulder banners, holds a covered golden offering bowl.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 16: Stately feminine celestial attendant with a round face and warm brown skin, tall jeweled gold crown, scarlet and emerald floor-length ceremonial dress with dense golden seed-pod embroidery, golden armlets, small silk shoulder banners, holds a covered golden offering bowl.",
+      "file": "apps/web/public/cast/celestial/celestial-16.png",
+      "sha256": "53dcd68357c94589abac4c54ee138ebad0bbdfeb3ffa3b283aa94bc12b786d5b"
+    },
+    {
+      "id": "celestial-17",
+      "name": "龙众·苍鳞珊瑚冠",
+      "family": "龙众",
+      "description": "Male naga dragon noble with obvious paired antler-like dragon horns, jade-green scales along cheeks and hands, fine dark mustache and long hair, azure-and-gold wave-brocade robe, coral and pearl crown, golden scaled shoulder armor, holding a round pearl.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 17: Male naga dragon noble with obvious paired antler-like dragon horns, jade-green scales along cheeks and hands, fine dark mustache and long hair, azure-and-gold wave-brocade robe, coral and pearl crown, golden scaled shoulder armor, holding a round pearl.",
+      "file": "apps/web/public/cast/celestial/celestial-17.png",
+      "sha256": "aca44d7841904aa8947d67e92bc284daf09884d54a2568995e328314367412af"
+    },
+    {
+      "id": "celestial-18",
+      "name": "龙众·红珊宝衣",
+      "family": "龙众",
+      "description": "Female naga with graceful visible coral-like dragon horns and ruby-red scales on temples, pearl-adorned long black hair, vermilion and sea-green flowing ceremonial dress embroidered with golden waves, white shell jewelry, holding a coral branch.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 18: Female naga with graceful visible coral-like dragon horns and ruby-red scales on temples, pearl-adorned long black hair, vermilion and sea-green flowing ceremonial dress embroidered with golden waves, white shell jewelry, holding a coral branch.",
+      "file": "apps/web/public/cast/celestial/celestial-18.png",
+      "sha256": "7d760c926e081fcc52418d72a85f301a9e8afe2908cbfc1667b25e3c270653b8"
+    },
+    {
+      "id": "celestial-19",
+      "name": "龙众·墨鳞龙裳",
+      "family": "龙众",
+      "description": "Elderly male naga with long silver beard, black curved dragon horns, dark teal scaled skin on brow and hands, magnificent midnight-blue and gold dragon-scale coat over purple silk, dark jade crown and pearl tassels, holding an ornate closed scroll.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 19: Elderly male naga with long silver beard, black curved dragon horns, dark teal scaled skin on brow and hands, magnificent midnight-blue and gold dragon-scale coat over purple silk, dark jade crown and pearl tassels, holding an ornate closed scroll.",
+      "file": "apps/web/public/cast/celestial/celestial-19.png",
+      "sha256": "66bfc5dc35fc776ad4de9e29ce291f808fbb8e6fc52e0a22e6428d2065b44ff0"
+    },
+    {
+      "id": "celestial-20",
+      "name": "龙众·白鳞月珠",
+      "family": "龙众",
+      "description": "Young male naga with silver-white horns and pale opalescent facial scales, silver hair, lapis and white-gold brocade formal robe, shell-shaped golden shoulder plates, turquoise bead ropes, holds a conch shell with both hands.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 20: Young male naga with silver-white horns and pale opalescent facial scales, silver hair, lapis and white-gold brocade formal robe, shell-shaped golden shoulder plates, turquoise bead ropes, holds a conch shell with both hands.",
+      "file": "apps/web/public/cast/celestial/celestial-20.png",
+      "sha256": "a6bb0c468e35eca66a2646547bce20af9af5c15e77b98968b81bcf6e122d5217"
+    },
+    {
+      "id": "celestial-21",
+      "name": "龙众·金鳞瑞服",
+      "family": "龙众",
+      "description": "Female naga with golden horned forehead, golden scales on cheekbones and forearms, elaborate emerald-studded hair ornament, bright orange and peacock-blue robe with gold wave borders, multiple red coral necklaces, hands in respectful greeting.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 21: Female naga with golden horned forehead, golden scales on cheekbones and forearms, elaborate emerald-studded hair ornament, bright orange and peacock-blue robe with gold wave borders, multiple red coral necklaces, hands in respectful greeting.",
+      "file": "apps/web/public/cast/celestial/celestial-21.png",
+      "sha256": "d20951a7114e3338ba830786d8d5ae7f67465e804f9ed78999e563359adf4254"
+    },
+    {
+      "id": "celestial-22",
+      "name": "龙众·紫鳞宝带",
+      "family": "龙众",
+      "description": "Strong mature male naga with plum-purple facial scales, two visible swept-back dragon horns, auburn beard, purple and emerald ceremonial armor and long gold-patterned silk panels, ornate pearl belt, carries a gold vessel shaped like a water drop.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 22: Strong mature male naga with plum-purple facial scales, two visible swept-back dragon horns, auburn beard, purple and emerald ceremonial armor and long gold-patterned silk panels, ornate pearl belt, carries a gold vessel shaped like a water drop.",
+      "file": "apps/web/public/cast/celestial/celestial-22.png",
+      "sha256": "68af60c9091a2fe53632f7443a7fe03cc40fac3a99a3d15fc92d98b03ff38f34"
+    },
+    {
+      "id": "celestial-23",
+      "name": "夜叉·青肤金甲",
+      "family": "夜叉",
+      "description": "Peaceful sturdy male yaksha guardian with turquoise-blue skin, small tusks, broad nose, two curled horns, thick dark hair, massive gold cloud-shaped ceremonial armor over red and royal-blue silk robes, jeweled belt, palms joined with a kind smile.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 23: Peaceful sturdy male yaksha guardian with turquoise-blue skin, small tusks, broad nose, two curled horns, thick dark hair, massive gold cloud-shaped ceremonial armor over red and royal-blue silk robes, jeweled belt, palms joined with a kind smile.",
+      "file": "apps/web/public/cast/celestial/celestial-23.png",
+      "sha256": "5d6ef1b09a81a18bf8d3c014453218961d60c80b7f87ccff310d9ecfeea22949"
+    },
+    {
+      "id": "celestial-24",
+      "name": "夜叉·朱肤宝卫",
+      "family": "夜叉",
+      "description": "Tall female yaksha guardian with warm red skin, two small forehead horns and subtle lower tusks, imposing gold and emerald shoulder armor, magenta pleated silk skirt with gold geometric borders, pearl crown, holds a sheathed curved sword pointed down.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 24: Tall female yaksha guardian with warm red skin, two small forehead horns and subtle lower tusks, imposing gold and emerald shoulder armor, magenta pleated silk skirt with gold geometric borders, pearl crown, holds a sheathed curved sword pointed down.",
+      "file": "apps/web/public/cast/celestial/celestial-24.png",
+      "sha256": "b42dfae859c60e7e1cc9e9d4ebe6ce267736bd4d4458eff72addd13af12f81bb"
+    },
+    {
+      "id": "celestial-25",
+      "name": "夜叉·碧肤四臂",
+      "family": "夜叉",
+      "description": "One benevolent four-armed yaksha with emerald-green skin and short ivory tusks, golden crown and copper hair, indigo and vermilion brocade guardian costume, two central hands joined in prayer and outer hands holding a jewel and lotus, exactly four clearly separated arms.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 25: One benevolent four-armed yaksha with emerald-green skin and short ivory tusks, golden crown and copper hair, indigo and vermilion brocade guardian costume, two central hands joined in prayer and outer hands holding a jewel and lotus, exactly four clearly separated arms.",
+      "file": "apps/web/public/cast/celestial/celestial-25.png",
+      "sha256": "9bf619d5c5da9d905f267054695a381916ce6477d0966f988b5d352ea2998ed4"
+    },
+    {
+      "id": "celestial-26",
+      "name": "夜叉·靛肤狮铠",
+      "family": "夜叉",
+      "description": "Broad stocky male yaksha with indigo skin, small gold-capped horns and expressive kind face, intricate gold lion shoulder armor, ochre and jade damask layered robe, amber necklaces and decorated boots, holds a golden ceremonial mace vertically resting beside one foot.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 26: Broad stocky male yaksha with indigo skin, small gold-capped horns and expressive kind face, intricate gold lion shoulder armor, ochre and jade damask layered robe, amber necklaces and decorated boots, holds a golden ceremonial mace vertically resting beside one foot.",
+      "file": "apps/web/public/cast/celestial/celestial-26.png",
+      "sha256": "a370dd6ae7480ddb97853850b9185efc37b93607842f8dfb0f43b6965a1adb91"
+    },
+    {
+      "id": "celestial-27",
+      "name": "乾闼婆·琵琶天乐",
+      "family": "乾闼婆",
+      "description": "Slender female gandharva celestial musician with warm brown skin and long dark braids, tall jeweled floral crown, coral-pink and peacock-green silk costume, elaborate gold chest chains and translucent gold-edged scarves, holding a beautifully inlaid upright pear-shaped pipa.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 27: Slender female gandharva celestial musician with warm brown skin and long dark braids, tall jeweled floral crown, coral-pink and peacock-green silk costume, elaborate gold chest chains and translucent gold-edged scarves, holding a beautifully inlaid upright pear-shaped pipa.",
+      "file": "apps/web/public/cast/celestial/celestial-27.png",
+      "sha256": "12ca033b5f9dea8573b70747e6c4f5606b5b8428a3c7fba68afa7970a1bb17a7"
+    },
+    {
+      "id": "celestial-28",
+      "name": "乾闼婆·箜篌香衣",
+      "family": "乾闼婆",
+      "description": "Male gandharva celestial musician with wavy dark hair and delicate kind features, asymmetrical lapis and saffron silk costume with fine gold floral embroidery, flower-and-gem crown, pearl ropes, carrying a small curved golden harp.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 28: Male gandharva celestial musician with wavy dark hair and delicate kind features, asymmetrical lapis and saffron silk costume with fine gold floral embroidery, flower-and-gem crown, pearl ropes, carrying a small curved golden harp.",
+      "file": "apps/web/public/cast/celestial/celestial-28.png",
+      "sha256": "15716f0aba656b2e9711b876681ed649345a16bfd4c0356e551f156130682601"
+    },
+    {
+      "id": "celestial-29",
+      "name": "乾闼婆·横笛彩帛",
+      "family": "乾闼婆",
+      "description": "Female gandharva with round face and black hair in a high bejeweled bun, emerald and purple patterned silk dress with long red-gold scarves, lavish gold bracelets and necklaces, holds a slender decorated bamboo flute horizontally at chest level, mouth relaxed smiling.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 29: Female gandharva with round face and black hair in a high bejeweled bun, emerald and purple patterned silk dress with long red-gold scarves, lavish gold bracelets and necklaces, holds a slender decorated bamboo flute horizontally at chest level, mouth relaxed smiling.",
+      "file": "apps/web/public/cast/celestial/celestial-29.png",
+      "sha256": "bdc34f9373722cbd9910231a665a073e8f32a62fe60fd0987ede9c63e4963cb0"
+    },
+    {
+      "id": "celestial-30",
+      "name": "阿修罗·四臂绛甲",
+      "family": "阿修罗",
+      "description": "One powerful yet peaceful four-armed male asura with copper-brown skin, tall crimson-gold crown, gold and burgundy ceremonial armor over turquoise silk trousers and embroidered long panels; central two hands joined, outer hands holding a closed fan and jewel, exactly four arms.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 30: One powerful yet peaceful four-armed male asura with copper-brown skin, tall crimson-gold crown, gold and burgundy ceremonial armor over turquoise silk trousers and embroidered long panels; central two hands joined, outer hands holding a closed fan and jewel, exactly four arms.",
+      "file": "apps/web/public/cast/celestial/celestial-30.png",
+      "sha256": "71a29a1a4f7c548794249025e3c6108fb333dc93bc5d19ac101382c4afc2a814"
+    },
+    {
+      "id": "celestial-31",
+      "name": "阿修罗·碧甲宝冠",
+      "family": "阿修罗",
+      "description": "Strong feminine asura noble with dark blue-green skin and two subtle curved horns, splendid gold emerald-studded battle crown, green-gold engraved cuirass and heavy crimson silk drapery, fine pearl arm chains, holds a lowered decorative shield without aggression.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 31: Strong feminine asura noble with dark blue-green skin and two subtle curved horns, splendid gold emerald-studded battle crown, green-gold engraved cuirass and heavy crimson silk drapery, fine pearl arm chains, holds a lowered decorative shield without aggression.",
+      "file": "apps/web/public/cast/celestial/celestial-31.png",
+      "sha256": "36ea33267f680f51fb03ab2827a734b1a65adf871b48203e03224142c73e69f0"
+    },
+    {
+      "id": "celestial-32",
+      "name": "阿修罗·玄金重铠",
+      "family": "阿修罗",
+      "description": "Very tall broad male asura with slate-violet skin and black mane-like hair, intricate black-and-gold ornamental armor with coral insets, purple and orange brocade mantle, jeweled pointed crown, large hoop earrings, a closed golden ceremonial staff held calmly.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 32: Very tall broad male asura with slate-violet skin and black mane-like hair, intricate black-and-gold ornamental armor with coral insets, purple and orange brocade mantle, jeweled pointed crown, large hoop earrings, a closed golden ceremonial staff held calmly.",
+      "file": "apps/web/public/cast/celestial/celestial-32.png",
+      "sha256": "aea31909a7e4358a83edb32f82713bc61a385bbc2414344e42955fe84c72e100"
+    },
+    {
+      "id": "celestial-33",
+      "name": "迦楼罗·金羽宝翼",
+      "family": "迦楼罗",
+      "description": "Garuda bird-headed noble with a refined golden eagle face and curved beak, kind alert eyes, large golden-feathered wings folded visibly behind shoulders, muscular humanoid body, ruby and lapis gold-embroidered ceremonial robes, bejeweled crown and golden bird feet, hands joined.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 33: Garuda bird-headed noble with a refined golden eagle face and curved beak, kind alert eyes, large golden-feathered wings folded visibly behind shoulders, muscular humanoid body, ruby and lapis gold-embroidered ceremonial robes, bejeweled crown and golden bird feet, hands joined.",
+      "file": "apps/web/public/cast/celestial/celestial-33.png",
+      "sha256": "3ca5325f5b43b64120c1f10963f1077d610911a9b968be61ac8543fd6e8df155"
+    },
+    {
+      "id": "celestial-34",
+      "name": "迦楼罗·赤羽珠甲",
+      "family": "迦楼罗",
+      "description": "Feminine garuda with clearly avian red-gold face and small curved beak, ornate crest of vermilion feathers, folded crimson and bronze feather wings, teal and gold armored bodice over rich purple embroidered skirt, jeweled talons visible, holding a golden bowl.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 34: Feminine garuda with clearly avian red-gold face and small curved beak, ornate crest of vermilion feathers, folded crimson and bronze feather wings, teal and gold armored bodice over rich purple embroidered skirt, jeweled talons visible, holding a golden bowl.",
+      "file": "apps/web/public/cast/celestial/celestial-34.png",
+      "sha256": "90f18eb2e579b1ddb6894b545eb0f1003666e30d41f5bf417b7afcce0e94a9f0"
+    },
+    {
+      "id": "celestial-35",
+      "name": "迦楼罗·碧羽金绶",
+      "family": "迦楼罗",
+      "description": "Silver-beaked garuda male with sapphire and teal bird plumage, folded blue-green feather wings framing body, elaborate gold feather crown, brilliant yellow silk stole and indigo brocade robe with gold borders, emerald necklace, taloned feet, holding an incense vessel.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 35: Silver-beaked garuda male with sapphire and teal bird plumage, folded blue-green feather wings framing body, elaborate gold feather crown, brilliant yellow silk stole and indigo brocade robe with gold borders, emerald necklace, taloned feet, holding an incense vessel.",
+      "file": "apps/web/public/cast/celestial/celestial-35.png",
+      "sha256": "93d96f839b7954eb67c6f3c70be868d77923281d8bb6e4ef5faace673bbaecab"
+    },
+    {
+      "id": "celestial-36",
+      "name": "紧那罗·独角琴侍",
+      "family": "紧那罗",
+      "description": "Graceful human-faced male kinnara musician with ONE clearly visible short pearl-colored horn at the center of forehead, long black hair, ornate low gold diadem around horn, emerald and carmine brocade robes, gold jeweled collar, carrying an ornate long-necked lute.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 36: Graceful human-faced male kinnara musician with ONE clearly visible short pearl-colored horn at the center of forehead, long black hair, ornate low gold diadem around horn, emerald and carmine brocade robes, gold jeweled collar, carrying an ornate long-necked lute.",
+      "file": "apps/web/public/cast/celestial/celestial-36.png",
+      "sha256": "a3d02219cdf6e986b639f9e1bb2afcb82e0bfe612423b325fc53f83ff6e34729"
+    },
+    {
+      "id": "celestial-37",
+      "name": "紧那罗·独角花铃",
+      "family": "紧那罗",
+      "description": "Human-faced female kinnara with ONE curved golden forehead horn, high side-braided hair with ruby floral ornaments, turquoise and peach-pink silk ceremonial dress woven with golden vines, pearl chest chains, holding a pair of small ornamental golden bells.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 37: Human-faced female kinnara with ONE curved golden forehead horn, high side-braided hair with ruby floral ornaments, turquoise and peach-pink silk ceremonial dress woven with golden vines, pearl chest chains, holding a pair of small ornamental golden bells.",
+      "file": "apps/web/public/cast/celestial/celestial-37.png",
+      "sha256": "603b5fdc178c9899e00df185c9b0416b0d0a21b88f1f7bc28c602143d61712b8"
+    },
+    {
+      "id": "celestial-38",
+      "name": "紧那罗·独角银箫",
+      "family": "紧那罗",
+      "description": "Mature androgynous kinnara with ONE short jade-green forehead horn, soft round smiling face, silver-black hair, purple and ivory richly gold-embroidered robes with elaborate pleated sleeves, sapphire crown framing horn, holding a silver flute diagonally.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 38: Mature androgynous kinnara with ONE short jade-green forehead horn, soft round smiling face, silver-black hair, purple and ivory richly gold-embroidered robes with elaborate pleated sleeves, sapphire crown framing horn, holding a silver flute diagonally.",
+      "file": "apps/web/public/cast/celestial/celestial-38.png",
+      "sha256": "e430f92be781003572a7fa74bbea8da50306e15d77cb8ee677606dc77705bae9"
+    },
+    {
+      "id": "celestial-39",
+      "name": "摩睺罗伽·青蟒金裙",
+      "family": "摩睺罗伽",
+      "description": "One mahoraga great serpent spirit: graceful humanoid female upper body with green scaled temples and unmistakable single coiled emerald snake tail instead of legs. Rich gold and coral embroidered wrapped silk, ornate jeweled crown, pearl collar, bangles, palms joined. Full tail and crown visible.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 39: One mahoraga great serpent spirit: graceful humanoid female upper body with green scaled temples and unmistakable single coiled emerald snake tail instead of legs. Rich gold and coral embroidered wrapped silk, ornate jeweled crown, pearl collar, bangles, palms joined. Full tail and crown visible.",
+      "file": "apps/web/public/cast/celestial/celestial-39.png",
+      "sha256": "2def4717aceb89e393df7d9f3569fd1775e946b4dda04d0b4baaa1e104319f27"
+    },
+    {
+      "id": "celestial-40",
+      "name": "摩睺罗伽·乌鳞宝袍",
+      "family": "摩睺罗伽",
+      "description": "Male mahoraga serpent noble with dark blue scales, humanlike gentle face, golden snake-shaped crown, lavish saffron and purple brocade robe on upper body, unmistakable thick black-and-gold coiled snake tail below waist, gold ornamental bands around tail, holding a jade jewel.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 40: Male mahoraga serpent noble with dark blue scales, humanlike gentle face, golden snake-shaped crown, lavish saffron and purple brocade robe on upper body, unmistakable thick black-and-gold coiled snake tail below waist, gold ornamental bands around tail, holding a jade jewel.",
+      "file": "apps/web/public/cast/celestial/celestial-40.png",
+      "sha256": "51917807e7cb62e4e79c2912763626b314061471e36ae8e0b196572f1e3d0e63"
+    },
+    {
+      "id": "celestial-41",
+      "name": "摩睺罗伽·白蟒璎珞",
+      "family": "摩睺罗伽",
+      "description": "One feminine mahoraga with pearl-white snake scales on neck and cheeks, bright blue almond eyes, elaborate gold ruby headpiece, red and emerald draped ceremonial silks, layered bead garlands, one clearly coiled white serpent tail instead of legs, holds a small floral offering.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 41: One feminine mahoraga with pearl-white snake scales on neck and cheeks, bright blue almond eyes, elaborate gold ruby headpiece, red and emerald draped ceremonial silks, layered bead garlands, one clearly coiled white serpent tail instead of legs, holds a small floral offering.",
+      "file": "apps/web/public/cast/celestial/celestial-41.png",
+      "sha256": "0ddfa782dc8f6f2f122418e8140b75456ad724747b542349a2f0ba640943f3e5"
+    },
+    {
+      "id": "celestial-42",
+      "name": "海神·珊瑚潮衣",
+      "family": "自然神众",
+      "description": "Ocean deity, regal blue-skinned woman with coral-branch gold crown, magnificent deep teal layered robe densely embroidered with foaming golden waves, pearl nets and seashell collar, holds a large white conch, broad sea-blue sleeves.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 42: Ocean deity, regal blue-skinned woman with coral-branch gold crown, magnificent deep teal layered robe densely embroidered with foaming golden waves, pearl nets and seashell collar, holds a large white conch, broad sea-blue sleeves.",
+      "file": "apps/web/public/cast/celestial/celestial-42.png",
+      "sha256": "4f91a9b17a291b329408f68a1a9eb1f390689848983d78cf6961c96f4be8b133"
+    },
+    {
+      "id": "celestial-43",
+      "name": "江神·碧流金绣",
+      "family": "自然神众",
+      "description": "River deity, middle-aged male with jade-tinted skin and long black beard, tall gold crown shaped like flowing reeds, turquoise and crimson embroidered robes with silver water-current patterns, jade belt pendants, holds a narrow golden river-shaped scepter.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 43: River deity, middle-aged male with jade-tinted skin and long black beard, tall gold crown shaped like flowing reeds, turquoise and crimson embroidered robes with silver water-current patterns, jade belt pendants, holds a narrow golden river-shaped scepter.",
+      "file": "apps/web/public/cast/celestial/celestial-43.png",
+      "sha256": "3590054d794cf27645807a7b57c6bf31671b8b4f784290460f34c411694a6966"
+    },
+    {
+      "id": "celestial-44",
+      "name": "河神·银浪珠佩",
+      "family": "自然神众",
+      "description": "River goddess with pale blue skin, black hair threaded with silver pearls, crescent-shaped gold crown with aquamarines, cobalt and pearl-gold layered silk garment with wave edging, shell bracelets, holds a blue crystal vase.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 44: River goddess with pale blue skin, black hair threaded with silver pearls, crescent-shaped gold crown with aquamarines, cobalt and pearl-gold layered silk garment with wave edging, shell bracelets, holds a blue crystal vase.",
+      "file": "apps/web/public/cast/celestial/celestial-44.png",
+      "sha256": "166c5b162041e50661038280290a8608885e08b5ca5d550ecf9330b014015b3b"
+    },
+    {
+      "id": "celestial-45",
+      "name": "树神·宝叶披衣",
+      "family": "自然神众",
+      "description": "Tree spirit with human face and visible bark-like bronze textures on temples and forearms, living branch-shaped golden crown with emerald leaves, green and burgundy robes densely embroidered with golden leaves, long vines of pearl jewelry, holds a leafy golden branch.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 45: Tree spirit with human face and visible bark-like bronze textures on temples and forearms, living branch-shaped golden crown with emerald leaves, green and burgundy robes densely embroidered with golden leaves, long vines of pearl jewelry, holds a leafy golden branch.",
+      "file": "apps/web/public/cast/celestial/celestial-45.png",
+      "sha256": "d4d729521d5816cf5844cc3ee1ca83e21bc0b230c4108c4e973e6d77636eeaf2"
+    },
+    {
+      "id": "celestial-46",
+      "name": "山神·层峦宝甲",
+      "family": "自然神众",
+      "description": "Mountain guardian, stocky elder male with stone-gray skin and silver beard, tall gold crown shaped like overlapping peaks, dark green and amber-gold heavy embroidered robes with geometric rock motifs, crystal shoulder guards, holds a faceted mountain-shaped jewel.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 46: Mountain guardian, stocky elder male with stone-gray skin and silver beard, tall gold crown shaped like overlapping peaks, dark green and amber-gold heavy embroidered robes with geometric rock motifs, crystal shoulder guards, holds a faceted mountain-shaped jewel.",
+      "file": "apps/web/public/cast/celestial/celestial-46.png",
+      "sha256": "1780a21910e19ffa5db331d70b05d0116de03dbf73b75e49bdd6b78ed36bcb16"
+    },
+    {
+      "id": "celestial-47",
+      "name": "地神·琥珀地锦",
+      "family": "自然神众",
+      "description": "Earth goddess, serene mature woman with warm ochre skin, lotus-and-grain gold crown, rich terracotta and jade formal silk dress woven with golden earth medallions, large amber necklaces and broad engraved gold belt, holds a shallow golden bowl of gems.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 47: Earth goddess, serene mature woman with warm ochre skin, lotus-and-grain gold crown, rich terracotta and jade formal silk dress woven with golden earth medallions, large amber necklaces and broad engraved gold belt, holds a shallow golden bowl of gems.",
+      "file": "apps/web/public/cast/celestial/celestial-47.png",
+      "sha256": "01f74c74c2209d8ed5555774f72713a820b6e44739e58bd6884fe48f0eb23c5b"
+    },
+    {
+      "id": "celestial-48",
+      "name": "川泽神·芦翠银纹",
+      "family": "自然神众",
+      "description": "Wetland deity with subtly green-blue skin, crown of golden reeds and pearl drops, layered emerald and silver-blue silk robes embroidered with water lilies, coral sash and jade chest ornament, holding a lotus pod and long reeds.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 48: Wetland deity with subtly green-blue skin, crown of golden reeds and pearl drops, layered emerald and silver-blue silk robes embroidered with water lilies, coral sash and jade chest ornament, holding a lotus pod and long reeds.",
+      "file": "apps/web/public/cast/celestial/celestial-48.png",
+      "sha256": "57d0627aed928dbc51284fd313babcad00dba454892b1c3bbede317c84b51596"
+    },
+    {
+      "id": "celestial-49",
+      "name": "苗稼神·嘉禾金绶",
+      "family": "自然神众",
+      "description": "Harvest deity, smiling adult woman with golden-brown skin, elaborate gold rice-ear crown with rubies, luxuriant golden yellow and deep emerald embroidered dress with red silk sash, grain-shaped gold necklaces, carries a bundle of ripe rice in both arms.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 49: Harvest deity, smiling adult woman with golden-brown skin, elaborate gold rice-ear crown with rubies, luxuriant golden yellow and deep emerald embroidered dress with red silk sash, grain-shaped gold necklaces, carries a bundle of ripe rice in both arms.",
+      "file": "apps/web/public/cast/celestial/celestial-49.png",
+      "sha256": "0ba0ae68ab4b1908d3976d311eceedfbc9ebd3e03e4f6389198b668d17a62ac1"
+    },
+    {
+      "id": "celestial-50",
+      "name": "昼神·日轮华冠",
+      "family": "自然神众",
+      "description": "Day spirit, tall male with luminous warm bronze complexion and black hair, gold sun-ray-shaped crown but no halo, brilliant scarlet and orange brocade robes richly embroidered with golden radiating motifs, turquoise neck jewels, holds an ornate gold sun-shaped emblem.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 50: Day spirit, tall male with luminous warm bronze complexion and black hair, gold sun-ray-shaped crown but no halo, brilliant scarlet and orange brocade robes richly embroidered with golden radiating motifs, turquoise neck jewels, holds an ornate gold sun-shaped emblem.",
+      "file": "apps/web/public/cast/celestial/celestial-50.png",
+      "sha256": "0e6b32fe6297553d445cefcecbe00b33709fc48c674e34e6e4ecb8bff08a0c34"
+    },
+    {
+      "id": "celestial-51",
+      "name": "夜神·星罗珠衣",
+      "family": "自然神众",
+      "description": "Night spirit, beautiful adult woman with deep indigo complexion and silvery hair, crescent crown of gold and pearls, rich midnight blue and violet silk dress embroidered with tiny golden stars, long pearl chains and gold bracelets, holding a covered gold lantern.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 51: Night spirit, beautiful adult woman with deep indigo complexion and silvery hair, crescent crown of gold and pearls, rich midnight blue and violet silk dress embroidered with tiny golden stars, long pearl chains and gold bracelets, holding a covered gold lantern.",
+      "file": "apps/web/public/cast/celestial/celestial-51.png",
+      "sha256": "2cedb5fb487c973c51a30931d8f1e0586ab72e49c3440af696bbdfbb2f98a454"
+    },
+    {
+      "id": "celestial-52",
+      "name": "空神·云绫天帛",
+      "family": "自然神众",
+      "description": "Sky spirit, androgynous person with pale blue complexion and long flowing black hair, airy ornate cloud-shaped gold diadem, flowing cobalt and rose-gold layered silks with cloud embroidery, long pale turquoise scarves, layered gemstone shoulder chains, holds a crystal orb.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 52: Sky spirit, androgynous person with pale blue complexion and long flowing black hair, airy ornate cloud-shaped gold diadem, flowing cobalt and rose-gold layered silks with cloud embroidery, long pale turquoise scarves, layered gemstone shoulder chains, holds a crystal orb.",
+      "file": "apps/web/public/cast/celestial/celestial-52.png",
+      "sha256": "774c4f699b899b346f0103876e6e12294a2d0a77e42b2e7c064a9b288cab0496"
+    },
+    {
+      "id": "celestial-53",
+      "name": "天神·虹锦宝服",
+      "family": "自然神众",
+      "description": "Sky deity, regal male with warm brown complexion, elaborate five-point gold jeweled crown, rich emerald and vermilion celestial court robes with iridescent gold brocade, oversized pearl and ruby chest ornaments, gentle open-handed greeting.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 53: Sky deity, regal male with warm brown complexion, elaborate five-point gold jeweled crown, rich emerald and vermilion celestial court robes with iridescent gold brocade, oversized pearl and ruby chest ornaments, gentle open-handed greeting.",
+      "file": "apps/web/public/cast/celestial/celestial-53.png",
+      "sha256": "d68c33567d3854cd22236912771b9132fc13835d3a45df6500197f0240ff59e5"
+    },
+    {
+      "id": "celestial-54",
+      "name": "饮食神·宝盘供果",
+      "family": "自然神众",
+      "description": "Nourishment deity, cheerful plump woman with softly smiling face, gold crown with pearl fruit-shaped pendants, magnificent magenta and gold embroidered dress, teal cape and brocade waist panels, layered amber jewelry, carries a golden platter with colorful fruit.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 54: Nourishment deity, cheerful plump woman with softly smiling face, gold crown with pearl fruit-shaped pendants, magnificent magenta and gold embroidered dress, teal cape and brocade waist panels, layered amber jewelry, carries a golden platter with colorful fruit.",
+      "file": "apps/web/public/cast/celestial/celestial-54.png",
+      "sha256": "85a5b3477082436e6b7b759e0ae6577145d0aae7a1fd7cf3bb264469b003f84d"
+    },
+    {
+      "id": "celestial-55",
+      "name": "草木神·百卉璎珞",
+      "family": "自然神众",
+      "description": "Flora spirit, youthful adult with soft green complexion and leaf-shaped ears, elaborate crown of gold flowers, jade leaves and coral blossoms, flowing deep green and pink gold-embroidered silk robes, pearl garlands and gold vine armlets, holds a bouquet of sacred flowers.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 55: Flora spirit, youthful adult with soft green complexion and leaf-shaped ears, elaborate crown of gold flowers, jade leaves and coral blossoms, flowing deep green and pink gold-embroidered silk robes, pearl garlands and gold vine armlets, holds a bouquet of sacred flowers.",
+      "file": "apps/web/public/cast/celestial/celestial-55.png",
+      "sha256": "937cf539e27da43418b8f542dbbfd87bb526f842349b2e0d622d51ea82a91a57"
+    },
+    {
+      "id": "celestial-56",
+      "name": "慈心鬼王眷属·赤金护衣",
+      "family": "鬼神众",
+      "description": "Anonymous benevolent ghost court attendant with pale turquoise skin, subtle ivory tusks and curled side horns, elaborate red-gold lotus crown, luxurious red and ivory brocade long robes, engraved gold shoulder collar, palms gently joined, kindly smiling face.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 56: Anonymous benevolent ghost court attendant with pale turquoise skin, subtle ivory tusks and curled side horns, elaborate red-gold lotus crown, luxurious red and ivory brocade long robes, engraved gold shoulder collar, palms gently joined, kindly smiling face.",
+      "file": "apps/web/public/cast/celestial/celestial-56.png",
+      "sha256": "0bfd39262f9eb3b318a2eb0bf7c7d0c064a5759737d459ceb4778a8fa02ebd2d"
+    },
+    {
+      "id": "celestial-57",
+      "name": "福利鬼王眷属·宝藏璎珞",
+      "family": "鬼神众",
+      "description": "Stocky smiling ghost noble with golden-ochre skin, tiny tusks and broad face, rich purple and emerald embroidered robes, tall gem-filled gold crown, heavy jewel necklaces and carved belt, carries a lidded golden treasure bowl.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 57: Stocky smiling ghost noble with golden-ochre skin, tiny tusks and broad face, rich purple and emerald embroidered robes, tall gem-filled gold crown, heavy jewel necklaces and carved belt, carries a lidded golden treasure bowl.",
+      "file": "apps/web/public/cast/celestial/celestial-57.png",
+      "sha256": "0d951f891548496c5c50a41e655a15b5907f35d2304e75a3dc7ac6f1a048ffb3"
+    },
+    {
+      "id": "celestial-58",
+      "name": "大爱敬鬼王眷属·绀青礼衣",
+      "family": "鬼神众",
+      "description": "Tall feminine ghost court attendant with light violet skin, two tiny gold-tipped horns, magnificent azure and coral formal robes with gold arabesque borders, high golden crown and pearl strands, respectfully holding a folded crimson brocade offering.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 58: Tall feminine ghost court attendant with light violet skin, two tiny gold-tipped horns, magnificent azure and coral formal robes with gold arabesque borders, high golden crown and pearl strands, respectfully holding a folded crimson brocade offering.",
+      "file": "apps/web/public/cast/celestial/celestial-58.png",
+      "sha256": "93b80cdf4d2a62d0943c396cfc8c29164bf8cd1cb923c346e030435d3770e494"
+    },
+    {
+      "id": "celestial-59",
+      "name": "摄毒鬼王眷属·碧玉金甲",
+      "family": "鬼神众",
+      "description": "Peaceful male ghost guardian with jade-green skin and two short black horns, distinct small ivory tusks, emerald and black-gold ceremonial armor over purple patterned silk, jade protective ornaments, carries a sealed ornate medicinal flask, kind natural smile.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 59: Peaceful male ghost guardian with jade-green skin and two short black horns, distinct small ivory tusks, emerald and black-gold ceremonial armor over purple patterned silk, jade protective ornaments, carries a sealed ornate medicinal flask, kind natural smile.",
+      "file": "apps/web/public/cast/celestial/celestial-59.png",
+      "sha256": "74ecbe42240357578aa99fa9d9ef8b2baa72f55dbda70381679b60253dc45c07"
+    },
+    {
+      "id": "celestial-60",
+      "name": "恶目鬼王眷属·三目宝卫",
+      "family": "鬼神众",
+      "description": "Anonymous three-eyed ghost guardian with copper-red skin, one clear small third eye on forehead, broad dignified face and mild smile, elaborate gold crown above third eye, dark indigo and ruby ornamental armor with gold brocade lower robes, hands clasped calmly.",
+      "prompt": "Use case: stylized-concept. Asset type: ONE full-body transparent character cutout for a Chinese Buddhist celestial assembly in an existing 3D environment. Match the reference's exquisite realistic Chinese devotional fantasy rendering: graceful lifelike face, gentle natural smile, detailed embroidered silk, sculpted gold filigree, real pearls and gemstones, luminous but richly saturated ceremonial colors, soft warm photographic light, crisp natural fabric folds. The reference is style/material guidance only, NOT the same person. Anonymous celestial attendee, not a Buddha or named bodhisattva. New distinctive identity and clothing silhouette. Entire crown, feet, sleeves and accessories in frame, upright frontal or subtle 3/4 standing pose, neutral eye-level camera, feet aligned at bottom, generous transparent margin. One person only, no scenery, no floor plane, no pedestal, no halo disk, no text, no border, no watermark. Truly transparent alpha background, no white rectangle or checkerboard.\nSubject 60: Anonymous three-eyed ghost guardian with copper-red skin, one clear small third eye on forehead, broad dignified face and mild smile, elaborate gold crown above third eye, dark indigo and ruby ornamental armor with gold brocade lower robes, hands clasped calmly.",
+      "file": "apps/web/public/cast/celestial/celestial-60.png",
+      "sha256": "7697341bc470dc45620619f73be3917a6a1038e6abfb4b784588b96d1de74c18"
+    }
+  ],
+  "imageAudit": [
+    {
+      "id": "celestial-01",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5254119481497309,
+      "sourceBox": [
+        143,
+        2,
+        907,
+        1422
+      ],
+      "sha256": "fb4321563aa6d5a42fddc255ba7b3b977e670c76367219488c310b57d03ac51f"
+    },
+    {
+      "id": "celestial-02",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.4637850645584689,
+      "sourceBox": [
+        95,
+        3,
+        1000,
+        1440
+      ],
+      "sha256": "1c255ea6950440e79dcef8f9deff5f5a0c3c694e42c73728beafadbd30aae89f"
+    },
+    {
+      "id": "celestial-03",
+      "size": [
+        1034,
+        1521
+      ],
+      "alphaZeroFraction": 0.44614341832017773,
+      "sourceBox": [
+        114,
+        5,
+        897,
+        1512
+      ],
+      "sha256": "c7ca52a6e1dc16a925647c0be59bf8d53038ab9408c7360b4407c452cc17f106"
+    },
+    {
+      "id": "celestial-04",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.2485081346723238,
+      "sourceBox": [
+        98,
+        0,
+        956,
+        1432
+      ],
+      "sha256": "6de03b1af905a81b6528aa625e0ca4ccce9eefd50fcf1bbb24240cbbd455a1de"
+    },
+    {
+      "id": "celestial-05",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5498706541314368,
+      "sourceBox": [
+        160,
+        0,
+        907,
+        1437
+      ],
+      "sha256": "f09e1d0f4fe1046e081191bb5e555fb6e8fddecc5891d1c4c735c83474026e4b"
+    },
+    {
+      "id": "celestial-06",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.47307520120468444,
+      "sourceBox": [
+        28,
+        0,
+        1047,
+        1437
+      ],
+      "sha256": "558883b93d8731b7747d7210a5e8d762297b69bcc176371f42411e534219e3bd"
+    },
+    {
+      "id": "celestial-07",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.4840206342907726,
+      "sourceBox": [
+        101,
+        6,
+        930,
+        1443
+      ],
+      "sha256": "d2d0d2dd3d2ef0d7253fcd842884de557b1c5cfee01817a06d25169ed8532d16"
+    },
+    {
+      "id": "celestial-08",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5176645503291515,
+      "sourceBox": [
+        159,
+        0,
+        927,
+        1443
+      ],
+      "sha256": "a2e30388024f71dc2cb4bd5703b04f5f1d47259638fdd51e1370ee24e1ee546e"
+    },
+    {
+      "id": "celestial-09",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.47426478068033856,
+      "sourceBox": [
+        102,
+        1,
+        899,
+        1527
+      ],
+      "sha256": "d706544e46690175e243502b2615635cf94dc2ee7d869c2b57523e4a7f503c2c"
+    },
+    {
+      "id": "celestial-10",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5340954183327737,
+      "sourceBox": [
+        137,
+        0,
+        931,
+        1441
+      ],
+      "sha256": "4f6c76c619c7710dd9dbaaa1e8ee58c3cb8002b25f2d7421bd06ec50f7298b90"
+    },
+    {
+      "id": "celestial-11",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.5344797770182291,
+      "sourceBox": [
+        148,
+        6,
+        858,
+        1512
+      ],
+      "sha256": "40d821e31ba6545eefeff33af0fc92d4b2f4697f1549f8a505537182a3200529"
+    },
+    {
+      "id": "celestial-12",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5741093322344658,
+      "sourceBox": [
+        199,
+        6,
+        872,
+        1427
+      ],
+      "sha256": "38635981a9432b236e830e6eb7be4c9775098fb75e2df250a7c743a0df878936"
+    },
+    {
+      "id": "celestial-13",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5395490573140828,
+      "sourceBox": [
+        164,
+        0,
+        868,
+        1434
+      ],
+      "sha256": "9f82c1e623f6b38bc226b2fbb821450cc3c08672d09c4dd4c8aae4cc08731448"
+    },
+    {
+      "id": "celestial-14",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.48911943062381086,
+      "sourceBox": [
+        109,
+        0,
+        953,
+        1431
+      ],
+      "sha256": "3ca6ecf7ce306afbea95f4e93bad9649ca314a54fdf0eccef66db8d7ca30a307"
+    },
+    {
+      "id": "celestial-15",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.4910125732421875,
+      "sourceBox": [
+        129,
+        0,
+        880,
+        1510
+      ],
+      "sha256": "b4e19a3fb40376bd79746f188b0622093bd4e72c9b0f7ce40cd4fdda8b8d42ab"
+    },
+    {
+      "id": "celestial-16",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.4556986490885417,
+      "sourceBox": [
+        69,
+        0,
+        954,
+        1516
+      ],
+      "sha256": "53dcd68357c94589abac4c54ee138ebad0bbdfeb3ffa3b283aa94bc12b786d5b"
+    },
+    {
+      "id": "celestial-17",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.510162617136229,
+      "sourceBox": [
+        169,
+        6,
+        879,
+        1433
+      ],
+      "sha256": "aca44d7841904aa8947d67e92bc284daf09884d54a2568995e328314367412af"
+    },
+    {
+      "id": "celestial-18",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5041843452072078,
+      "sourceBox": [
+        128,
+        8,
+        951,
+        1434
+      ],
+      "sha256": "7d760c926e081fcc52418d72a85f301a9e8afe2908cbfc1667b25e3c270653b8"
+    },
+    {
+      "id": "celestial-19",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.4150409698486328,
+      "sourceBox": [
+        61,
+        6,
+        964,
+        1525
+      ],
+      "sha256": "66bfc5dc35fc776ad4de9e29ce291f808fbb8e6fc52e0a22e6428d2065b44ff0"
+    },
+    {
+      "id": "celestial-20",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.570128481019098,
+      "sourceBox": [
+        220,
+        6,
+        855,
+        1428
+      ],
+      "sha256": "a6bb0c468e35eca66a2646547bce20af9af5c15e77b98968b81bcf6e122d5217"
+    },
+    {
+      "id": "celestial-21",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.542924513903727,
+      "sourceBox": [
+        171,
+        6,
+        916,
+        1432
+      ],
+      "sha256": "d20951a7114e3338ba830786d8d5ae7f67465e804f9ed78999e563359adf4254"
+    },
+    {
+      "id": "celestial-22",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.48070177446760887,
+      "sourceBox": [
+        116,
+        2,
+        919,
+        1434
+      ],
+      "sha256": "68af60c9091a2fe53632f7443a7fe03cc40fac3a99a3d15fc92d98b03ff38f34"
+    },
+    {
+      "id": "celestial-23",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.3807143656583539,
+      "sourceBox": [
+        112,
+        0,
+        958,
+        1443
+      ],
+      "sha256": "5d6ef1b09a81a18bf8d3c014453218961d60c80b7f87ccff310d9ecfeea22949"
+    },
+    {
+      "id": "celestial-24",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.5120340983072916,
+      "sourceBox": [
+        131,
+        12,
+        869,
+        1506
+      ],
+      "sha256": "b42dfae859c60e7e1cc9e9d4ebe6ce267736bd4d4458eff72addd13af12f81bb"
+    },
+    {
+      "id": "celestial-25",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.45828500351027135,
+      "sourceBox": [
+        95,
+        3,
+        990,
+        1437
+      ],
+      "sha256": "9bf619d5c5da9d905f267054695a381916ce6477d0966f988b5d352ea2998ed4"
+    },
+    {
+      "id": "celestial-26",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.3999871544417651,
+      "sourceBox": [
+        67,
+        4,
+        1020,
+        1437
+      ],
+      "sha256": "a370dd6ae7480ddb97853850b9185efc37b93607842f8dfb0f43b6965a1adb91"
+    },
+    {
+      "id": "celestial-27",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5517135465950368,
+      "sourceBox": [
+        181,
+        5,
+        892,
+        1422
+      ],
+      "sha256": "12ca033b5f9dea8573b70747e6c4f5606b5b8428a3c7fba68afa7970a1bb17a7"
+    },
+    {
+      "id": "celestial-28",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5208212508775678,
+      "sourceBox": [
+        136,
+        9,
+        936,
+        1436
+      ],
+      "sha256": "15716f0aba656b2e9711b876681ed649345a16bfd4c0356e551f156130682601"
+    },
+    {
+      "id": "celestial-29",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5321240702868247,
+      "sourceBox": [
+        156,
+        5,
+        932,
+        1440
+      ],
+      "sha256": "bdc34f9373722cbd9910231a665a073e8f32a62fe60fd0987ede9c63e4963cb0"
+    },
+    {
+      "id": "celestial-30",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.46554846718150644,
+      "sourceBox": [
+        152,
+        0,
+        933,
+        1439
+      ],
+      "sha256": "71a29a1a4f7c548794249025e3c6108fb333dc93bc5d19ac101382c4afc2a814"
+    },
+    {
+      "id": "celestial-31",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.4516588846842448,
+      "sourceBox": [
+        52,
+        3,
+        919,
+        1520
+      ],
+      "sha256": "36ea33267f680f51fb03ab2827a734b1a65adf871b48203e03224142c73e69f0"
+    },
+    {
+      "id": "celestial-32",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.4452044169108073,
+      "sourceBox": [
+        66,
+        12,
+        940,
+        1511
+      ],
+      "sha256": "aea31909a7e4358a83edb32f82713bc61a385bbc2414344e42955fe84c72e100"
+    },
+    {
+      "id": "celestial-33",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.39555543685072697,
+      "sourceBox": [
+        86,
+        0,
+        985,
+        1432
+      ],
+      "sha256": "3ca5325f5b43b64120c1f10963f1077d610911a9b968be61ac8543fd6e8df155"
+    },
+    {
+      "id": "celestial-34",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.53533291617065,
+      "sourceBox": [
+        194,
+        4,
+        863,
+        1441
+      ],
+      "sha256": "90f18eb2e579b1ddb6894b545eb0f1003666e30d41f5bf417b7afcce0e94a9f0"
+    },
+    {
+      "id": "celestial-35",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.4653786768820651,
+      "sourceBox": [
+        146,
+        8,
+        907,
+        1439
+      ],
+      "sha256": "93d96f839b7954eb67c6f3c70be868d77923281d8bb6e4ef5faace673bbaecab"
+    },
+    {
+      "id": "celestial-36",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5044622416898141,
+      "sourceBox": [
+        142,
+        8,
+        905,
+        1425
+      ],
+      "sha256": "a3d02219cdf6e986b639f9e1bb2afcb82e0bfe612423b325fc53f83ff6e34729"
+    },
+    {
+      "id": "celestial-37",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.48924979396233326,
+      "sourceBox": [
+        116,
+        9,
+        986,
+        1439
+      ],
+      "sha256": "603b5fdc178c9899e00df185c9b0416b0d0a21b88f1f7bc28c602143d61712b8"
+    },
+    {
+      "id": "celestial-38",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5463584750160252,
+      "sourceBox": [
+        179,
+        7,
+        863,
+        1425
+      ],
+      "sha256": "e430f92be781003572a7fa74bbea8da50306e15d77cb8ee677606dc77705bae9"
+    },
+    {
+      "id": "celestial-39",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5427458207421426,
+      "sourceBox": [
+        134,
+        0,
+        909,
+        1439
+      ],
+      "sha256": "2def4717aceb89e393df7d9f3569fd1775e946b4dda04d0b4baaa1e104319f27"
+    },
+    {
+      "id": "celestial-40",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.49914150972192545,
+      "sourceBox": [
+        141,
+        3,
+        932,
+        1435
+      ],
+      "sha256": "51917807e7cb62e4e79c2912763626b314061471e36ae8e0b196572f1e3d0e63"
+    },
+    {
+      "id": "celestial-41",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.4418821159305272,
+      "sourceBox": [
+        69,
+        5,
+        1018,
+        1438
+      ],
+      "sha256": "0ddfa782dc8f6f2f122418e8140b75456ad724747b542349a2f0ba640943f3e5"
+    },
+    {
+      "id": "celestial-42",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.5210959677665516,
+      "sourceBox": [
+        139,
+        9,
+        937,
+        1429
+      ],
+      "sha256": "4f91a9b17a291b329408f68a1a9eb1f390689848983d78cf6961c96f4be8b133"
+    },
+    {
+      "id": "celestial-43",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.4970537885493931,
+      "sourceBox": [
+        130,
+        1,
+        956,
+        1428
+      ],
+      "sha256": "3590054d794cf27645807a7b57c6bf31671b8b4f784290460f34c411694a6966"
+    },
+    {
+      "id": "celestial-44",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.51115910177752,
+      "sourceBox": [
+        113,
+        5,
+        938,
+        1439
+      ],
+      "sha256": "166c5b162041e50661038280290a8608885e08b5ca5d550ecf9330b014015b3b"
+    },
+    {
+      "id": "celestial-45",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.4882310521656848,
+      "sourceBox": [
+        144,
+        0,
+        931,
+        1438
+      ],
+      "sha256": "d4d729521d5816cf5844cc3ee1ca83e21bc0b230c4108c4e973e6d77636eeaf2"
+    },
+    {
+      "id": "celestial-46",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.4446114790960797,
+      "sourceBox": [
+        108,
+        1,
+        980,
+        1442
+      ],
+      "sha256": "1780a21910e19ffa5db331d70b05d0116de03dbf73b75e49bdd6b78ed36bcb16"
+    },
+    {
+      "id": "celestial-47",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.4938144185667918,
+      "sourceBox": [
+        92,
+        3,
+        952,
+        1437
+      ],
+      "sha256": "01f74c74c2209d8ed5555774f72713a820b6e44739e58bd6884fe48f0eb23c5b"
+    },
+    {
+      "id": "celestial-48",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.47052256266276044,
+      "sourceBox": [
+        108,
+        9,
+        915,
+        1526
+      ],
+      "sha256": "57d0627aed928dbc51284fd313babcad00dba454892b1c3bbede317c84b51596"
+    },
+    {
+      "id": "celestial-49",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.46196506516895086,
+      "sourceBox": [
+        109,
+        0,
+        991,
+        1435
+      ],
+      "sha256": "0ba0ae68ab4b1908d3976d311eceedfbc9ebd3e03e4f6389198b668d17a62ac1"
+    },
+    {
+      "id": "celestial-50",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.486419677734375,
+      "sourceBox": [
+        119,
+        0,
+        893,
+        1521
+      ],
+      "sha256": "0e6b32fe6297553d445cefcecbe00b33709fc48c674e34e6e4ecb8bff08a0c34"
+    },
+    {
+      "id": "celestial-51",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.4758504231770833,
+      "sourceBox": [
+        109,
+        7,
+        889,
+        1526
+      ],
+      "sha256": "2cedb5fb487c973c51a30931d8f1e0586ab72e49c3440af696bbdfbb2f98a454"
+    },
+    {
+      "id": "celestial-52",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.488857432109317,
+      "sourceBox": [
+        128,
+        4,
+        971,
+        1434
+      ],
+      "sha256": "774c4f699b899b346f0103876e6e12294a2d0a77e42b2e7c064a9b288cab0496"
+    },
+    {
+      "id": "celestial-53",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.43233252444471576,
+      "sourceBox": [
+        84,
+        0,
+        993,
+        1441
+      ],
+      "sha256": "d68c33567d3854cd22236912771b9132fc13835d3a45df6500197f0240ff59e5"
+    },
+    {
+      "id": "celestial-54",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.45582654172135567,
+      "sourceBox": [
+        111,
+        1,
+        959,
+        1426
+      ],
+      "sha256": "85a5b3477082436e6b7b759e0ae6577145d0aae7a1fd7cf3bb264469b003f84d"
+    },
+    {
+      "id": "celestial-55",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.4478028615315755,
+      "sourceBox": [
+        73,
+        1,
+        943,
+        1526
+      ],
+      "sha256": "937cf539e27da43418b8f542dbbfd87bb526f842349b2e0d622d51ea82a91a57"
+    },
+    {
+      "id": "celestial-56",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.44439951578776044,
+      "sourceBox": [
+        106,
+        3,
+        914,
+        1529
+      ],
+      "sha256": "0bfd39262f9eb3b318a2eb0bf7c7d0c064a5759737d459ceb4778a8fa02ebd2d"
+    },
+    {
+      "id": "celestial-57",
+      "size": [
+        1086,
+        1448
+      ],
+      "alphaZeroFraction": 0.4631466021590713,
+      "sourceBox": [
+        114,
+        0,
+        973,
+        1433
+      ],
+      "sha256": "0d951f891548496c5c50a41e655a15b5907f35d2304e75a3dc7ac6f1a048ffb3"
+    },
+    {
+      "id": "celestial-58",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.44259389241536456,
+      "sourceBox": [
+        73,
+        0,
+        950,
+        1529
+      ],
+      "sha256": "93b80cdf4d2a62d0943c396cfc8c29164bf8cd1cb923c346e030435d3770e494"
+    },
+    {
+      "id": "celestial-59",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.4062690734863281,
+      "sourceBox": [
+        48,
+        0,
+        977,
+        1524
+      ],
+      "sha256": "74ecbe42240357578aa99fa9d9ef8b2baa72f55dbda70381679b60253dc45c07"
+    },
+    {
+      "id": "celestial-60",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaZeroFraction": 0.4293371836344401,
+      "sourceBox": [
+        83,
+        5,
+        925,
+        1527
+      ],
+      "sha256": "7697341bc470dc45620619f73be3917a6a1038e6abfb4b784588b96d1de74c18"
+    }
+  ],
+  "packing": "六张无损透明 WebP 图集，原图保留；裁去空透明边，等比例缩放并留隔离边距。未换色或复制原图充数。"
+}

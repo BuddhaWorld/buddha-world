@@ -1,0 +1,20 @@
+{
+  "tool": "内置图像生成",
+  "reference": "apps/web/public/cast/story.png",
+  "usage": "第四品独立故事人物",
+  "artistic": "经文只给出身份与事件；面容、服饰、摇篮为艺术设定。两张文件均保留透明背景。",
+  "images": [
+    {
+      "id": "ch04King",
+      "prompt": "Use case: illustration-story. Generate ONE full-body isolated character, genuinely transparent background. This is a new story character for a Chinese Buddhist painted-anime scene, not an edit of the reference sheet. Reference image is STYLE ONLY: refined expressive human faces, natural painted skin, exquisite flowing Indian clothes, no statues, no dolls, no stone or metallic skin. Subject: a compassionate ancient Indian young adult king BEFORE becoming a Buddha, the future Sarvajnasiddhi Tathagata in the story of two neighboring kings. Clearly distinguish him from the reference's bottom-right older bearded burgundy king: this new king is clean-shaven, calm elongated face, black hair with modest golden jeweled crown, teal and ivory silk royal clothes with gold embroidery, one palm open as he speaks with a friend, a sash over the shoulder, natural feet in sandals. No Buddha hair curls or ushnisha, no halo, no weapons, no throne, no stage or scenery. Three-quarter front facing slightly right, entire body and all clothing visible, balanced vertical 3:4 composition, padding around complete silhouette. Transparent pixels around figure. No text, no labels, no watermark.",
+      "file": "apps/web/public/cast/ch04-king-sarvajna.png",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-fba01d25-707e-4554-b79a-d71f1a5cfc41.png"
+    },
+    {
+      "id": "ch04Child",
+      "prompt": "Use case: illustration-story. Generate ONE isolated character asset on a genuinely transparent background. Reference sheet is STYLE ONLY: refined colorful Chinese Buddhist painted-anime illustration with natural skin, subtle cloth texture, humane expressive faces, never a statue, never a doll or toy. Subject: a newborn human infant from the Guangmu story, safely swaddled fully in soft ivory linen with a muted warm ochre edge, lying comfortably in a shallow oval woven wicker cradle with folded cloth bedding. Visible head and one tiny hand only, no nudity. A tender living newborn face, eyes open and a gentle solemn expression, dark sparse hair, realistic delicate newborn proportions. The baby is a narrative reincarnation of Guangmu's mother, but appears ONLY as an ordinary baby, no adult face, no halo, no crown, no supernatural marks. Three-quarter view slightly from above so face is clearly visible. Whole cradle contained, no cropped edges. Vertical 3:4 composition, cradle and child form a compact broad silhouette in the LOWER TWO THIRDS, with transparent empty margin above and a small transparent margin below; no cast shadow or floor. No adults, no additional figures, no text, no labels, no watermark.",
+      "file": "apps/web/public/cast/ch04-guangmu-child.png",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-e2a21715-4c67-45d0-8e2b-84031c3fd494.png"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "viewed": [
+    "atlas-desktop.png",
+    "atlas-mobile.png",
+    "jetavana.png",
+    "jetavana-mobile.png",
+    "sukhavati.png",
+    "infinite-space.png",
+    "chiliocosm.png",
+    "jetavana-immersive.png"
+  ],
+  "findings": [
+    "世界总图显示须弥、环山和风水金承托层。",
+    "大千视图显示下一级组成单位与说明，不作为现代星系图。",
+    "人间场景有连续地面和森林天际，无悬浮岛边缘。",
+    "顶部地图标签避让标题，手机目录和详情可操作。"
+  ],
+  "limitations": [
+    "环境仍为程序化风格，同类构件重复，地形、植物、建筑和材质需要逐处精修。",
+    "代表截图不能证明每个条目的艺术细节均忠于原典。"
+  ]
+}

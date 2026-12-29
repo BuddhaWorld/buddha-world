@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-07",
+  "sourceLicense": "https://polyhaven.com/license",
+  "sources": [
+    {
+      "id": "world-atlas-material-bark_brown_02",
+      "version": 1,
+      "file": "apps/web/public/atlas-materials/bark_brown_02-color.webp",
+      "files": [
+        "apps/web/public/atlas-materials/bark_brown_02-color.webp",
+        "apps/web/public/atlas-materials/bark_brown_02-normal.webp",
+        "apps/web/public/atlas-materials/bark_brown_02-rough.webp"
+      ],
+      "sha256": {
+        "apps/web/public/atlas-materials/bark_brown_02-color.webp": "7d1361eb1b40a148bea99669da666eb9d61c36fa88bc770d4d773f4eb22287e3",
+        "apps/web/public/atlas-materials/bark_brown_02-normal.webp": "213beef77206d37946fab480591870b530ddc1541a8b46a48d8e6a0e4a257472",
+        "apps/web/public/atlas-materials/bark_brown_02-rough.webp": "479549bc2652e9f77f8309d42954038b30a8cf6386a048f805d7df1b86bea871"
+      },
+      "source": "Poly Haven 开放素材；来源及原始校验记录见 docs/ATLAS_LANDSCAPE_ASSETS.json。",
+      "sourceUrl": "https://polyhaven.com/a/bark_brown_02",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "creator": "Rob Tuytel",
+      "usedBy": [
+        "world-atlas:jambudvipa"
+      ],
+      "placeholder": false,
+      "artistic": "表面材质或天空光照素材。相应建筑、地形和植物为本项目三维建模；不作为经文证据。颜色贴图与法线/粗糙度贴图转换为 WebP，天空作色调与角度处理。",
+      "downloadRecords": [
+        {
+          "asset": "bark_brown_02",
+          "map": "color",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_02/bark_brown_02_diff_2k.jpg",
+          "file": "work/atlas-v3/source-textures/bark_brown_02-color.jpg",
+          "bytes": 2356592,
+          "sha256": "285051e34826ace29f4ab438ad35cc1201b2aae0a6157a5f3c0bf6667bbc539e",
+          "originalDownloadPath": "apps/web/public/atlas-materials/bark_brown_02-color.jpg"
+        },
+        {
+          "asset": "bark_brown_02",
+          "map": "normal",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_02/bark_brown_02_nor_gl_2k.jpg",
+          "file": "work/atlas-v3/source-textures/bark_brown_02-normal.jpg",
+          "bytes": 3707907,
+          "sha256": "aaba4529c3167a7811b4dbf5b4327d054a166c2fc8ea08ebd249a2692adace41",
+          "originalDownloadPath": "apps/web/public/atlas-materials/bark_brown_02-normal.jpg"
+        },
+        {
+          "asset": "bark_brown_02",
+          "map": "rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_02/bark_brown_02_rough_2k.jpg",
+          "file": "work/atlas-v3/source-textures/bark_brown_02-rough.jpg",
+          "bytes": 1236654,
+          "sha256": "adafcab150c1ca99150c77198329e251437dc00fa1f66019f75624366926996e",
+          "originalDownloadPath": "apps/web/public/atlas-materials/bark_brown_02-rough.jpg"
+        }
+      ],
+      "bytes": 3217382
+    },
+    {
+      "id": "world-atlas-material-sandstone_blocks_05",
+      "version": 1,
+      "file": "apps/web/public/atlas-materials/sandstone_blocks_05-color.webp",
+      "files": [
+        "apps/web/public/atlas-materials/sandstone_blocks_05-color.webp",
+        "apps/web/public/atlas-materials/sandstone_blocks_05-normal.webp",
+        "apps/web/public/atlas-materials/sandstone_blocks_05-rough.webp"
+      ],
+      "sha256": {
+        "apps/web/public/atlas-materials/sandstone_blocks_05-color.webp": "592dc93243e33db769ac4180d3fd189830a55b9a48757703ad8212d4e66f18c4",
+        "apps/web/public/atlas-materials/sandstone_blocks_05-normal.webp": "35b5cc67840028096b16926727086513ab7ca3b6882c800294f591903983c496",
+        "apps/web/public/atlas-materials/sandstone_blocks_05-rough.webp": "c56b36d7953306cc9a19ba53df541a049366bfeb4fcfc6cbb79d3fe6454e01fc"
+      },
+      "source": "Poly Haven 开放素材；来源及原始校验记录见 docs/ATLAS_LANDSCAPE_ASSETS.json。",
+      "sourceUrl": "https://polyhaven.com/a/sandstone_blocks_05",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "creator": "Rob Tuytel",
+      "usedBy": [
+        "world-atlas:jambudvipa"
+      ],
+      "placeholder": false,
+      "artistic": "表面材质或天空光照素材。相应建筑、地形和植物为本项目三维建模；不作为经文证据。颜色贴图与法线/粗糙度贴图转换为 WebP，天空作色调与角度处理。",
+      "downloadRecords": [
+        {
+          "asset": "sandstone_blocks_05",
+          "map": "color",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_05/sandstone_blocks_05_diff_2k.jpg",
+          "file": "work/atlas-v3/source-textures/sandstone_blocks_05-color.jpg",
+          "bytes": 2302231,
+          "sha256": "46c0be03ddf94e2eee4cc4ce3aa5526dedfcb85f41e78ea95017640164596602",
+          "originalDownloadPath": "apps/web/public/atlas-materials/sandstone_blocks_05-color.jpg"
+        },
+        {
+          "asset": "sandstone_blocks_05",
+          "map": "normal",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_05/sandstone_blocks_05_nor_gl_2k.jpg",
+          "file": "work/atlas-v3/source-textures/sandstone_blocks_05-normal.jpg",
+          "bytes": 4187323,
+          "sha256": "df63ca75c87476f8ba0c6a3fab3fb841d590da2e5877a753815f20e1f091da1e",
+          "originalDownloadPath": "apps/web/public/atlas-materials/sandstone_blocks_05-normal.jpg"
+        },
+        {
+          "asset": "sandstone_blocks_05",
+          "map": "rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_blocks_05/sandstone_blocks_05_rough_2k.jpg",
+          "file": "work/atlas-v3/source-textures/sandstone_blocks_05-rough.jpg",
+          "bytes": 803972,
+          "sha256": "b610b74693219169f970fba609376ab8a449c2e3b515d5ec3d2269fe080bcf33",
+          "originalDownloadPath": "apps/web/public/atlas-materials/sandstone_blocks_05-rough.jpg"
+        }
+      ],
+      "bytes": 3102574
+    },
+    {
+      "id": "world-atlas-material-aerial_grass_rock",
+      "version": 1,
+      "file": "apps/web/public/atlas-materials/aerial_grass_rock-color.webp",
+      "files": [
+        "apps/web/public/atlas-materials/aerial_grass_rock-color.webp",
+        "apps/web/public/atlas-materials/aerial_grass_rock-normal.webp",
+        "apps/web/public/atlas-materials/aerial_grass_rock-rough.webp"
+      ],
+      "sha256": {
+        "apps/web/public/atlas-materials/aerial_grass_rock-color.webp": "7e9ffbdb492e949c013515341a59951d980d5547fe4e367a7c206c631e341365",
+        "apps/web/public/atlas-materials/aerial_grass_rock-normal.webp": "b2721c3d8b41ec0e8c6bbb53e74e706b710981b8bba8e824f7e96103f1d5096e",
+        "apps/web/public/atlas-materials/aerial_grass_rock-rough.webp": "e7285ed3e93c5cd32f3fed691974e193b4f9c424abbfc3f630d178b021cffd61"
+      },
+      "source": "Poly Haven 开放素材；来源及原始校验记录见 docs/ATLAS_LANDSCAPE_ASSETS.json。",
+      "sourceUrl": "https://polyhaven.com/a/aerial_grass_rock",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "creator": "Rob Tuytel",
+      "usedBy": [
+        "world-atlas:jambudvipa"
+      ],
+      "placeholder": false,
+      "artistic": "表面材质或天空光照素材。相应建筑、地形和植物为本项目三维建模；不作为经文证据。颜色贴图与法线/粗糙度贴图转换为 WebP，天空作色调与角度处理。",
+      "downloadRecords": [
+        {
+          "asset": "aerial_grass_rock",
+          "map": "color",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg",
+          "file": "work/atlas-v3/source-textures/aerial_grass_rock-color.jpg",
+          "bytes": 666655,
+          "sha256": "57b8041bfe0d0f01430e4dbaad45e7ddddf0a9fc97317f90dbc51f7b0d9e1b5d",
+          "originalDownloadPath": "apps/web/public/atlas-materials/aerial_grass_rock-color.jpg"
+        },
+        {
+          "asset": "aerial_grass_rock",
+          "map": "normal",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.jpg",
+          "file": "work/atlas-v3/source-textures/aerial_grass_rock-normal.jpg",
+          "bytes": 904956,
+          "sha256": "1aa3e23bff453f152e089b9f83aa36b4901651e019f7e2ca01d5331a9bbbda78",
+          "originalDownloadPath": "apps/web/public/atlas-materials/aerial_grass_rock-normal.jpg"
+        },
+        {
+          "asset": "aerial_grass_rock",
+          "map": "rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_rough_1k.jpg",
+          "file": "work/atlas-v3/source-textures/aerial_grass_rock-rough.jpg",
+          "bytes": 362214,
+          "sha256": "b9f3f76aba74007f708333c0dbe73c52eb83ea0c4187a13e2e994f888a25114a",
+          "originalDownloadPath": "apps/web/public/atlas-materials/aerial_grass_rock-rough.jpg"
+        }
+      ],
+      "bytes": 810696
+    },
+    {
+      "id": "world-atlas-material-rocky_terrain_02",
+      "version": 1,
+      "file": "apps/web/public/atlas-materials/rocky_terrain_02-color.webp",
+      "files": [
+        "apps/web/public/atlas-materials/rocky_terrain_02-color.webp",
+        "apps/web/public/atlas-materials/rocky_terrain_02-normal.webp",
+        "apps/web/public/atlas-materials/rocky_terrain_02-rough.webp"
+      ],
+      "sha256": {
+        "apps/web/public/atlas-materials/rocky_terrain_02-color.webp": "af58290d1734a27f32d107b1fdd37dc6cd416ee9b21176f56bc60e4303d53591",
+        "apps/web/public/atlas-materials/rocky_terrain_02-normal.webp": "9553af904be680bcb5ab55caf9873a2ca23f55c314130b6db3f5404f48d5245c",
+        "apps/web/public/atlas-materials/rocky_terrain_02-rough.webp": "e2a3881ded8d10844fa69c897be6b117993f3b76622df2ffccdd7539132f52a5"
+      },
+      "source": "Poly Haven 开放素材；来源及原始校验记录见 docs/ATLAS_LANDSCAPE_ASSETS.json。",
+      "sourceUrl": "https://polyhaven.com/a/rocky_terrain_02",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "creator": "Amal Kumar",
+      "usedBy": [
+        "world-atlas:jambudvipa"
+      ],
+      "placeholder": false,
+      "artistic": "表面材质或天空光照素材。相应建筑、地形和植物为本项目三维建模；不作为经文证据。颜色贴图与法线/粗糙度贴图转换为 WebP，天空作色调与角度处理。",
+      "downloadRecords": [
+        {
+          "asset": "rocky_terrain_02",
+          "map": "color",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_diff_1k.jpg",
+          "file": "work/atlas-v3/source-textures/rocky_terrain_02-color.jpg",
+          "bytes": 843188,
+          "sha256": "d570c10b1d5302f4fde9e0e94f4cbab0d5e112fc3fe2b3b91c38a98bd3ddaf4b",
+          "originalDownloadPath": "apps/web/public/atlas-materials/rocky_terrain_02-color.jpg"
+        },
+        {
+          "asset": "rocky_terrain_02",
+          "map": "normal",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_nor_gl_1k.jpg",
+          "file": "work/atlas-v3/source-textures/rocky_terrain_02-normal.jpg",
+          "bytes": 993692,
+          "sha256": "f4f9d9671c660f4e509e96d5da3091887dfd557e1353e313fa2d1dc789499ffd",
+          "originalDownloadPath": "apps/web/public/atlas-materials/rocky_terrain_02-normal.jpg"
+        },
+        {
+          "asset": "rocky_terrain_02",
+          "map": "rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_rough_1k.jpg",
+          "file": "work/atlas-v3/source-textures/rocky_terrain_02-rough.jpg",
+          "bytes": 437094,
+          "sha256": "8652ee05de206888eb77f84df7c8080f6ffef27afadb7917127726570b66c45d",
+          "originalDownloadPath": "apps/web/public/atlas-materials/rocky_terrain_02-rough.jpg"
+        }
+      ],
+      "bytes": 632072
+    },
+    {
+      "id": "world-atlas-material-stone_floor",
+      "version": 1,
+      "file": "apps/web/public/atlas-materials/stone_floor-color.webp",
+      "files": [
+        "apps/web/public/atlas-materials/stone_floor-color.webp",
+        "apps/web/public/atlas-materials/stone_floor-normal.webp",
+        "apps/web/public/atlas-materials/stone_floor-rough.webp"
+      ],
+      "sha256": {
+        "apps/web/public/atlas-materials/stone_floor-color.webp": "fd52af96c1da4e95c169a59909e7fe4b551785d516f17a3fbe7156e1412f7025",
+        "apps/web/public/atlas-materials/stone_floor-normal.webp": "461a3bbed654ef47f883543f93e8546c1694c1a0152f3ea000ddd57e9ba318a3",
+        "apps/web/public/atlas-materials/stone_floor-rough.webp": "5736049785d673bd21f6385f1165b2ce3804b4c7628717262a5542429a23f75e"
+      },
+      "source": "Poly Haven 开放素材；来源及原始校验记录见 docs/ATLAS_LANDSCAPE_ASSETS.json。",
+      "sourceUrl": "https://polyhaven.com/a/stone_floor",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "creator": "Dimitrios Savva",
+      "usedBy": [
+        "world-atlas:jambudvipa"
+      ],
+      "placeholder": false,
+      "artistic": "表面材质或天空光照素材。相应建筑、地形和植物为本项目三维建模；不作为经文证据。颜色贴图与法线/粗糙度贴图转换为 WebP，天空作色调与角度处理。",
+      "downloadRecords": [
+        {
+          "asset": "stone_floor",
+          "map": "color",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stone_floor/stone_floor_diff_2k.jpg",
+          "file": "work/atlas-v3/source-textures/stone_floor-color.jpg",
+          "bytes": 3800807,
+          "sha256": "ce19d3cb1e683419b6a596e1baffbf2b429f970f8ddba81e391ad9a38f310ed8",
+          "originalDownloadPath": "apps/web/public/atlas-materials/stone_floor-color.jpg"
+        },
+        {
+          "asset": "stone_floor",
+          "map": "normal",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stone_floor/stone_floor_nor_gl_2k.jpg",
+          "file": "work/atlas-v3/source-textures/stone_floor-normal.jpg",
+          "bytes": 4090235,
+          "sha256": "978242067a8b6d421ea6ef12f7757f8ba137e21914c71b259502a4582daa0122",
+          "originalDownloadPath": "apps/web/public/atlas-materials/stone_floor-normal.jpg"
+        },
+        {
+          "asset": "stone_floor",
+          "map": "rough",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stone_floor/stone_floor_rough_2k.jpg",
+          "file": "work/atlas-v3/source-textures/stone_floor-rough.jpg",
+          "bytes": 2080072,
+          "sha256": "cd8e7c6f7e7a9f483e45286b65c0ba7308bc943e7dc51ee9fd4532158cf44612",
+          "originalDownloadPath": "apps/web/public/atlas-materials/stone_floor-rough.jpg"
+        }
+      ],
+      "bytes": 2997852
+    },
+    {
+      "id": "world-atlas-material-hilly_terrain_01_puresky",
+      "version": 1,
+      "file": "apps/web/public/atlas-materials/clouded-dawn.hdr",
+      "files": [
+        "apps/web/public/atlas-materials/clouded-dawn.hdr"
+      ],
+      "sha256": {
+        "apps/web/public/atlas-materials/clouded-dawn.hdr": "f40fd25b15dcc9ccb8d8e1a1e174953b3c71daa907dc0bd992a6ea4315f8e871"
+      },
+      "source": "Poly Haven 开放素材；来源及原始校验记录见 docs/ATLAS_LANDSCAPE_ASSETS.json。",
+      "sourceUrl": "https://polyhaven.com/a/hilly_terrain_01_puresky",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "creator": "Jarod Guest、Sergej Majboroda",
+      "usedBy": [
+        "world-atlas:jambudvipa"
+      ],
+      "placeholder": false,
+      "artistic": "表面材质或天空光照素材。相应建筑、地形和植物为本项目三维建模；不作为经文证据。颜色贴图与法线/粗糙度贴图转换为 WebP，天空作色调与角度处理。",
+      "downloadRecords": [
+        {
+          "asset": "hilly_terrain_01_puresky",
+          "map": "sky",
+          "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/hilly_terrain_01_puresky_2k.hdr",
+          "file": "apps/web/public/atlas-materials/clouded-dawn.hdr",
+          "bytes": 4709585,
+          "sha256": "f40fd25b15dcc9ccb8d8e1a1e174953b3c71daa907dc0bd992a6ea4315f8e871"
+        }
+      ],
+      "bytes": 4709585
+    }
+  ],
+  "totalBytes": 15470161
+}

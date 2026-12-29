@@ -1,0 +1,2776 @@
+[
+  {
+    "id": "ch05-heaven",
+    "name": "忉利法会 · 地藏普贤问答",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -23,
+          0.55,
+          -20
+        ],
+        "scale": 2,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          -11,
+          0.55,
+          5
+        ],
+        "scale": 2,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2,
+        "assetId": "cast-principal"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "focus-manjushri": {
+        "position": [
+          -5.75,
+          14,
+          48
+        ],
+        "target": [
+          -12.65,
+          8,
+          -6
+        ]
+      },
+      "focus-ksitigarbha": {
+        "position": [
+          3,
+          14,
+          48
+        ],
+        "target": [
+          6.6000000000000005,
+          8,
+          -0.3
+        ]
+      },
+      "focus-guanyin": {
+        "position": [
+          -5.5,
+          14,
+          48
+        ],
+        "target": [
+          -12.100000000000001,
+          8,
+          -5.7
+        ]
+      },
+      "focus-samantabhadra": {
+        "position": [
+          -2.75,
+          14,
+          48
+        ],
+        "target": [
+          -6.050000000000001,
+          8,
+          1.5
+        ]
+      },
+      "focus-maya": {
+        "position": [
+          2.25,
+          14,
+          48
+        ],
+        "target": [
+          4.95,
+          8,
+          -5.1
+        ]
+      },
+      "focus-maitreya": {
+        "position": [
+          -3.75,
+          14,
+          48
+        ],
+        "target": [
+          -8.25,
+          8,
+          -8.7
+        ]
+      },
+      "focus-akasagarbha": {
+        "position": [
+          4,
+          14,
+          48
+        ],
+        "target": [
+          8.8,
+          8,
+          -9.299999999999999
+        ]
+      },
+      "four-kings": {
+        "position": [
+          0,
+          18,
+          68
+        ],
+        "target": [
+          0,
+          9,
+          -5
+        ]
+      }
+    },
+    "artistic": "本品问答发生于忉利法会；文中所说地狱不是人物离会后的实地行程。巨构和人物比例沿用主场景艺术设定。"
+  },
+  {
+    "id": "ch05-hell-01",
+    "name": "极无间地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-01.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-02",
+    "name": "大阿鼻地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-02.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-03",
+    "name": "四角地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-03.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-04",
+    "name": "飞刀地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-04.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-05",
+    "name": "火箭地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-05.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-06",
+    "name": "夹山地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-06.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-07",
+    "name": "通枪地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-07.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-08",
+    "name": "铁车地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-08.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-09",
+    "name": "铁床地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-09.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-10",
+    "name": "铁牛地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-10.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-11",
+    "name": "铁衣地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-11.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-12",
+    "name": "千刃地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-12.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-13",
+    "name": "铁驴地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-13.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-14",
+    "name": "洋铜地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-14.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-15",
+    "name": "抱柱地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-15.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-16",
+    "name": "流火地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-16.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-17",
+    "name": "耕舌地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-17.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-18",
+    "name": "剉首地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-18.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-19",
+    "name": "烧脚地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-19.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-20",
+    "name": "啖眼地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-20.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-21",
+    "name": "铁丸地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-21.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-22",
+    "name": "诤论地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-22.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-23",
+    "name": "铁鈇地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-23.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-24",
+    "name": "多嗔地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-24.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-25",
+    "name": "叫唤地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-25.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-26",
+    "name": "拔舌地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-26.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-27",
+    "name": "粪尿地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-27.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-28",
+    "name": "铜锁地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-28.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-29",
+    "name": "火象地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-29.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-30",
+    "name": "火狗地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-30.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-31",
+    "name": "火马地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-31.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-32",
+    "name": "火牛地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-32.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-33",
+    "name": "火山地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-33.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-34",
+    "name": "火石地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-34.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-35",
+    "name": "火床地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-35.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-36",
+    "name": "火梁地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-36.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-37",
+    "name": "火鹰地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-37.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-38",
+    "name": "锯牙地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-38.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-39",
+    "name": "剥皮地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-39.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-40",
+    "name": "饮血地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-40.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-41",
+    "name": "烧手地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-41.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-42",
+    "name": "倒刺地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-42.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-43",
+    "name": "火屋地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-43.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-44",
+    "name": "铁屋地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-44.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-45",
+    "name": "火狼地狱",
+    "environment": "hell",
+    "artwork": "hells/hell-45.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-46",
+    "name": "铁围山示现",
+    "environment": "hell",
+    "artwork": "hells/hell-46.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-47",
+    "name": "夜叉示现",
+    "environment": "hell",
+    "artwork": "hells/hell-47.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-48",
+    "name": "镬汤示现",
+    "environment": "hell",
+    "artwork": "hells/hell-48.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-49",
+    "name": "寒冰示现",
+    "environment": "hell",
+    "artwork": "hells/hell-49.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-50",
+    "name": "飞𨪏鏫示现",
+    "environment": "hell",
+    "artwork": "hells/hell-50.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-51",
+    "name": "撞击示现",
+    "environment": "hell",
+    "artwork": "hells/hell-51.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-52",
+    "name": "铁蛇示现",
+    "environment": "hell",
+    "artwork": "hells/hell-52.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch05-hell-53",
+    "name": "铁骡示现",
+    "environment": "hell",
+    "artwork": "hells/hell-53.png",
+    "description": "地藏菩萨讲述 · 随文示现",
+    "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  }
+]

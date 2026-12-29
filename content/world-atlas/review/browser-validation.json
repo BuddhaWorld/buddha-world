@@ -1,0 +1,646 @@
+{
+  "date": "2026-12-07",
+  "checks": [
+    "默认主页为世界地图、全中文、完整目录",
+    "悬浮显示法会、入境、方向键与屏幕漫游、回到全景",
+    "原典依据、段落出处、深链接刷新与返回地图",
+    "别名搜索、空结果恢复、分类、分组翻页与无色界标注",
+    "基本世界、小千、中千、大千四层切换与十进制计数说明",
+    "法会索引与二十部经论来源入口",
+    "全部 122 处环境均可进入并产生三维画面",
+    "地图与现有地藏法会双向跳转，原有品句深链接保留",
+    "手机目录、搜索、场景游览、出处面板与返回；无横向溢出"
+  ],
+  "errors": [],
+  "failed": [],
+  "screenshots": [
+    "atlas-desktop",
+    "atlas-hover",
+    "jetavana",
+    "formless-index",
+    "iron-ring",
+    "anavatapta",
+    "infinite-space",
+    "vulture-peak",
+    "cold-6",
+    "sukhavati",
+    "huazang",
+    "atlas-mobile",
+    "jetavana-mobile"
+  ],
+  "scenes": 122,
+  "sources": 20,
+  "modelSmoke": [
+    {
+      "id": "sumeru",
+      "drawCalls": 13,
+      "triangles": 157600
+    },
+    {
+      "id": "jambudvipa",
+      "drawCalls": 13,
+      "triangles": 157600
+    },
+    {
+      "id": "purva",
+      "drawCalls": 86,
+      "triangles": 546826
+    },
+    {
+      "id": "apara",
+      "drawCalls": 87,
+      "triangles": 541202
+    },
+    {
+      "id": "uttara",
+      "drawCalls": 90,
+      "triangles": 541684
+    },
+    {
+      "id": "seven-ranges",
+      "drawCalls": 171,
+      "triangles": 733644
+    },
+    {
+      "id": "range-1",
+      "drawCalls": 182,
+      "triangles": 747426
+    },
+    {
+      "id": "range-2",
+      "drawCalls": 187,
+      "triangles": 751806
+    },
+    {
+      "id": "range-3",
+      "drawCalls": 198,
+      "triangles": 752450
+    },
+    {
+      "id": "range-4",
+      "drawCalls": 198,
+      "triangles": 753130
+    },
+    {
+      "id": "range-5",
+      "drawCalls": 200,
+      "triangles": 752726
+    },
+    {
+      "id": "range-6",
+      "drawCalls": 200,
+      "triangles": 751706
+    },
+    {
+      "id": "range-7",
+      "drawCalls": 200,
+      "triangles": 751366
+    },
+    {
+      "id": "iron-ring",
+      "drawCalls": 200,
+      "triangles": 751366
+    },
+    {
+      "id": "outer-ocean",
+      "drawCalls": 36,
+      "triangles": 39920
+    },
+    {
+      "id": "anavatapta",
+      "drawCalls": 45,
+      "triangles": 266618
+    },
+    {
+      "id": "sun-moon",
+      "drawCalls": 14,
+      "triangles": 5422
+    },
+    {
+      "id": "four-kings",
+      "drawCalls": 94,
+      "triangles": 470414
+    },
+    {
+      "id": "trayastrimsa",
+      "drawCalls": 90,
+      "triangles": 463458
+    },
+    {
+      "id": "sudarsana",
+      "drawCalls": 72,
+      "triangles": 377082
+    },
+    {
+      "id": "sudharma",
+      "drawCalls": 90,
+      "triangles": 462210
+    },
+    {
+      "id": "parijata",
+      "drawCalls": 96,
+      "triangles": 475784
+    },
+    {
+      "id": "rough-grove",
+      "drawCalls": 81,
+      "triangles": 505294
+    },
+    {
+      "id": "painted-grove",
+      "drawCalls": 88,
+      "triangles": 505308
+    },
+    {
+      "id": "mixed-grove",
+      "drawCalls": 89,
+      "triangles": 494654
+    },
+    {
+      "id": "joy-grove",
+      "drawCalls": 94,
+      "triangles": 505320
+    },
+    {
+      "id": "yama",
+      "drawCalls": 103,
+      "triangles": 463484
+    },
+    {
+      "id": "tushita",
+      "drawCalls": 100,
+      "triangles": 463478
+    },
+    {
+      "id": "nirmanarati",
+      "drawCalls": 89,
+      "triangles": 463456
+    },
+    {
+      "id": "paranirmita",
+      "drawCalls": 89,
+      "triangles": 463456
+    },
+    {
+      "id": "form-1",
+      "drawCalls": 94,
+      "triangles": 463466
+    },
+    {
+      "id": "form-2",
+      "drawCalls": 96,
+      "triangles": 463470
+    },
+    {
+      "id": "form-3",
+      "drawCalls": 101,
+      "triangles": 463480
+    },
+    {
+      "id": "form-4",
+      "drawCalls": 102,
+      "triangles": 463482
+    },
+    {
+      "id": "form-5",
+      "drawCalls": 102,
+      "triangles": 463482
+    },
+    {
+      "id": "form-6",
+      "drawCalls": 95,
+      "triangles": 463468
+    },
+    {
+      "id": "form-7",
+      "drawCalls": 95,
+      "triangles": 463468
+    },
+    {
+      "id": "form-8",
+      "drawCalls": 96,
+      "triangles": 463470
+    },
+    {
+      "id": "form-9",
+      "drawCalls": 94,
+      "triangles": 463466
+    },
+    {
+      "id": "form-10",
+      "drawCalls": 94,
+      "triangles": 463466
+    },
+    {
+      "id": "form-11",
+      "drawCalls": 93,
+      "triangles": 463464
+    },
+    {
+      "id": "form-12",
+      "drawCalls": 92,
+      "triangles": 463462
+    },
+    {
+      "id": "form-13",
+      "drawCalls": 94,
+      "triangles": 463466
+    },
+    {
+      "id": "form-14",
+      "drawCalls": 97,
+      "triangles": 463472
+    },
+    {
+      "id": "form-15",
+      "drawCalls": 92,
+      "triangles": 463462
+    },
+    {
+      "id": "form-16",
+      "drawCalls": 96,
+      "triangles": 463470
+    },
+    {
+      "id": "form-17",
+      "drawCalls": 91,
+      "triangles": 463460
+    },
+    {
+      "id": "asanjna",
+      "drawCalls": 97,
+      "triangles": 463472
+    },
+    {
+      "id": "infinite-space",
+      "drawCalls": 7,
+      "triangles": 17200
+    },
+    {
+      "id": "infinite-consciousness",
+      "drawCalls": 7,
+      "triangles": 17200
+    },
+    {
+      "id": "nothingness",
+      "drawCalls": 7,
+      "triangles": 17200
+    },
+    {
+      "id": "neither-perception",
+      "drawCalls": 7,
+      "triangles": 17200
+    },
+    {
+      "id": "jetavana",
+      "drawCalls": 61,
+      "triangles": 288710
+    },
+    {
+      "id": "vulture-peak",
+      "drawCalls": 41,
+      "triangles": 271100
+    },
+    {
+      "id": "bamboo-grove",
+      "drawCalls": 53,
+      "triangles": 225650
+    },
+    {
+      "id": "bodhi-seat",
+      "drawCalls": 46,
+      "triangles": 294832
+    },
+    {
+      "id": "deer-park",
+      "drawCalls": 46,
+      "triangles": 285620
+    },
+    {
+      "id": "sala-grove",
+      "drawCalls": 40,
+      "triangles": 283296
+    },
+    {
+      "id": "amra-grove",
+      "drawCalls": 63,
+      "triangles": 276598
+    },
+    {
+      "id": "vimalakirti-house",
+      "drawCalls": 34,
+      "triangles": 201676
+    },
+    {
+      "id": "music-tree",
+      "drawCalls": 46,
+      "triangles": 288808
+    },
+    {
+      "id": "kapilavastu",
+      "drawCalls": 56,
+      "triangles": 292716
+    },
+    {
+      "id": "lanka",
+      "drawCalls": 39,
+      "triangles": 118786
+    },
+    {
+      "id": "ketumati",
+      "drawCalls": 45,
+      "triangles": 192196
+    },
+    {
+      "id": "dragon-flower",
+      "drawCalls": 45,
+      "triangles": 282850
+    },
+    {
+      "id": "hells",
+      "drawCalls": 93,
+      "triangles": 252734
+    },
+    {
+      "id": "reviving",
+      "drawCalls": 95,
+      "triangles": 252738
+    },
+    {
+      "id": "black-cord",
+      "drawCalls": 87,
+      "triangles": 252722
+    },
+    {
+      "id": "crushing",
+      "drawCalls": 95,
+      "triangles": 252738
+    },
+    {
+      "id": "crying",
+      "drawCalls": 93,
+      "triangles": 252734
+    },
+    {
+      "id": "great-crying",
+      "drawCalls": 90,
+      "triangles": 252728
+    },
+    {
+      "id": "heating",
+      "drawCalls": 88,
+      "triangles": 252724
+    },
+    {
+      "id": "great-heating",
+      "drawCalls": 91,
+      "triangles": 252730
+    },
+    {
+      "id": "avici",
+      "drawCalls": 95,
+      "triangles": 252738
+    },
+    {
+      "id": "cold-1",
+      "drawCalls": 59,
+      "triangles": 252668
+    },
+    {
+      "id": "cold-2",
+      "drawCalls": 60,
+      "triangles": 252670
+    },
+    {
+      "id": "cold-3",
+      "drawCalls": 63,
+      "triangles": 252676
+    },
+    {
+      "id": "cold-4",
+      "drawCalls": 62,
+      "triangles": 252674
+    },
+    {
+      "id": "cold-5",
+      "drawCalls": 58,
+      "triangles": 252666
+    },
+    {
+      "id": "cold-6",
+      "drawCalls": 59,
+      "triangles": 252668
+    },
+    {
+      "id": "cold-7",
+      "drawCalls": 62,
+      "triangles": 252674
+    },
+    {
+      "id": "cold-8",
+      "drawCalls": 60,
+      "triangles": 252670
+    },
+    {
+      "id": "karma-ocean",
+      "drawCalls": 26,
+      "triangles": 146704
+    },
+    {
+      "id": "asura",
+      "drawCalls": 48,
+      "triangles": 198730
+    },
+    {
+      "id": "naga",
+      "drawCalls": 49,
+      "triangles": 132806
+    },
+    {
+      "id": "garuda",
+      "drawCalls": 38,
+      "triangles": 178582
+    },
+    {
+      "id": "preta",
+      "drawCalls": 60,
+      "triangles": 252670
+    },
+    {
+      "id": "animals",
+      "drawCalls": 50,
+      "triangles": 244364
+    },
+    {
+      "id": "sukhavati",
+      "drawCalls": 70,
+      "triangles": 727234
+    },
+    {
+      "id": "lotus-pools",
+      "drawCalls": 71,
+      "triangles": 796592
+    },
+    {
+      "id": "jewel-trees",
+      "drawCalls": 67,
+      "triangles": 730768
+    },
+    {
+      "id": "vaidurya",
+      "drawCalls": 76,
+      "triangles": 680940
+    },
+    {
+      "id": "abhirati",
+      "drawCalls": 72,
+      "triangles": 727520
+    },
+    {
+      "id": "fragrance",
+      "drawCalls": 79,
+      "triangles": 727534
+    },
+    {
+      "id": "sumeru-sign",
+      "drawCalls": 76,
+      "triangles": 679692
+    },
+    {
+      "id": "jewel-purity",
+      "drawCalls": 76,
+      "triangles": 606808
+    },
+    {
+      "id": "huazang",
+      "drawCalls": 81,
+      "triangles": 513718
+    },
+    {
+      "id": "fragrant-ocean",
+      "drawCalls": 76,
+      "triangles": 513708
+    },
+    {
+      "id": "many-treasures",
+      "drawCalls": 76,
+      "triangles": 606620
+    },
+    {
+      "id": "universal-light",
+      "drawCalls": 70,
+      "triangles": 277314
+    },
+    {
+      "id": "potalaka",
+      "drawCalls": 36,
+      "triangles": 118780
+    },
+    {
+      "id": "qingliang",
+      "drawCalls": 40,
+      "triangles": 271166
+    },
+    {
+      "id": "vajra-mountain",
+      "drawCalls": 41,
+      "triangles": 271168
+    },
+    {
+      "id": "narayana",
+      "drawCalls": 45,
+      "triangles": 275624
+    },
+    {
+      "id": "oxhead",
+      "drawCalls": 44,
+      "triangles": 271106
+    },
+    {
+      "id": "cetiya",
+      "drawCalls": 41,
+      "triangles": 271168
+    },
+    {
+      "id": "light-mountain",
+      "drawCalls": 41,
+      "triangles": 271168
+    },
+    {
+      "id": "wind-fragrance",
+      "drawCalls": 40,
+      "triangles": 271166
+    },
+    {
+      "id": "fragrance-mountain",
+      "drawCalls": 41,
+      "triangles": 271168
+    },
+    {
+      "id": "sea-gate",
+      "drawCalls": 42,
+      "triangles": 118792
+    },
+    {
+      "id": "forest-city",
+      "drawCalls": 44,
+      "triangles": 192194
+    },
+    {
+      "id": "ishana",
+      "drawCalls": 60,
+      "triangles": 252670
+    },
+    {
+      "id": "tower",
+      "drawCalls": 29,
+      "triangles": 202988
+    },
+    {
+      "id": "suffering-sea",
+      "drawCalls": 23,
+      "triangles": 39894
+    },
+    {
+      "id": "phantom-city",
+      "drawCalls": 45,
+      "triangles": 83788
+    },
+    {
+      "id": "world-system",
+      "drawCalls": 45,
+      "triangles": 83788
+    },
+    {
+      "id": "wind-wheel",
+      "drawCalls": 156,
+      "triangles": 643234
+    },
+    {
+      "id": "water-wheel",
+      "drawCalls": 180,
+      "triangles": 740794
+    },
+    {
+      "id": "gold-wheel",
+      "drawCalls": 188,
+      "triangles": 751264
+    },
+    {
+      "id": "small-chiliocosm",
+      "drawCalls": 13,
+      "triangles": 165600
+    },
+    {
+      "id": "medium-chiliocosm",
+      "drawCalls": 13,
+      "triangles": 157600
+    },
+    {
+      "id": "great-chiliocosm",
+      "drawCalls": 13,
+      "triangles": 157600
+    }
+  ],
+  "status": "通过"
+}

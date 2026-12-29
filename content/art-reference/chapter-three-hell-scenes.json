@@ -1,0 +1,187 @@
+{
+  "chapter": 3,
+  "sourceHash": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520",
+  "note": "按原有经句与配音分屏接入无间地狱讲述画面，保留经文、说话者、经句标识及行号。复用已登记的地狱意象，不新增生成素材。",
+  "entries": [
+    {
+      "segmentId": "dz03-pT13p0779c2303-c0012",
+      "screen": 12,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0779c23",
+        "endLine": "0779c27"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0779c2303-c0096",
+      "screen": 13,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0779c28",
+        "endLine": "0780a01"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0779c2303-c0148",
+      "screen": 14,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0780a01",
+        "endLine": "0780a04"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0779c2303-c0205",
+      "screen": 15,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0780a04",
+        "endLine": "0780a06"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780a0614-c0000",
+      "screen": 16,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0780a06",
+        "endLine": "0780a07"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780a0614-c0005",
+      "screen": 17,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0780a07",
+        "endLine": "0780a08"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780a0915-c0005",
+      "screen": 21,
+      "sceneId": "ch03-hell-iron-ring",
+      "artwork": "hells/hell-46.png",
+      "sourceLocation": {
+        "startLine": "0780a10",
+        "endLine": "0780a14"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780a0915-c0089",
+      "screen": 22,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0780a14",
+        "endLine": "0780a14"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780a1416-c0000",
+      "screen": 23,
+      "sceneId": "ch03-hell-iron-bed",
+      "artwork": "hells/hell-09.png",
+      "sourceLocation": {
+        "startLine": "0780a14",
+        "endLine": "0780a19"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780a1416-c0087",
+      "screen": 24,
+      "sceneId": "ch03-hell-yakshas",
+      "artwork": "hells/hell-47.png",
+      "sourceLocation": {
+        "startLine": "0780a19",
+        "endLine": "0780a22"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780a1416-c0153",
+      "screen": 25,
+      "sceneId": "ch03-hell-iron-serpents",
+      "artwork": "hells/hell-52.png",
+      "sourceLocation": {
+        "startLine": "0780a22",
+        "endLine": "0780a26"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780a1416-c0238",
+      "screen": 26,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0780a26",
+        "endLine": "0780a29"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780b0101-c0000",
+      "screen": 27,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0780b01",
+        "endLine": "0780b03"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780b0101-c0058",
+      "screen": 28,
+      "sceneId": "ch03-hell-cauldrons",
+      "artwork": "hells/hell-48.png",
+      "sourceLocation": {
+        "startLine": "0780b03",
+        "endLine": "0780b07"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780b0101-c0136",
+      "screen": 29,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0780b07",
+        "endLine": "0780b12"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780b0101-c0229",
+      "screen": 30,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0780b12",
+        "endLine": "0780b12"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780b1210-c0000",
+      "screen": 31,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0780b12",
+        "endLine": "0780b13"
+      }
+    },
+    {
+      "segmentId": "dz03-pT13p0780b1210-c0009",
+      "screen": 32,
+      "sceneId": "ch03-hell-avici",
+      "artwork": "hells/hell-01.png",
+      "sourceLocation": {
+        "startLine": "0780b13",
+        "endLine": "0780b14"
+      }
+    }
+  ]
+}

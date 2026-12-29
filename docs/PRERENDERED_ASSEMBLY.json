@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-10",
+  "direction": "保留原天宫与故事建筑网格，主要人物和具名故事人物采用统一写实透明立绘；故事人物按地面与供台落地，长者子跪姿。",
+  "provider": "OpenAI 内置 image_gen",
+  "mode": "reference-guided image generation; transparent_background=true for characters; false for panorama",
+  "paidFalRequests": 0,
+  "scope": "天宫八位主要人物；十二位具名故事人物的十三个姿态；清净莲华目如来另制供养壁画，梦中佛身单独呈现；八位独立普通会众图集。",
+  "identityNote": "沿用已确认面容与服装参考生成全身图；未宣称精确一比一。每张图的实际像素尺寸记录在 assets 中，不宣称4K。",
+  "limitations": [
+    "人物为面向视点的透明单层图，无真实侧背面、骨骼动作或口型。",
+    "来会大众改用六十张独立华服族类立绘，中景逐张分散、远处复用图集，不复用具名主角；业海夜叉、铁兽和受苦众生保留原有程序网格动画。",
+    "云天采用连续平面采样消除天顶经线收束，建筑部分不用于替换原有模型。"
+  ],
+  "halo": {
+    "reference": "content/art-reference/prerendered/halo-reference.jpg",
+    "buddha": "暖白内圈、两层虹彩衍射环、细射线，半径和范围最大。",
+    "bodhisattvas": "同款小光圈，尺寸与光芒范围收敛，置于人物后方。",
+    "labels": "佛菩萨姓名以衣饰同色粗体竖排在各自外圈内侧，避开五官。主要菩萨光圈仍小于佛祖，保留虹彩同心样式。"
+  },
+  "prompts": [
+    "content/art-reference/prerendered/character-prompts-1.json",
+    "content/art-reference/prerendered/character-prompts-2.json",
+    "content/art-reference/prerendered/character-prompts-3.json",
+    "content/art-reference/prerendered/story-style-prompts.json",
+    "content/art-reference/prerendered/lotus-mural-prompt.json",
+    "content/art-reference/hand-revision-20261211/final-prompt.json",
+    "content/art-reference/hand-edge-polish-20261211/final-prompt.json",
+    "content/art-reference/white-gold-20261213/prompts.json"
+  ],
+  "assets": [
+    {
+      "role": "akasagarbha",
+      "file": "apps/web/public/cast/prerendered/akasagarbha.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "arhat",
+      "file": "apps/web/public/cast/prerendered/arhat.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "assembly-visitors",
+      "file": "apps/web/public/cast/prerendered/assembly-visitors.png",
+      "size": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "brahmin-seated",
+      "file": "apps/web/public/cast/prerendered/brahmin-seated.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "brahmin",
+      "file": "apps/web/public/cast/prerendered/brahmin.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "buddha-4",
+      "file": "apps/web/public/cast/prerendered/buddha-4.png",
+      "size": [
+        1087,
+        1447
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "elder",
+      "file": "apps/web/public/cast/prerendered/elder.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "flower-buddha",
+      "file": "apps/web/public/cast/prerendered/flower-buddha.png",
+      "size": [
+        1085,
+        1450
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "guangmu-child",
+      "file": "apps/web/public/cast/prerendered/guangmu-child.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "guangmu",
+      "file": "apps/web/public/cast/prerendered/guangmu.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "guanyin",
+      "file": "apps/web/public/cast/prerendered/guanyin.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "heaven-panorama",
+      "file": "apps/web/public/cast/prerendered/heaven-panorama.png",
+      "size": [
+        1942,
+        809
+      ],
+      "mode": "RGB",
+      "alphaRange": null
+    },
+    {
+      "role": "king-sarvajna",
+      "file": "apps/web/public/cast/prerendered/king-sarvajna.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "ksitigarbha",
+      "file": "apps/web/public/cast/prerendered/ksitigarbha.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "lion-buddha",
+      "file": "apps/web/public/cast/prerendered/lion-buddha.png",
+      "size": [
+        1087,
+        1447
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "maitreya",
+      "file": "apps/web/public/cast/prerendered/maitreya.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "manjushri",
+      "file": "apps/web/public/cast/prerendered/manjushri.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "maya",
+      "file": "apps/web/public/cast/prerendered/maya.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "samantabhadra",
+      "file": "apps/web/public/cast/prerendered/samantabhadra.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "shakyamuni",
+      "file": "apps/web/public/cast/prerendered/shakyamuni.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "revision": "2026-12-13 用户要求白金色及柔和折面，沿用面容、坐姿、手势；旧图已备份。"
+    },
+    {
+      "role": "vow-king",
+      "file": "apps/web/public/cast/prerendered/vow-king.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "wudu",
+      "file": "apps/web/public/cast/prerendered/wudu.png",
+      "size": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "role": "yuedili",
+      "file": "apps/web/public/cast/prerendered/yuedili.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        254
+      ]
+    },
+    {
+      "role": "buddha-4-mural",
+      "file": "apps/web/public/cast/prerendered/buddha-4-mural.png",
+      "size": [
+        1087,
+        1446
+      ],
+      "mode": "RGB",
+      "alphaRange": [
+        255,
+        255
+      ]
+    }
+  ],
+  "version": 4,
+  "references": [
+    "content/art-reference/story-style/buddha-4.png",
+    "content/art-reference/story-style/elder.png",
+    "content/art-reference/story-style/vow-king.png",
+    "content/art-reference/story-style/brahmin.png",
+    "content/art-reference/story-style/guangmu.png",
+    "content/art-reference/story-style/flower-buddha.png",
+    "content/art-reference/story-style/lion-buddha.png",
+    "content/art-reference/story-style/king-sarvajna.png",
+    "content/art-reference/story-style/wudu.png",
+    "content/art-reference/story-style/guangmu-child.png",
+    "content/art-reference/story-style/yuedili.png",
+    "content/art-reference/story-style/brahmin-seated.png",
+    "content/art-reference/story-style/shakyamuni-before-hands.png",
+    "content/art-reference/story-style/arhat.png",
+    "content/art-reference/hand-revision-20261211/edit-input-hand-detail.png",
+    "content/art-reference/hand-revision-20261211/edit-input.png",
+    "content/art-reference/hand-revision-20261211/final-prompt.json",
+    "content/art-reference/hand-revision-20261211/shakyamuni-before.png",
+    "content/art-reference/hand-revision-20261211/user-hand-order-reference.png",
+    "content/art-reference/hand-revision-20261211/user-hand-reference.png",
+    "content/art-reference/hand-revision-20261211/user-marked-fingertip.png",
+    "content/art-reference/hand-revision-20261211/user-six-finger-correction.png",
+    "content/art-reference/hand-edge-polish-20261211/alpha-cleanup-prompt.json",
+    "content/art-reference/hand-edge-polish-20261211/before-alpha-cleanup.png",
+    "content/art-reference/hand-edge-polish-20261211/before.png",
+    "content/art-reference/hand-edge-polish-20261211/detail-before.png",
+    "content/art-reference/hand-edge-polish-20261211/detail-fixed.png",
+    "content/art-reference/hand-edge-polish-20261211/detail-prompt.json",
+    "content/art-reference/hand-edge-polish-20261211/final-prompt.json",
+    "content/art-reference/hand-edge-polish-20261211/hand-replacement-prompt.json",
+    "content/art-reference/hand-edge-polish-20261211/user-marked-edge.png"
+  ],
+  "handRevision": "2026-12-11 追加精修：按用户新圈选，将近侧食指下缘残留的小节结、凹口和短暗线修顺。采用放大局部精修、整手替换、透明外缘清理后的完整图；四根非拇指加独立拇指，前排为食指。",
+  "handRevisionHistory": [
+    {
+      "version": 2,
+      "description": "释迦牟尼双手局部重绘，左手进一步转掌并分开四指与拇指；放大检查后采用第三次局部修订。"
+    },
+    {
+      "version": 3,
+      "description": "2026-12-11：膝上左手修正四指前后顺序：近侧食指、随后中指、无名指、小指，另有独立拇指。移除前排食指中段的重复指甲样凸起和阴影，放大检查四个非拇指指尖后采用本轮第五版。",
+      "record": "content/art-reference/hand-revision-20261211/final-prompt.json"
+    }
+  ],
+  "handRevisionRecord": "content/art-reference/hand-edge-polish-20261211/final-prompt.json"
+}

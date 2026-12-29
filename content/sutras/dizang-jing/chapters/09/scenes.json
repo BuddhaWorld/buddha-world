@@ -1,0 +1,3209 @@
+[
+  {
+    "id": "ch09-heaven",
+    "name": "忉利法会 · 称佛名号",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch09-buddha-6",
+    "name": "随文观想 · 无边身如来",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "buddha-6",
+        "kind": "buddha",
+        "position": [
+          0,
+          0.55,
+          11
+        ],
+        "scale": 1.9,
+        "assetId": "cast-buddhas-1"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-buddha-6": {
+        "position": [
+          3,
+          7.997999999999998,
+          38.664
+        ],
+        "target": [
+          0,
+          7.465999999999999,
+          11
+        ]
+      }
+    },
+    "artistic": "过去佛的绘像随地藏菩萨所举名号显现，仅为观想图示；讲述与问答仍在忉利法会，不表示所举诸佛正在该法会发言。",
+    "description": "随文观想 · 过去佛绘像，地藏菩萨仍在法会讲述"
+  },
+  {
+    "id": "ch09-buddha-7",
+    "name": "随文观想 · 宝性如来",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "buddha-7",
+        "kind": "buddha",
+        "position": [
+          0,
+          0.55,
+          11
+        ],
+        "scale": 1.9,
+        "assetId": "cast-buddhas-1"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-buddha-7": {
+        "position": [
+          3,
+          7.997999999999998,
+          38.664
+        ],
+        "target": [
+          0,
+          7.465999999999999,
+          11
+        ]
+      }
+    },
+    "artistic": "过去佛的绘像随地藏菩萨所举名号显现，仅为观想图示；讲述与问答仍在忉利法会，不表示所举诸佛正在该法会发言。",
+    "description": "随文观想 · 过去佛绘像，地藏菩萨仍在法会讲述"
+  },
+  {
+    "id": "ch09-buddha-8",
+    "name": "随文观想 · 波头摩胜如来",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "buddha-8",
+        "kind": "buddha",
+        "position": [
+          0,
+          0.55,
+          11
+        ],
+        "scale": 1.9,
+        "assetId": "cast-buddhas-1"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-buddha-8": {
+        "position": [
+          3,
+          7.997999999999998,
+          38.664
+        ],
+        "target": [
+          0,
+          7.465999999999999,
+          11
+        ]
+      }
+    },
+    "artistic": "过去佛的绘像随地藏菩萨所举名号显现，仅为观想图示；讲述与问答仍在忉利法会，不表示所举诸佛正在该法会发言。",
+    "description": "随文观想 · 过去佛绘像，地藏菩萨仍在法会讲述"
+  },
+  {
+    "id": "ch09-buddha-9",
+    "name": "随文观想 · 师子吼如来",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "buddha-9",
+        "kind": "buddha",
+        "position": [
+          0,
+          0.55,
+          11
+        ],
+        "scale": 1.9,
+        "assetId": "cast-buddhas-1"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-buddha-9": {
+        "position": [
+          3,
+          7.997999999999998,
+          38.664
+        ],
+        "target": [
+          0,
+          7.465999999999999,
+          11
+        ]
+      }
+    },
+    "artistic": "过去佛的绘像随地藏菩萨所举名号显现，仅为观想图示；讲述与问答仍在忉利法会，不表示所举诸佛正在该法会发言。",
+    "description": "随文观想 · 过去佛绘像，地藏菩萨仍在法会讲述"
+  },
+  {
+    "id": "ch09-buddha-10",
+    "name": "随文观想 · 拘留孙佛",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "buddha-10",
+        "kind": "buddha",
+        "position": [
+          0,
+          0.55,
+          11
+        ],
+        "scale": 1.9,
+        "assetId": "cast-buddhas-1"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-buddha-10": {
+        "position": [
+          3,
+          7.997999999999998,
+          38.664
+        ],
+        "target": [
+          0,
+          7.465999999999999,
+          11
+        ]
+      }
+    },
+    "artistic": "过去佛的绘像随地藏菩萨所举名号显现，仅为观想图示；讲述与问答仍在忉利法会，不表示所举诸佛正在该法会发言。",
+    "description": "随文观想 · 过去佛绘像，地藏菩萨仍在法会讲述"
+  },
+  {
+    "id": "ch09-buddha-11",
+    "name": "随文观想 · 毗婆尸佛",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "buddha-11",
+        "kind": "buddha",
+        "position": [
+          0,
+          0.55,
+          11
+        ],
+        "scale": 1.9,
+        "assetId": "cast-buddhas-1"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-buddha-11": {
+        "position": [
+          3,
+          7.997999999999998,
+          38.664
+        ],
+        "target": [
+          0,
+          7.465999999999999,
+          11
+        ]
+      }
+    },
+    "artistic": "过去佛的绘像随地藏菩萨所举名号显现，仅为观想图示；讲述与问答仍在忉利法会，不表示所举诸佛正在该法会发言。",
+    "description": "随文观想 · 过去佛绘像，地藏菩萨仍在法会讲述"
+  },
+  {
+    "id": "ch09-buddha-12",
+    "name": "随文观想 · 宝胜如来",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "buddha-12",
+        "kind": "buddha",
+        "position": [
+          0,
+          0.55,
+          11
+        ],
+        "scale": 1.9,
+        "assetId": "cast-buddhas-1"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-buddha-12": {
+        "position": [
+          3,
+          7.997999999999998,
+          38.664
+        ],
+        "target": [
+          0,
+          7.465999999999999,
+          11
+        ]
+      }
+    },
+    "artistic": "过去佛的绘像随地藏菩萨所举名号显现，仅为观想图示；讲述与问答仍在忉利法会，不表示所举诸佛正在该法会发言。",
+    "description": "随文观想 · 过去佛绘像，地藏菩萨仍在法会讲述"
+  },
+  {
+    "id": "ch09-buddha-13",
+    "name": "随文观想 · 宝相如来",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "buddha-13",
+        "kind": "buddha",
+        "position": [
+          0,
+          0.55,
+          11
+        ],
+        "scale": 1.9,
+        "assetId": "cast-buddhas-2"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-buddha-13": {
+        "position": [
+          3,
+          7.997999999999998,
+          38.664
+        ],
+        "target": [
+          0,
+          7.465999999999999,
+          11
+        ]
+      }
+    },
+    "artistic": "过去佛的绘像随地藏菩萨所举名号显现，仅为观想图示；讲述与问答仍在忉利法会，不表示所举诸佛正在该法会发言。",
+    "description": "随文观想 · 过去佛绘像，地藏菩萨仍在法会讲述"
+  },
+  {
+    "id": "ch09-buddha-14",
+    "name": "随文观想 · 袈裟幢如来",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "buddha-14",
+        "kind": "buddha",
+        "position": [
+          0,
+          0.55,
+          11
+        ],
+        "scale": 1.9,
+        "assetId": "cast-buddhas-2"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-buddha-14": {
+        "position": [
+          3,
+          7.997999999999998,
+          38.664
+        ],
+        "target": [
+          0,
+          7.465999999999999,
+          11
+        ]
+      }
+    },
+    "artistic": "过去佛的绘像随地藏菩萨所举名号显现，仅为观想图示；讲述与问答仍在忉利法会，不表示所举诸佛正在该法会发言。",
+    "description": "随文观想 · 过去佛绘像，地藏菩萨仍在法会讲述"
+  },
+  {
+    "id": "ch09-buddha-15",
+    "name": "随文观想 · 大通山王如来",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "buddha-15",
+        "kind": "buddha",
+        "position": [
+          0,
+          0.55,
+          11
+        ],
+        "scale": 1.9,
+        "assetId": "cast-buddhas-2"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-buddha-15": {
+        "position": [
+          3,
+          7.997999999999998,
+          38.664
+        ],
+        "target": [
+          0,
+          7.465999999999999,
+          11
+        ]
+      }
+    },
+    "artistic": "过去佛的绘像随地藏菩萨所举名号显现，仅为观想图示；讲述与问答仍在忉利法会，不表示所举诸佛正在该法会发言。",
+    "description": "随文观想 · 过去佛绘像，地藏菩萨仍在法会讲述"
+  },
+  {
+    "id": "ch09-many-buddhas",
+    "name": "随文观想 · 诸佛名号",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "buddha-16",
+        "kind": "buddha",
+        "position": [
+          -28.0,
+          3.4,
+          5.8
+        ],
+        "scale": 1.25,
+        "assetId": "cast-buddhas-2"
+      },
+      {
+        "id": "buddha-17",
+        "kind": "buddha",
+        "position": [
+          -21.0,
+          3.4,
+          7.6
+        ],
+        "scale": 1.25,
+        "assetId": "cast-buddhas-2"
+      },
+      {
+        "id": "buddha-18",
+        "kind": "buddha",
+        "position": [
+          -14.0,
+          3.4,
+          9.4
+        ],
+        "scale": 1.25,
+        "assetId": "cast-buddhas-2"
+      },
+      {
+        "id": "buddha-19",
+        "kind": "buddha",
+        "position": [
+          -7.0,
+          3.4,
+          11.2
+        ],
+        "scale": 1.25,
+        "assetId": "cast-buddhas-2"
+      },
+      {
+        "id": "buddha-20",
+        "kind": "buddha",
+        "position": [
+          0.0,
+          3.4,
+          13.0
+        ],
+        "scale": 1.25,
+        "assetId": "cast-buddhas-2"
+      },
+      {
+        "id": "buddha-21",
+        "kind": "buddha",
+        "position": [
+          7.0,
+          3.4,
+          11.2
+        ],
+        "scale": 1.25,
+        "assetId": "cast-buddhas-2"
+      },
+      {
+        "id": "buddha-22",
+        "kind": "buddha",
+        "position": [
+          14.0,
+          3.4,
+          9.4
+        ],
+        "scale": 1.25,
+        "assetId": "cast-buddhas-2"
+      },
+      {
+        "id": "buddha-23",
+        "kind": "buddha",
+        "position": [
+          21.0,
+          3.4,
+          7.6
+        ],
+        "scale": 1.25,
+        "assetId": "cast-buddhas-2"
+      },
+      {
+        "id": "buddha-24",
+        "kind": "buddha",
+        "position": [
+          28.0,
+          3.4,
+          5.8
+        ],
+        "scale": 1.25,
+        "assetId": "cast-buddhas-2"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-buddha-16": {
+        "position": [
+          -25.0,
+          8.299999999999999,
+          29.8
+        ],
+        "target": [
+          -28.0,
+          7.949999999999999,
+          5.8
+        ]
+      },
+      "actor-buddha-17": {
+        "position": [
+          -18.0,
+          8.299999999999999,
+          31.6
+        ],
+        "target": [
+          -21.0,
+          7.949999999999999,
+          7.6
+        ]
+      },
+      "actor-buddha-18": {
+        "position": [
+          -11.0,
+          8.299999999999999,
+          33.4
+        ],
+        "target": [
+          -14.0,
+          7.949999999999999,
+          9.4
+        ]
+      },
+      "actor-buddha-19": {
+        "position": [
+          -4.0,
+          8.299999999999999,
+          35.2
+        ],
+        "target": [
+          -7.0,
+          7.949999999999999,
+          11.2
+        ]
+      },
+      "actor-buddha-20": {
+        "position": [
+          3.0,
+          8.299999999999999,
+          37.0
+        ],
+        "target": [
+          0.0,
+          7.949999999999999,
+          13.0
+        ]
+      },
+      "actor-buddha-21": {
+        "position": [
+          10.0,
+          8.299999999999999,
+          35.2
+        ],
+        "target": [
+          7.0,
+          7.949999999999999,
+          11.2
+        ]
+      },
+      "actor-buddha-22": {
+        "position": [
+          17.0,
+          8.299999999999999,
+          33.4
+        ],
+        "target": [
+          14.0,
+          7.949999999999999,
+          9.4
+        ]
+      },
+      "actor-buddha-23": {
+        "position": [
+          24.0,
+          8.299999999999999,
+          31.6
+        ],
+        "target": [
+          21.0,
+          7.949999999999999,
+          7.6
+        ]
+      },
+      "actor-buddha-24": {
+        "position": [
+          31.0,
+          8.299999999999999,
+          29.8
+        ],
+        "target": [
+          28.0,
+          7.949999999999999,
+          5.8
+        ]
+      }
+    },
+    "artistic": "过去佛的绘像随地藏菩萨所举名号显现，仅为观想图示；讲述与问答仍在忉利法会，不表示所举诸佛正在该法会发言。",
+    "description": "随文观想 · 过去佛绘像，地藏菩萨仍在法会讲述"
+  }
+]

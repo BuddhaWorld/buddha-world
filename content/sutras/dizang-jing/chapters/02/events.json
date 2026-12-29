@@ -1,0 +1,22 @@
+[
+  {
+    "id": "event-ch02-section-gathering",
+    "sectionId": "ch02-section-gathering",
+    "radiance": 0.5
+  },
+  {
+    "id": "event-ch02-section-entrusting",
+    "sectionId": "ch02-section-entrusting",
+    "radiance": 0.25
+  },
+  {
+    "id": "event-ch02-section-promise",
+    "sectionId": "ch02-section-promise",
+    "radiance": 0.25
+  },
+  {
+    "id": "event-ch02-section-praise",
+    "sectionId": "ch02-section-praise",
+    "radiance": 0.25
+  }
+]

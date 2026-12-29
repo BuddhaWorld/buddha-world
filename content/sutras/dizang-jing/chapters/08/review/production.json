@@ -1,0 +1,48 @@
+{
+  "status": "通过",
+  "sourceHash": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520",
+  "number": 8,
+  "title": "閻羅王眾讚歎品第八",
+  "paragraphs": 16,
+  "sentences": 88,
+  "segments": 103,
+  "sections": 12,
+  "scenes": 5,
+  "distinctActors": 44,
+  "speakerCounts": {
+    "narrator": 15,
+    "yama": 10,
+    "shakyamuni": 46,
+    "edu": 8,
+    "zhuming": 24
+  },
+  "quotedSegments": 11,
+  "scriptureHash": "1e60d4c4935ca6fdc5e0bee4dd43d9b4214ffb64a3453eec9fc7204d65446964",
+  "checks": [
+    "同底本逐字覆盖",
+    "段落及原句偏移",
+    "段落内逐字行号",
+    "嵌套引语角色",
+    "所有白话独立且非空",
+    "人物与资产引用",
+    "镜头与事件引用",
+    "每屏恢复进度一致",
+    "主佛与主要菩萨尺度保留"
+  ],
+  "artistic": [
+    {
+      "id": "ch08-revelation",
+      "note": "无相如来绘像为未来授记的随文观想，不表示过去与未来两身同时实际出场。"
+    }
+  ],
+  "browserReview": {
+    "status": "通过",
+    "checkedSegments": 103,
+    "report": "work/chapters-06-09-browser-report.json",
+    "screenshotsViewed": true,
+    "mobileViewport": [
+      390,
+      844
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "note": "字幕为本经对应原文节选，显示时统一转为简体；故事全文在场景游历中逐句呈现。绘像运镜、流雾和光效为艺术表达，无人物口型与骨骼表演。",
+  "stories": [
+    {
+      "id": "elder",
+      "title": "长者发愿",
+      "index": 35,
+      "realm": "人间 · 林苑闻法",
+      "duration": 12,
+      "film": "stories/elder-film.mp4",
+      "preview": "stories/elder-preview.mp4",
+      "poster": "stories/elder-vow.png",
+      "description": "见佛相好，闻佛教诲，发愿广度受苦众生。林苑为艺术设景。",
+      "shots": [
+        {
+          "start": 0,
+          "end": 5,
+          "place": "长者之子 · 见佛相好",
+          "caption": "時長者子，見佛相好，千福莊嚴，因問彼佛：",
+          "verseIndex": 38,
+          "segmentIds": [
+            "dz01-pT13p0778b0716-c0054"
+          ]
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "place": "闻佛教诲",
+          "caption": "『欲證此身，當須久遠度脫一切受苦眾生。』",
+          "verseIndex": 41,
+          "segmentIds": [
+            "dz01-pT13p0778b0716-c0102"
+          ]
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "place": "发广大愿",
+          "caption": "『我今盡未來際不可計劫，為是罪苦六道眾生，廣設方便，盡令解脫，而我自身，方成佛道。』",
+          "verseIndex": 44,
+          "segmentIds": [
+            "dz01-pT13p0778b1402-c0016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brahmin",
+      "title": "婆罗门女",
+      "index": 46,
+      "realm": "人间塔寺 · 居舍 · 铁围业海",
+      "duration": 30,
+      "film": "stories/brahmin-film.mp4",
+      "preview": "stories/brahmin-preview.mp4",
+      "poster": "stories/brahmin-sea.png",
+      "description": "为母供养，归舍念佛，于业海问无毒鬼王，醒后立愿。",
+      "shots": [
+        {
+          "start": 0,
+          "end": 7,
+          "place": "人间 · 觉华如来塔寺",
+          "caption": "遂賣家宅，廣求香華，及諸供具，於先佛塔寺，大興供養。",
+          "verseIndex": 53,
+          "segmentIds": [
+            "dz01-pT13p0778b1810-c0157"
+          ]
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "place": "人间 · 圣女居舍",
+          "caption": "以憶母故，端坐念覺華定自在王如來，經一日一夜。",
+          "verseIndex": 76,
+          "segmentIds": [
+            "dz01-pT13p0778c1413-c0017"
+          ]
+        },
+        {
+          "start": 13,
+          "end": 18,
+          "place": "铁围山西 · 第一重业海",
+          "caption": "其水涌沸，多諸惡獸，盡復鐵身，飛走海上，東西馳逐。",
+          "verseIndex": 78,
+          "segmentIds": [
+            "dz01-pT13p0778c1413-c0050"
+          ]
+        },
+        {
+          "start": 18,
+          "end": 23,
+          "place": "业海问答 · 无毒鬼王",
+          "caption": "悅帝利罪女，生天以來，經今三日。",
+          "verseIndex": 128,
+          "segmentIds": [
+            "dz01-pT13p0778c2311-c0526"
+          ]
+        },
+        {
+          "start": 23,
+          "end": 30,
+          "place": "回到人间 · 佛像前立愿",
+          "caption": "『願我盡未來劫，應有罪苦眾生，廣設方便，使令解脫。』",
+          "verseIndex": 134,
+          "segmentIds": [
+            "dz01-pT13p0778c2311-c0646"
+          ]
+        }
+      ]
+    }
+  ],
+  "scriptureHash": "e469e51497e73ce1f99d4cc0befeafa8871b9ce243f087b3720c328ef829425f"
+}

@@ -1,0 +1,31 @@
+{
+  "reference": "apps/web/public/cast/story.png",
+  "generation": "内置图像生成；以现有故事人物图集约束身份。",
+  "artistic": "场景为经文路线的彩绘艺术表达。视频为这些绘像的运镜、流雾、火光与粒子动画，无人物骨骼或口型动画。",
+  "images": [
+    {
+      "id": "brahmin-temple",
+      "prompt": "Use case: illustration-story. Create one cinematic widescreen 16:9 story film keyframe in refined colorful Chinese Buddhist painted anime style, luminous realistic cloth and gentle expressive faces, not sculpture, not dolls. Reference image is a character identity sheet only: use ONLY its TOP LEFT woman, long black hair, purple short sleeve blouse, cream sari embroidered with gold and purple border. Show her in left foreground offering flowers and incense in an EARTHLY ancient Indian stupa temple, a painted devotional image of Juehua Buddha on the right plaster wall. Brick and weathered sandstone columns, modest oil lamps, marigolds, natural afternoon sun, dust shafts, grounded human architecture. Buddha depicted in the wall painting, not a giant living figure and not stone statue. No heavenly cloud sea, no floating golden Chinese palaces, no celestial stairways. Rich composition with realistic depth, warm ochre/red/saffron palette. No text, no letters, no watermark. Keep bottom fifteen percent visually quiet for later Chinese subtitles. Film scene of Brahmin maiden offering before the image of a departed Buddha.",
+      "source": "[本机目录]/.codex/generated_images/01a249ec-852a-7f20-bacc-6c957bac2e17/exec-aa379811-133b-4fa8-a8e6-bbbc771d5879.png",
+      "file": "apps/web/public/stories/brahmin-temple.png"
+    },
+    {
+      "id": "brahmin-home",
+      "prompt": "Use case: illustration-story. One cinematic widescreen 16:9 painted Buddhist anime film keyframe. Reference is character identity sheet only: match the TOP LEFT woman's gentle youthful face, long dark hair, cream sari with gold and purple border and purple blouse. She is seated cross-legged, hands resting naturally, eyes softly closed, meditating at night in an EARTHLY modest ancient Indian home. Place her right of center on a woven mat. Ochre plaster walls, timber roof, clay water jar, wooden door opening to cobalt night and a distant ordinary courtyard, small brass oil lamp left foreground, warm lamplight on her expressive face and realistic flowing cloth, cool moonlight at doorway. Rich hand-painted cinematic natural textures. This is her return home to remember the Buddha for one day and one night. No palace, no cloud sea, no giant halo, no sculpture, no toys, no text/watermark. Bottom fifteen percent visually calm for subtitles.",
+      "source": "[本机目录]/.codex/generated_images/01a249ec-852a-7f20-bacc-6c957bac2e17/exec-b009ef87-0787-41f6-b9c9-004d6146c254.png",
+      "file": "apps/web/public/stories/brahmin-home.png"
+    },
+    {
+      "id": "brahmin-sea",
+      "prompt": "Use case: illustration-story. One epic cinematic widescreen 16:9 Buddhist painted anime film keyframe. Reference is an identity sheet only: use ONLY top left Brahmin maiden, cream sari with purple gold borders and purple blouse, long black hair. She stands at left foreground in rear three-quarter view, small against the vast scene, calm and unafraid within a very subtle warm protective glow. Ahead is FIRST SEA west of the Iron Encircling Mountains: immense boiling black and copper-red sea, rolling vapor, teal-gray steam, red ember currents, jagged huge black iron mountains on horizon. Faint distant iron beast silhouettes rising far offshore, and tiny indistinct human silhouettes in water, treated symbolically, NO blood, no graphic wounds or mutilation. Grave awe and compassion, not horror poster. Evening sky turbulent charcoal with red light at horizon, luminous atmosphere still readable. No golden palaces, no heavenly cloud floor, no tropical blue sea. Intricate painted cinematic fantasy with natural expressive figure, not statue or doll. No letters, no text, no watermark. Lower fifteen percent calm dark shore for subtitles.",
+      "source": "[本机目录]/.codex/generated_images/01a249ec-852a-7f20-bacc-6c957bac2e17/exec-4a56b35a-dff6-4509-8731-71aebce5df13.png",
+      "file": "apps/web/public/stories/brahmin-sea.png"
+    },
+    {
+      "id": "elder-vow",
+      "prompt": "Use case: illustration-story. One cinematic widescreen 16:9 painted Buddhist anime film keyframe. Reference character sheet only: use TOP SECOND young adult man, ivory clothing and deep green gold-embroidered shawl, black hair neatly tied. He kneels left foreground, hands together, looks respectfully up at a living Buddha teaching under a great spreading tree at right, on a low stone seat, saffron and red robes, black curled hair, expressive calm human face, modest soft golden halo, not a statue. EARTHLY ancient Indian monastery garden, brick stupa and ochre walls in far distance, irregular warm stone and dry earth path, green trees, low hills, dawn shafts of light. Rich colored hand-painted character rendering and cloth detail consistent with reference. This scene represents the elder's son meeting Lion Swift Complete Myriad Practices Tathagata and forming his vow; terrain and architecture are artistic setting. No cloud-sea, no floating palace, no massive gold heavenly halls, no dolls, no text, no watermark. Bottom fifteen percent visually calm for subtitles.",
+      "source": "[本机目录]/.codex/generated_images/01a249ec-852a-7f20-bacc-6c957bac2e17/exec-d0fca0ba-8e1a-487e-adc9-07fc948604b7.png",
+      "file": "apps/web/public/stories/elder-vow.png"
+    }
+  ]
+}

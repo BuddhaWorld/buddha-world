@@ -1,0 +1,67 @@
+[
+  {
+    "id": "event-ch06-radiance",
+    "sectionId": "ch06-radiance",
+    "radiance": 0.9
+  },
+  {
+    "id": "event-ch06-request",
+    "sectionId": "ch06-request",
+    "radiance": 0.35
+  },
+  {
+    "id": "event-ch06-respect",
+    "sectionId": "ch06-respect",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch06-offering",
+    "sectionId": "ch06-offering",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch06-slander",
+    "sectionId": "ch06-slander",
+    "radiance": 0.3
+  },
+  {
+    "id": "event-ch06-illness",
+    "sectionId": "ch06-illness",
+    "radiance": 0.3
+  },
+  {
+    "id": "event-ch06-encourage",
+    "sectionId": "ch06-encourage",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch06-kin",
+    "sectionId": "ch06-kin",
+    "radiance": 0.3
+  },
+  {
+    "id": "event-ch06-repent",
+    "sectionId": "ch06-repent",
+    "radiance": 0.3
+  },
+  {
+    "id": "event-ch06-birth",
+    "sectionId": "ch06-birth",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch06-fast-days",
+    "sectionId": "ch06-fast-days",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch06-benefit",
+    "sectionId": "ch06-benefit",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch06-title",
+    "sectionId": "ch06-title",
+    "radiance": 0.4
+  }
+]

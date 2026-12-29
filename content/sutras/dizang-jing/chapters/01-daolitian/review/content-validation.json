@@ -1,0 +1,10 @@
+{
+  "status": "通过",
+  "sourceSha256": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520",
+  "scriptureSha256": "e469e51497e73ce1f99d4cc0befeafa8871b9ce243f087b3720c328ef829425f",
+  "paragraphs": 16,
+  "sentences": 101,
+  "screens": 139,
+  "sourceCoverage": "完整逐字覆盖",
+  "englishMatches": 0
+}

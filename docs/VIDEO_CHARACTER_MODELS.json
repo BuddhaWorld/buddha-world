@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-10",
+  "budgetMaxUsd": 10,
+  "reservedOrPublicPriceUsd": 9.6,
+  "billingConfirmed": false,
+  "scope": "历史人物三维试制档案，未获用户质量认可，未接入主法会；保留供回溯，不继续付费迭代。",
+  "referenceNote": "依据用户两段视频及图片进行艺术制作；视频未展示的背面为补全。用户参考的第三方权利未作转让声明。",
+  "generationRecords": [
+    {
+      "role": "shakyamuni",
+      "endpoint": "fal-ai/hyper3d/rodin/v2.5",
+      "requestId": "01a25dab-c250-7a33-9537-bc3807bf262b",
+      "input": {
+        "image_urls": [
+          "front-fal.jpg",
+          "back-fal.jpg"
+        ],
+        "prompt": "Single full body realistic East Asian seated Shakyamuni Buddha. The two images show FRONT and BACK of THE SAME character. Preserve serene rounded face, natural warm skin, half lowered eyes, elongated earlobes, tightly curled dark hair and ushnisha with small gold band. Seated cross-legged on a two-tier ivory lotus pedestal, RIGHT hand raised in teaching gesture thumb and index finger forming ring, LEFT palm resting in lap. Five anatomically clear fingers each hand, slim natural neck, complete torso depth. Ivory silk robe with fine gold embroidered floral borders and consistent continuous folds around sides and back. The face is skin, not gold sculpture. Native complete UV textures and PBR roughness/normal maps, no projected double face, no background or halo.",
+        "tier": "Gen-2.5-High",
+        "use_original_alpha": false,
+        "seed": 2437,
+        "geometry_file_format": "glb",
+        "material": "PBR",
+        "quality_mesh_option": "500K Triangle",
+        "texture_mode": "high",
+        "hd_texture": true,
+        "texture_delight": true,
+        "preview_render": true,
+        "addons": {
+          "high_pack": true
+        }
+      },
+      "sourceByteNote": "Actual local JPEG bytes were supplied as complete data URIs; these filenames identify the preserved originals.",
+      "referenceSha256": {
+        "front": "a7ae79df69a888e4c3e13fbf750a56df5ab37768b575740bec6f238da48e78b1",
+        "back": "303499650882f0d7ff54153334e96a2c1c77f191085bbd2e8c4c9be89aef2777"
+      }
+    },
+    {
+      "role": "manjushri",
+      "endpoint": "fal-ai/hyper3d/rodin/v2.5",
+      "requestId": "01a25dab-c297-7622-9eee-c42510a0853d",
+      "input": {
+        "image_urls": [
+          "front-fal.jpg",
+          "back-fal.jpg"
+        ],
+        "prompt": "Single full-body realistic youthful East Asian Manjushri bodhisattva. The images are front and back of ONE same character. Preserve serene youthful clean face, long black hair, ornate gold jeweled crown, pink and rose silk layered robes, cream inner drapery, gold embroidery, jewelry and white lotus base. Preserve the objects and exact hand positions in the front reference: upright sword and the sacred book supported in the other hand. Match face proportions exactly. Skin should be smooth natural nonmetallic skin without scratches, baked shadows or exaggerated normal texture. Silk and embroidered metal are distinct materials. Complete coherent sides, rear drapery and native UV PBR maps. One figure only; no background, halo or painted backplate.",
+        "tier": "Gen-2.5-High",
+        "use_original_alpha": false,
+        "seed": 2440,
+        "geometry_file_format": "glb",
+        "material": "PBR",
+        "quality_mesh_option": "500K Triangle",
+        "texture_mode": "high",
+        "hd_texture": true,
+        "texture_delight": true,
+        "preview_render": true,
+        "addons": {
+          "high_pack": true
+        }
+      },
+      "sourceByteNote": "Actual local JPEG bytes were supplied as complete data URIs; these filenames identify the preserved originals.",
+      "reviewNote": "Submitted text incorrectly described pink garments and sword/book. The actual supplied and retained images depict green robes and red lotus; result follows those images. No false prompt repair is recorded.",
+      "referenceSha256": {
+        "front": "f5a759efa2696bf892740bbdd6312c0315a6938c777ba6822096ea04a53132ca",
+        "back": "0db66d0e813f31bcdcc96e2add86ced0041f7e1e95ac5a5ed818d41444f2e503"
+      }
+    },
+    {
+      "role": "guanyin",
+      "endpoint": "fal-ai/hyper3d/rodin/v2.5",
+      "requestId": "01a25dab-c291-7a22-94a6-f5faa7fde5aa",
+      "input": {
+        "image_urls": [
+          "front-fal.jpg",
+          "back-fal.jpg"
+        ],
+        "prompt": "Single full-body realistic East Asian Guanyin bodhisattva. Input images show front and rear views of ONE woman. Preserve compassionate youthful smooth face, softly lowered eyes, fine red lips, white veil and gold diadem, long black hair and flowing ivory-white layered silk robes with pale gold embroidery. Preserve willow branch and slender white vase, exact front-reference hand positions, barefoot stance and white lotus pedestal. Five clean anatomical fingers where visible. Skin is nonmetallic natural warm skin, not porcelain or gold. No scratched skin or exaggerated pores. Cloth folds continue around sides and back with complete native PBR UV textures. No background or halo.",
+        "tier": "Gen-2.5-High",
+        "use_original_alpha": false,
+        "seed": 2441,
+        "geometry_file_format": "glb",
+        "material": "PBR",
+        "quality_mesh_option": "500K Triangle",
+        "texture_mode": "high",
+        "hd_texture": true,
+        "texture_delight": true,
+        "preview_render": true,
+        "addons": {
+          "high_pack": true
+        }
+      },
+      "sourceByteNote": "Actual local JPEG bytes were supplied as complete data URIs; these filenames identify the preserved originals.",
+      "reviewNote": "Source is floral crown and long hair; no veil over the head. Result is evaluated against source pixels, not the inaccurate veil phrase in the submitted prompt.",
+      "referenceSha256": {
+        "front": "82d10ae988c9ec654845e28a5e5f17c0abf1f2f11ef906ee60de62deac992f42",
+        "back": "4be7cfc0a28a7d891352f0b2f433bfef6f38963a19d64926a83ad32588b4f325"
+      }
+    },
+    {
+      "role": "ksitigarbha-crowned",
+      "endpoint": "fal-ai/hyper3d/rodin/v2.5",
+      "requestId": "01a25dab-c29b-7ab1-9694-dad426017b52",
+      "input": {
+        "image_urls": [
+          "front-fal.jpg",
+          "back-fal.jpg"
+        ],
+        "prompt": "Single full body crowned Ksitigarbha bodhisattva, FRONT and BACK views of the SAME youthful East Asian monk. Match the supplied face, ornate five-part golden Buddhist crown with hanging strips, rich crimson and gold brocade robe, cream under-robe, long ornate golden staff in right hand and clear luminous orb supported by left palm. Preserve precise staff top and ring details, coherent fingers and wrists, red-gold lotus base. Natural smooth nonmetallic facial skin with clean eyelids and lips, no cracks, grime or exaggerated pores. Distinguish silk from gold trim and jewels. Complete coherent side and back geometry with native UV PBR textures. Only one person, no halo/background or backplate.",
+        "tier": "Gen-2.5-High",
+        "use_original_alpha": false,
+        "seed": 2442,
+        "geometry_file_format": "glb",
+        "material": "PBR",
+        "quality_mesh_option": "500K Triangle",
+        "texture_mode": "high",
+        "hd_texture": true,
+        "texture_delight": true,
+        "preview_render": true,
+        "addons": {
+          "high_pack": true
+        }
+      },
+      "sourceByteNote": "Actual local JPEG bytes were supplied as complete data URIs; these filenames identify the preserved originals.",
+      "referenceSha256": {
+        "front": "060cfc8f012fc94b2a97d2c5040b1f7580698593b6f3b6ff916228870ed05c38",
+        "back": "fbfa135c173159ae532b4a3e3fba066d5311514545ac227229485fea09024f1c"
+      }
+    },
+    {
+      "role": "ksitigarbha",
+      "variant": "comparison",
+      "endpoint": "fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
+      "requestId": "01a25dab-15fd-75f2-8d33-34683d4d1a57",
+      "input": {
+        "input_image_url": "front-fal.jpg",
+        "back_image_url": "back-fal.jpg",
+        "generate_type": "Normal",
+        "enable_pbr": true,
+        "face_count": 500000
+      },
+      "referenceSha256": {
+        "front": "94134a1b23fcace03876c28bc00d4c746bc49f27fa6347ed5fdc1d006806aac3",
+        "back": "4b4fb7a08510ab37af8292eb6b4172cfc21c6bd68763b591c03eebc6a3e56330"
+      }
+    },
+    {
+      "role": "shakyamuni",
+      "variant": "comparison-selected",
+      "endpoint": "fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
+      "requestId": "01a25db4-5940-7a92-be60-3eb865faca14",
+      "input": {
+        "input_image_url": "front-fal.jpg",
+        "back_image_url": "back-fal.jpg",
+        "generate_type": "Normal",
+        "enable_pbr": true,
+        "face_count": 500000
+      },
+      "referenceSha256": {
+        "front": "a7ae79df69a888e4c3e13fbf750a56df5ab37768b575740bec6f238da48e78b1",
+        "back": "303499650882f0d7ff54153334e96a2c1c77f191085bbd2e8c4c9be89aef2777"
+      }
+    }
+  ],
+  "selectedModels": [
+    {
+      "role": "ksitigarbha",
+      "variant": "hunyuan31-pbr",
+      "modelFile": "archive/character-studies/public/models/video-cast/ksitigarbha-reviewed.glb",
+      "sourceWorkspace": "[本机目录]/Documents/Codex/2026-12-10/w/work/characters/ksitigarbha/hunyuan31-pbr"
+    },
+    {
+      "role": "shakyamuni",
+      "variant": "hunyuan31-pbr",
+      "modelFile": "archive/character-studies/public/models/video-cast/shakyamuni-reviewed.glb",
+      "sourceWorkspace": "[本机目录]/Documents/Codex/2026-12-10/w/work/characters/shakyamuni/hunyuan31-pbr"
+    },
+    {
+      "role": "manjushri",
+      "variant": "rodin-r1-4k",
+      "modelFile": "archive/character-studies/public/models/video-cast/manjushri-reviewed.glb",
+      "sourceWorkspace": "[本机目录]/Documents/Codex/2026-12-10/w/work/characters/manjushri/rodin-r1-4k"
+    },
+    {
+      "role": "guanyin",
+      "variant": "rodin-r1-4k",
+      "modelFile": "archive/character-studies/public/models/video-cast/guanyin-reviewed.glb",
+      "sourceWorkspace": "[本机目录]/Documents/Codex/2026-12-10/w/work/characters/guanyin/rodin-r1-4k"
+    },
+    {
+      "role": "ksitigarbha-crowned",
+      "variant": "rodin-r1-4k",
+      "modelFile": "archive/character-studies/public/models/video-cast/ksitigarbha-crowned-reviewed.glb",
+      "sourceWorkspace": "[本机目录]/Documents/Codex/2026-12-10/w/work/characters/ksitigarbha-crowned/rodin-r1-4k"
+    },
+    {
+      "role": "virudhaka",
+      "variant": "rodin-r1",
+      "modelFile": "archive/character-studies/public/models/video-cast/virudhaka-reviewed.glb",
+      "sourceWorkspace": "[本机目录]/Documents/Codex/2026-12-10/w/work/characters/virudhaka/rodin-r1"
+    }
+  ],
+  "remaining": [
+    "眼鼻唇、耳颈及侧面等仍有不符合参考的结构问题；用户选择停止人物网格路线。"
+  ],
+  "expressionRule": "所有角色统一慈祥自然的微笑，包括天王与冠服地藏。",
+  "faceRefinement": {
+    "request": "将原视频五官裁切放大，逐个修正模糊和扭曲，保留原片端正、柔和的容貌。",
+    "method": "先保留原帧裁图，再生成高分辨率正脸辅助参考；按面部对应点校正真实网格，将局部纹理烘焙为独立2048平方像素面部图。正侧背身体继续使用原生UV贴图。",
+    "auxiliaryImageTool": "built-in image_gen",
+    "exactRecovery": false,
+    "limits": "高清辅助参考含生成补全，不能当作原片缺失细节的客观恢复。现有模型尚不等同视频原始模型。",
+    "sourceCrops": [
+      {
+        "role": "ksitigarbha",
+        "source": "[本机目录]/Library/Containers/com.tencent.qq/Data/Downloads/IMG_-429082028.jpg",
+        "crop": [
+          598,
+          480,
+          709,
+          601
+        ],
+        "nativePixelSize": [
+          111,
+          121
+        ],
+        "zoom": "display resampling only; no invented detail"
+      },
+      {
+        "role": "shakyamuni",
+        "source": "work/references/detail-1.png",
+        "crop": [
+          636,
+          115,
+          718,
+          235
+        ],
+        "nativePixelSize": [
+          82,
+          120
+        ],
+        "zoom": "display resampling only; no invented detail"
+      },
+      {
+        "role": "manjushri",
+        "source": "work/references/detail-5.png",
+        "crop": [
+          463,
+          107,
+          551,
+          254
+        ],
+        "nativePixelSize": [
+          88,
+          147
+        ],
+        "zoom": "display resampling only; no invented detail"
+      },
+      {
+        "role": "guanyin",
+        "source": "work/references/detail-20.png",
+        "crop": [
+          411,
+          47,
+          508,
+          197
+        ],
+        "nativePixelSize": [
+          97,
+          150
+        ],
+        "zoom": "display resampling only; no invented detail"
+      },
+      {
+        "role": "ksitigarbha-crowned",
+        "source": "work/references/second/detail-76.png",
+        "crop": [
+          1103,
+          325,
+          1393,
+          586
+        ],
+        "nativePixelSize": [
+          290,
+          261
+        ],
+        "zoom": "display resampling only; no invented detail"
+      },
+      {
+        "role": "virudhaka",
+        "source": "work/references/kings.png",
+        "crop": [
+          411,
+          316,
+          512,
+          447
+        ],
+        "nativePixelSize": [
+          101,
+          131
+        ],
+        "zoom": "display resampling only; no invented detail"
+      }
+    ],
+    "auxiliaryPrompts": [
+      {
+        "role": "ksitigarbha",
+        "prompt": "Use case: identity-preserve. Asset type: high detail FRONT FACE texture reference for repairing a real 3D mesh, NOT a final 3D render. The attached crop is the authoritative original user video/image. Shaven-headed youthful East Asian male Ksitigarbha. Preserve the reference's elegant fine oval face, long slender brows, softly closed/downcast eyes, slim nose with rounded tip, fine lips with subtle compassionate smile, small forehead urna, elongated ears and bald scalp. No crown, no beard. Show ONLY one face STRAIGHT FORWARD, orthographic frontal alignment, head upright, both eyes and ears visible. Preserve source facial proportions and identity as closely as possible; do not stylize or beautify into another person. All faces must have a calm, kind, very subtle compassionate CLOSED-LIP smile; corners only slightly upturned, no exaggerated U-shaped lips. Tight portrait from forehead/hairline to under chin, the face occupies nearly all the image. Extremely clean natural anatomical eyelid margins, individually readable brows, clear lip contours and fine lip texture; no blur, wax, broken anatomy or black eye blobs. Neutral diffuse even lighting, realistic skin albedo with very little directional shadow or specular shine; no theatrical lighting. Plain neutral backdrop, no text, labels, watermark, halo, staff or additional figures.",
+        "savedFile": "ksitigarbha-detail.png"
+      },
+      {
+        "role": "shakyamuni",
+        "prompt": "Use case: identity-preserve. Asset type: high detail FRONT FACE texture reference for repairing a real 3D mesh, NOT a final 3D render. The attached crop is the authoritative original user video/image. East Asian male Shakyamuni Buddha. Preserve the reference's full broad rounded cheeks, wide strong jaw and broad chin, thick broad gently arched brows, eyes softly lowered almost closed, rounded straight nose, thick gently shaped lips, small forehead urna, elongated ears and short dark curled hair at the top. Show ONLY one face STRAIGHT FORWARD, orthographic frontal alignment, head upright, both eyes and ears visible. Preserve source facial proportions and identity as closely as possible; do not stylize or beautify into another person. All faces must have a calm, kind, very subtle compassionate CLOSED-LIP smile; corners only slightly upturned, no exaggerated U-shaped lips. Tight portrait from forehead/hairline to under chin, the face occupies nearly all the image. Extremely clean natural anatomical eyelid margins, individually readable brows, clear lip contours and fine lip texture; no blur, wax, broken anatomy or black eye blobs. Neutral diffuse even lighting, realistic skin albedo with very little directional shadow or specular shine; no theatrical lighting. Plain neutral backdrop, no text, labels, watermark, halo, staff or additional figures.",
+        "savedFile": "shakyamuni-detail.png"
+      },
+      {
+        "role": "manjushri",
+        "prompt": "Use case: identity-preserve. Asset type: high detail FRONT FACE texture reference for repairing a real 3D mesh, NOT a final 3D render. The attached crop is the authoritative original user video/image. Youthful East Asian male Manjushri bodhisattva. Preserve the reference's youthful oval face, softly angular jaw, slender slightly arched brows, relaxed downcast eyes, small straight nose, fine closed lips, smooth warm ivory complexion, black hair and lower edge of ornate golden crown. Keep his masculine yet delicate features, do not substitute a different generic beautiful face. Show ONLY one face STRAIGHT FORWARD, orthographic frontal alignment, head upright, both eyes and ears visible. Preserve source facial proportions and identity as closely as possible; do not stylize or beautify into another person. All faces must have a calm, kind, very subtle compassionate CLOSED-LIP smile; corners only slightly upturned, no exaggerated U-shaped lips. Tight portrait from forehead/hairline to under chin, the face occupies nearly all the image. Extremely clean natural anatomical eyelid margins, individually readable brows, clear lip contours and fine lip texture; no blur, wax, broken anatomy or black eye blobs. Neutral diffuse even lighting, realistic skin albedo with very little directional shadow or specular shine; no theatrical lighting. Plain neutral backdrop, no text, labels, watermark, halo, staff or additional figures.",
+        "savedFile": "manjushri-detail.png"
+      },
+      {
+        "role": "guanyin",
+        "prompt": "Use case: identity-preserve. Asset type: high detail FRONT FACE texture reference for repairing a real 3D mesh, NOT a final 3D render. The attached crop is the authoritative original user video/image. Female East Asian Guanyin bodhisattva. Preserve the reference's delicate oval face, gentle cheekbones, slim softly arched eyebrows, downcast narrow eyes with dark irises partly visible, fine straight nose, delicate rosy lips, soft chin, black hair and lower edge of the floral hair ornament. Preserve her adult compassionate identity. Show ONLY one face STRAIGHT FORWARD, orthographic frontal alignment, head upright, both eyes and ears visible. Preserve source facial proportions and identity as closely as possible; do not stylize or beautify into another person. All faces must have a calm, kind, very subtle compassionate CLOSED-LIP smile; corners only slightly upturned, no exaggerated U-shaped lips. Tight portrait from forehead/hairline to under chin, the face occupies nearly all the image. Extremely clean natural anatomical eyelid margins, individually readable brows, clear lip contours and fine lip texture; no blur, wax, broken anatomy or black eye blobs. Neutral diffuse even lighting, realistic skin albedo with very little directional shadow or specular shine; no theatrical lighting. Plain neutral backdrop, no text, labels, watermark, halo, staff or additional figures.",
+        "savedFile": "guanyin-detail.png"
+      },
+      {
+        "role": "ksitigarbha-crowned",
+        "prompt": "Use case: identity-preserve. Asset type: exact-identity FRONT FACE reference for repairing a real 3D character's facial mesh and UV texture, not a final render. Input image is the authoritative original video crop of crowned Ksitigarbha, not a generic face. Reconstruct the SAME youthful East Asian male face looking STRAIGHT FORWARD in an orthographic frontal view, eyes gaze softly slightly downward with clearly readable dark irises and upper and lower eyelids. Retain his exact rounded cheekbones, thick natural eyebrow shape, eye spacing, narrow long nose, nostril proportions, full but fine lips, short rounded chin and facial proportions. Relax the expression into an extremely subtle compassionate closed-lip smile, only a little upward curvature at the corners, no grin or exaggerated U-shaped mouth. Keep the tiny golden forehead mark and the lower rim of the crown, but frame very tightly from forehead to just under chin, both ears within frame. Skin has precise natural fine details, individual brow hairs, clean eyelid rims, clear lip boundary and delicate lip texture; no beauty-filter blur, no wax skin, no painted black eye blobs, no distorted anatomy. Even diffuse neutral illumination and natural warm skin color, no directional shadows or specular shine, no rim light. Plain neutral backdrop. Portrait composition, face occupies almost entire image. No text, labels, watermark or other characters.",
+        "savedFile": "ksitigarbha-crowned-detail.png"
+      },
+      {
+        "role": "virudhaka",
+        "prompt": "Use case: identity-preserve. Asset type: high detail FRONT FACE texture reference for repairing a real 3D mesh, NOT a final 3D render. The attached crop is the authoritative original user video/image. Middle aged East Asian male sword-bearing Heavenly King. Preserve the reference's bluish gray skin, robust wide cheekbones and chin, strong nose, thick dark eyebrows, black moustache and abundant black beard. User requests a KIND COMPASSIONATE slight smile instead of anger: relax the V-shaped frown into relaxed arched brows, remove the clenched brow furrows, soften the gaze, make the closed lips slightly upturned. Same strong identifiable face, not a different person; no angry scowl, no broad grin. Do not blue-tint the eyes or lips unnaturally. Hair at beard edge should be sharply defined. Show ONLY one face STRAIGHT FORWARD, orthographic frontal alignment, head upright, both eyes and ears visible. Preserve source facial proportions and identity as closely as possible; do not stylize or beautify into another person. All faces must have a calm, kind, very subtle compassionate CLOSED-LIP smile; corners only slightly upturned, no exaggerated U-shaped lips. Tight portrait from forehead/hairline to under chin, the face occupies nearly all the image. Extremely clean natural anatomical eyelid margins, individually readable brows, clear lip contours and fine lip texture; no blur, wax, broken anatomy or black eye blobs. Neutral diffuse even lighting, realistic skin albedo with very little directional shadow or specular shine; no theatrical lighting. Plain neutral backdrop, no text, labels, watermark, halo, staff or additional figures.",
+        "savedFile": "virudhaka-detail.png"
+      }
+    ]
+  },
+  "visualReview": "pending latest six-model browser and close-up checks",
+  "paidGenerationStopped": true,
+  "productionStatus": "已停止：用户不认可人物网格质量，转为高清二维人物；原有场景建筑模型保留。"
+}

@@ -1,0 +1,537 @@
+{
+  "sourceHash": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520",
+  "count": 53,
+  "namedCount": 45,
+  "scenes": [
+    {
+      "id": "hell-01",
+      "name": "極無間",
+      "label": "极无间地狱",
+      "motif": "An immeasurable black iron citadel enclosing a deep fire abyss, gigantic nested gates and endless red furnace glow.",
+      "file": "hells/hell-01.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-02",
+      "name": "大阿鼻",
+      "label": "大阿鼻地狱",
+      "motif": "An overwhelming abyss inside an enormous iron-walled enclosure, fire filling all directions, long bridges and orange haze.",
+      "file": "hells/hell-02.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-03",
+      "name": "四角",
+      "label": "四角地狱",
+      "motif": "Four colossal black angular fortress towers at the corners of a pit, four converging bridges under ember clouds.",
+      "file": "hells/hell-03.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-04",
+      "name": "飛刀",
+      "label": "飞刀地狱",
+      "motif": "Countless blade-shaped iron shards suspended and flying across a deep ravine, sharp silver reflections and red mist.",
+      "file": "hells/hell-04.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-05",
+      "name": "火箭",
+      "label": "火箭地狱",
+      "motif": "Ancient burning arrows streaking in long crimson arcs across basalt cliffs; charred timber and arrow-studded ground. No modern rockets.",
+      "file": "hells/hell-05.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-06",
+      "name": "夾山",
+      "label": "夹山地狱",
+      "motif": "Two colossal walls of dark iron mountains closing toward a narrow gorge, crushing scale, orange light in cracks.",
+      "file": "hells/hell-06.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-07",
+      "name": "通槍",
+      "label": "通枪地狱",
+      "motif": "A dense forest of ancient iron spears piercing a scorched plain, dark steel shafts with ember-lit tips.",
+      "file": "hells/hell-07.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-08",
+      "name": "鐵車",
+      "label": "铁车地狱",
+      "motif": "Enormous ancient iron wheeled chariots and heavy spoked wheels on a charred avenue, trailing ember dust.",
+      "file": "hells/hell-08.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-09",
+      "name": "鐵床",
+      "label": "铁床地狱",
+      "motif": "Rows of huge empty red-hot iron platforms shaped like ancient beds inside a cavern of smoky brick vaults.",
+      "file": "hells/hell-09.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-10",
+      "name": "鐵牛",
+      "label": "铁牛地狱",
+      "motif": "Massive living iron oxen with dark metallic hides roaming a smoldering black plain, powerful distinct silhouettes.",
+      "file": "hells/hell-10.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-11",
+      "name": "鐵衣",
+      "label": "铁衣地狱",
+      "motif": "Empty red-hot iron garments suspended in a furnace hall, metal robe shapes and interlocking glowing plates.",
+      "file": "hells/hell-11.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-12",
+      "name": "千刃",
+      "label": "千刃地狱",
+      "motif": "A vast canyon lined with thousands of sharp iron edges like a blade forest, glittering cold steel against deep red haze.",
+      "file": "hells/hell-12.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-13",
+      "name": "鐵驢",
+      "label": "铁驴地狱",
+      "motif": "Large iron donkeys with long ears and dark hammered metal hides crossing a charred rocky valley.",
+      "file": "hells/hell-13.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-14",
+      "name": "洋銅",
+      "label": "洋铜地狱",
+      "motif": "A vast river of molten copper pouring from copper cliffs, swirling golden-red metal currents and fuming shores.",
+      "file": "hells/hell-14.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-15",
+      "name": "抱柱",
+      "label": "抱柱地狱",
+      "motif": "Colossal glowing copper columns in a cavern, intricate oxidized surfaces, intense red heat inside the metal.",
+      "file": "hells/hell-15.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-16",
+      "name": "流火",
+      "label": "流火地狱",
+      "motif": "Braided rivers and waterfalls of flowing fire descending black stone terraces into a broad basin.",
+      "file": "hells/hell-16.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-17",
+      "name": "耕舌",
+      "label": "耕舌地狱",
+      "motif": "Ox-drawn ancient ploughs on a vast crimson furrowed plain, symbolic ribbon-like stone formations; no anatomical wounds.",
+      "file": "hells/hell-17.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-18",
+      "name": "剉首",
+      "label": "剉首地狱",
+      "motif": "Huge empty iron chopping blocks, suspended heavy chopping blades, dark ash and distant red light; no bodies or injury.",
+      "file": "hells/hell-18.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-19",
+      "name": "燒脚",
+      "label": "烧脚地狱",
+      "motif": "A long path of glowing coals and red-hot iron footholds, flames licking upward from the ground; only distant silhouettes.",
+      "file": "hells/hell-19.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-20",
+      "name": "啗眼",
+      "label": "啖眼地狱",
+      "motif": "Dark iron birds circling empty eye-shaped stone apertures in black cliffs, symbolic dim eye-like lights; no harmed faces.",
+      "file": "hells/hell-20.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-21",
+      "name": "鐵丸",
+      "label": "铁丸地狱",
+      "motif": "Enormous red-hot iron spheres piled beside furnace mouths, molten seams and rolling spheres in a deep ravine.",
+      "file": "hells/hell-21.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-22",
+      "name": "諍論",
+      "label": "诤论地狱",
+      "motif": "A labyrinth of opposing echoing stone walls with distant arguing shadow silhouettes separated by chasms; tense purple-red haze.",
+      "file": "hells/hell-22.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-23",
+      "name": "鐵鈇",
+      "label": "铁鈇地狱",
+      "motif": "A procession of enormous ancient iron axes suspended above empty stone platforms, red furnace glow, heavy dark metal.",
+      "file": "hells/hell-23.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-24",
+      "name": "多瞋",
+      "label": "多嗔地狱",
+      "motif": "Jagged cliffs shaped by violent flame currents, distant angry shadow figures separated by fire fissures; red-purple atmosphere.",
+      "file": "hells/hell-24.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-25",
+      "name": "叫喚",
+      "label": "叫唤地狱",
+      "motif": "Vast echoing cavern galleries, distant small human shadow silhouettes calling into darkness, resonant wave-like mist.",
+      "file": "hells/hell-25.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-26",
+      "name": "拔舌",
+      "label": "拔舌地狱",
+      "motif": "Empty giant iron tongs and red ribbon-like banners above a dark pit, symbolic restraint without injured bodies.",
+      "file": "hells/hell-26.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-27",
+      "name": "糞尿",
+      "label": "粪尿地狱",
+      "motif": "A vast foul dark ochre mire with greenish steaming pools, decaying stone edges and polluted mist, no explicit excrement close-ups.",
+      "file": "hells/hell-27.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-28",
+      "name": "銅鎖",
+      "label": "铜锁地狱",
+      "motif": "Gigantic bronze locks and intertwined copper chains spanning a pit, oxidized turquoise highlights with hot orange metal.",
+      "file": "hells/hell-28.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-29",
+      "name": "火象",
+      "label": "火象地狱",
+      "motif": "Huge living elephants formed from dark iron and streaming fire, moving through an ember-filled cavern valley.",
+      "file": "hells/hell-29.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-30",
+      "name": "火狗",
+      "label": "火狗地狱",
+      "motif": "A pack of fierce iron dogs with ember-lit metallic fur and fire trailing from their bodies on black rocky ground.",
+      "file": "hells/hell-30.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-31",
+      "name": "火馬",
+      "label": "火马地狱",
+      "motif": "Fiery horses with dark metal bodies and flowing flame manes racing across a broad scorched valley.",
+      "file": "hells/hell-31.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-32",
+      "name": "火牛",
+      "label": "火牛地狱",
+      "motif": "Colossal fire oxen with fiery horns and smoky bodies beneath towering red-black cliffs.",
+      "file": "hells/hell-32.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-33",
+      "name": "火山",
+      "label": "火山地狱",
+      "motif": "An enormous volcano range, lava cascading through multiple vents, black basalt ridges under red smoke.",
+      "file": "hells/hell-33.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-34",
+      "name": "火石",
+      "label": "火石地狱",
+      "motif": "Giant burning boulders suspended and tumbling over a scorched plain, hot cracks, drifting embers and volcanic dust.",
+      "file": "hells/hell-34.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-35",
+      "name": "火床",
+      "label": "火床地狱",
+      "motif": "Empty stone and iron bed-like platforms engulfed by flames, orange light reflecting in dark vaults.",
+      "file": "hells/hell-35.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-36",
+      "name": "火梁",
+      "label": "火梁地狱",
+      "motif": "Immense burning beams forming bridges over a fire abyss, charred timber and glowing iron supports.",
+      "file": "hells/hell-36.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-37",
+      "name": "火鷹",
+      "label": "火鹰地狱",
+      "motif": "Giant fire eagles wheeling above a black ravine, ember wings and orange feather-like fire trails.",
+      "file": "hells/hell-37.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-38",
+      "name": "鋸牙",
+      "label": "锯牙地狱",
+      "motif": "A serrated toothlike canyon with giant ancient saws and pale stone tooth-shaped formations, no injured mouths.",
+      "file": "hells/hell-38.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-39",
+      "name": "剝皮",
+      "label": "剥皮地狱",
+      "motif": "Empty hanging translucent robe-like veils and discarded husks of cloth in a harsh wind above dark stone; symbolic, no exposed flesh.",
+      "file": "hells/hell-39.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-40",
+      "name": "飲血",
+      "label": "饮血地狱",
+      "motif": "Dark crimson pools and empty ancient vessels under red mist, symbolic monochrome red water with no wounds or feeding.",
+      "file": "hells/hell-40.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-41",
+      "name": "燒手",
+      "label": "烧手地狱",
+      "motif": "Hot bronze hand-shaped stone motifs and flames rising around empty platforms, distant indistinct silhouettes, no burning bodies close-up.",
+      "file": "hells/hell-41.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-42",
+      "name": "倒刺",
+      "label": "倒刺地狱",
+      "motif": "Huge backward-curving iron barbs growing from black cliffs over a narrow fiery path, intricate dark metallic detail.",
+      "file": "hells/hell-42.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-43",
+      "name": "火屋",
+      "label": "火屋地狱",
+      "motif": "Vast rows of ancient houses engulfed in orange flames, walls of fire and drifting sparks under a dark sky.",
+      "file": "hells/hell-43.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-44",
+      "name": "鐵屋",
+      "label": "铁屋地狱",
+      "motif": "An immense oppressive enclosure of black iron houses and walls glowing at their seams, maze-like corridors.",
+      "file": "hells/hell-44.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-45",
+      "name": "火狼",
+      "label": "火狼地狱",
+      "motif": "Powerful wolves of iron and flame roaming a smoky mountainous valley, red fiery eyes, hot metallic pelts.",
+      "file": "hells/hell-45.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-46",
+      "name": "鐵圍山",
+      "label": "铁围山示现",
+      "motif": "An immense encircling range of black iron mountains with no sun or moon, narrow passage toward a distant crimson abyss.",
+      "file": "hells/hell-46.png",
+      "named": false,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-47",
+      "name": "夜叉",
+      "label": "夜叉示现",
+      "motif": "Distant giant yaksha shadow guardians beyond black temple gates, empty ritual vessels and ember fog; no explicit flesh or eating.",
+      "file": "hells/hell-47.png",
+      "named": false,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-48",
+      "name": "鑊湯",
+      "label": "镬汤示现",
+      "motif": "A cavern filled with enormous boiling iron cauldrons, roiling liquid, dense steam and copper-orange furnace glow; no bodies in liquid.",
+      "file": "hells/hell-48.png",
+      "named": false,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-49",
+      "name": "寒氷",
+      "label": "寒冰示现",
+      "motif": "An endless frozen underworld of blue-black ice, crystalline crevasses and biting frost fog under a lightless sky.",
+      "file": "hells/hell-49.png",
+      "named": false,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-50",
+      "name": "飛𨪏鏫",
+      "label": "飞𨪏鏫示现",
+      "motif": "Ancient iron agricultural blades, spades and ploughshares flying through dark air above a black ravine; no modern weapons.",
+      "file": "hells/hell-50.png",
+      "named": false,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-51",
+      "name": "撞擊",
+      "label": "撞击示现",
+      "motif": "Gigantic opposing iron rams and hammers looming over an empty narrow corridor, impact dust and sparks, no injured bodies.",
+      "file": "hells/hell-51.png",
+      "named": false,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-52",
+      "name": "鐵蛇",
+      "label": "铁蛇示现",
+      "motif": "Huge intertwined iron snakes coiled around dark cliffs and pillars, metallic scales and red heat glowing through joints.",
+      "file": "hells/hell-52.png",
+      "named": false,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    },
+    {
+      "id": "hell-53",
+      "name": "鐵騾",
+      "label": "铁骡示现",
+      "motif": "Sturdy iron mules, short manes and long ears, pulling heavy ancient loads across a black rocky furnace valley.",
+      "file": "hells/hell-53.png",
+      "named": false,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。"
+    }
+  ]
+}

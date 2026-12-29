@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-13",
+  "provider": "OpenAI built-in image generation",
+  "purpose": "Chapter 3 five causes and Avici depictions; reference heaven floor and tree",
+  "references": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/44509",
+      "title": "Ten Kings of Hell — Jin Chushi, before 1195",
+      "use": "Public museum catalogue descriptions; traditional composition only; not scriptural evidence"
+    },
+    {
+      "url": "https://emuseum.nich.go.jp/detail?content_base_id=100155&langId=en",
+      "title": "Hell Scroll — Tokyo National Museum",
+      "use": "Public catalogue description of fire, ink and red colour; visual inspiration only"
+    }
+  ],
+  "images": [
+    {
+      "key": "parents-cause",
+      "id": "parents",
+      "kind": "cause",
+      "label": "不孝父母，或至杀害",
+      "prompt": "Create an exceptionally detailed cinematic scene for a Buddhist scripture narrative, a photorealistic 2.5D matte-painting environment with very clear near/middle/far depth, realistic historical Chinese architecture, lifelike fully clothed adult humans, fine natural skin and fabrics, dramatic but legible light, wide landscape composition 16:9. Inspired by the layered storytelling and expressive compositions of traditional Chinese Ten Kings of Hell scroll paintings, transformed into convincing live-action film realism rather than painted line art. This is the EARTHLY WRONGDOING scene in a cause-and-consequence pair, not hell. Show the wrongdoing clearly, no text or captions, no frames, no Ksitigarbha/Buddha portrait floating in foreground. Keep the bottom center fairly open for an overlay character. An ancient modest family courtyard at cold dusk. In the middle distance, a furious adult son in his thirties looms over two elderly parents, overturning their food bowl and raising a wooden stick; the elderly father shields his frightened wife with one arm. Emotional neglect and threatened violence are unmistakable, with spilled rice, a fallen cane, worn bedding and closed doorway as supporting details. No actual strike or wound. Rain-dark stone floor, dim warm oil lamp inside, deeply emotional faces and fully natural anatomy."
+    },
+    {
+      "key": "parents-hell",
+      "id": "parents",
+      "kind": "hell",
+      "label": "不孝父母，或至杀害",
+      "prompt": "Create an exceptionally detailed wide 16:9 cinematic Avici hell environment for a Buddhist scripture narrative, realistic 2.5D matte painting with strong foreground/midground/background depth. Oppressive, terrifying, believable scorched iron architecture, monumental scale, sulfurous black smoke, windblown ash, deep vermilion flames, heat-shimmer light, hot metal surfaces with detailed corrosion. Inspired by the flame rhythms, terrifying wardens and layered depth in classical East Asian Hell Scroll and Ten Kings paintings, rendered with sophisticated photoreal film-level texture and lighting rather than cartoon or a simplistic game. Humans are small in scale, ALL adults in ragged fully covered robes, no nudity, no exposed organs or close-up wounds. Fear and immense unending suffering conveyed through poses, impossible scale and environment. No text, no watermark, no western Satan, no Christian cross, no modern objects, no floating Ksitigarbha portrait. Keep bottom center visually less busy for a narrator sprite. All five consequences are views of the SAME Avici hell, not five separately named punishments. View one: the colossal iron gate of Avici. A line of frightened adult souls in ash-covered robes is driven toward an impossibly deep iron-walled prison by towering East Asian yaksha wardens with sword-like teeth and copper claws. Flames climb from the chasm below and descend from above, closing the horizon. Massive chains, ancient iron gate fittings and cracked basalt frame the scene; a few souls turn back in despair. Vast interior scale and terrifying depth."
+    },
+    {
+      "key": "sacred-cause",
+      "id": "sacred",
+      "kind": "cause",
+      "label": "出佛身血，毁谤三宝，不敬尊经",
+      "prompt": "Create an exceptionally detailed cinematic scene for a Buddhist scripture narrative, a photorealistic 2.5D matte-painting environment with very clear near/middle/far depth, realistic historical Chinese architecture, lifelike fully clothed adult humans, fine natural skin and fabrics, dramatic but legible light, wide landscape composition 16:9. Inspired by the layered storytelling and expressive compositions of traditional Chinese Ten Kings of Hell scroll paintings, transformed into convincing live-action film realism rather than painted line art. This is the EARTHLY WRONGDOING scene in a cause-and-consequence pair, not hell. Show the wrongdoing clearly, no text or captions, no frames, no Ksitigarbha/Buddha portrait floating in foreground. Keep the bottom center fairly open for an overlay character. A desecrated ancient Buddhist sanctuary at night: a small gang of fully clothed adult vandals aggressively overturn a sutra lectern and tear blank old scripture pages, while one strikes the pedestal of a small sacred statue in the background and a frightened adult temple keeper tries to intervene. Scattered manuscript leaves, toppled incense burner and broken lamp on the floor clearly express violent contempt for the Three Jewels and sacred teaching. Intact calm Buddha statue face remains reverential rather than grotesque; no legible writing, no graphic injury. Cold moonlight and small dying amber lamps, realistic wood and stone debris."
+    },
+    {
+      "key": "sacred-hell",
+      "id": "sacred",
+      "kind": "hell",
+      "label": "出佛身血，毁谤三宝，不敬尊经",
+      "prompt": "Create an exceptionally detailed wide 16:9 cinematic Avici hell environment for a Buddhist scripture narrative, realistic 2.5D matte painting with strong foreground/midground/background depth. Oppressive, terrifying, believable scorched iron architecture, monumental scale, sulfurous black smoke, windblown ash, deep vermilion flames, heat-shimmer light, hot metal surfaces with detailed corrosion. Inspired by the flame rhythms, terrifying wardens and layered depth in classical East Asian Hell Scroll and Ten Kings paintings, rendered with sophisticated photoreal film-level texture and lighting rather than cartoon or a simplistic game. Humans are small in scale, ALL adults in ragged fully covered robes, no nudity, no exposed organs or close-up wounds. Fear and immense unending suffering conveyed through poses, impossible scale and environment. No text, no watermark, no western Satan, no Christian cross, no modern objects, no floating Ksitigarbha portrait. Keep bottom center visually less busy for a narrator sprite. All five consequences are views of the SAME Avici hell, not five separately named punishments. View two: an abyssal Avici iron enclosure illuminated by violent fire from above and below. Blazing iron serpents and enormous iron dogs run along the high ramparts, exhaling fire; desperately fleeing adult souls are dwarfed by the walls. Foreground massive rusted chain links and hot stone ledge, middle ground wardens and terrified people, distant rows of interlocking iron courts lost in furnace haze. Sinister crimson and cold gunmetal contrast, intricate dragon-like iron serpent scales."
+    },
+    {
+      "key": "monastery-cause",
+      "id": "monastery",
+      "kind": "cause",
+      "label": "侵损常住，污辱僧尼等",
+      "prompt": "Create an exceptionally detailed cinematic scene for a Buddhist scripture narrative, a photorealistic 2.5D matte-painting environment with very clear near/middle/far depth, realistic historical Chinese architecture, lifelike fully clothed adult humans, fine natural skin and fabrics, dramatic but legible light, wide landscape composition 16:9. Inspired by the layered storytelling and expressive compositions of traditional Chinese Ten Kings of Hell scroll paintings, transformed into convincing live-action film realism rather than painted line art. This is the EARTHLY WRONGDOING scene in a cause-and-consequence pair, not hell. Show the wrongdoing clearly, no text or captions, no frames, no Ksitigarbha/Buddha portrait floating in foreground. Keep the bottom center fairly open for an overlay character. The courtyard of an ancient Buddhist monastery under ominous storm light. A violent band of adult intruders sacks the monastery, breaking doors and dragging away chests of communal goods. In the middle ground, an adult monk and an adult nun in fully covering robes recoil behind an overturned screen while a cruel intruder blocks their escape; portray intimidation and violation of the sanctuary only through threatening body language and damaged sacred surroundings. No sexual act, no nudity, no exposed skin injuries. Torn banners, smashed clay lamps and displaced offering baskets. Very realistic architecture, fabrics and fearful adult expressions."
+    },
+    {
+      "key": "monastery-hell",
+      "id": "monastery",
+      "kind": "hell",
+      "label": "侵损常住，污辱僧尼等",
+      "prompt": "Create an exceptionally detailed wide 16:9 cinematic Avici hell environment for a Buddhist scripture narrative, realistic 2.5D matte painting with strong foreground/midground/background depth. Oppressive, terrifying, believable scorched iron architecture, monumental scale, sulfurous black smoke, windblown ash, deep vermilion flames, heat-shimmer light, hot metal surfaces with detailed corrosion. Inspired by the flame rhythms, terrifying wardens and layered depth in classical East Asian Hell Scroll and Ten Kings paintings, rendered with sophisticated photoreal film-level texture and lighting rather than cartoon or a simplistic game. Humans are small in scale, ALL adults in ragged fully covered robes, no nudity, no exposed organs or close-up wounds. Fear and immense unending suffering conveyed through poses, impossible scale and environment. No text, no watermark, no western Satan, no Christian cross, no modern objects, no floating Ksitigarbha portrait. Keep bottom center visually less busy for a narrator sprite. All five consequences are views of the SAME Avici hell, not five separately named punishments. View three: a seemingly endless plain of enormous glowing iron beds inside Avici, beneath a vaulted lattice of dark iron beams. Adult souls in charred robes crouch and writhe on vast platforms as gigantic yaksha wardens with bright eyes, tusks and copper claws stand above them holding iron tridents. The environment itself is the terror: heat pouring through seams, deep furnace pits between beds, distant countless silhouettes repeated into smoky depth. No wounds or piercing shown; menacing suspense and immense scale."
+    },
+    {
+      "key": "false-monks-cause",
+      "id": "false-monks",
+      "kind": "cause",
+      "label": "伪作沙门，欺诳白衣，违背戒律",
+      "prompt": "Create an exceptionally detailed cinematic scene for a Buddhist scripture narrative, a photorealistic 2.5D matte-painting environment with very clear near/middle/far depth, realistic historical Chinese architecture, lifelike fully clothed adult humans, fine natural skin and fabrics, dramatic but legible light, wide landscape composition 16:9. Inspired by the layered storytelling and expressive compositions of traditional Chinese Ten Kings of Hell scroll paintings, transformed into convincing live-action film realism rather than painted line art. This is the EARTHLY WRONGDOING scene in a cause-and-consequence pair, not hell. Show the wrongdoing clearly, no text or captions, no frames, no Ksitigarbha/Buddha portrait floating in foreground. Keep the bottom center fairly open for an overlay character. An ancient monastery reception room. A dishonest adult man masquerading as a monk in plain robes secretly slides donated coins from a communal offering box into a private silk pouch beneath the table, while with his other hand he gestures piously toward trusting adult lay donors. His expression and concealed greedy action clearly show deception. In the background are neglected communal bowls, a covered chest and an oil lamp. No writing, no caricature of all monks; only this specific fictional dishonest individual. Rich believable wood grain, worn cloth, human expressions, dramatic warm/cool chiaroscuro."
+    },
+    {
+      "key": "false-monks-hell",
+      "id": "false-monks",
+      "kind": "hell",
+      "label": "伪作沙门，欺诳白衣，违背戒律",
+      "prompt": "Create an exceptionally detailed wide 16:9 cinematic Avici hell environment for a Buddhist scripture narrative, realistic 2.5D matte painting with strong foreground/midground/background depth. Oppressive, terrifying, believable scorched iron architecture, monumental scale, sulfurous black smoke, windblown ash, deep vermilion flames, heat-shimmer light, hot metal surfaces with detailed corrosion. Inspired by the flame rhythms, terrifying wardens and layered depth in classical East Asian Hell Scroll and Ten Kings paintings, rendered with sophisticated photoreal film-level texture and lighting rather than cartoon or a simplistic game. Humans are small in scale, ALL adults in ragged fully covered robes, no nudity, no exposed organs or close-up wounds. Fear and immense unending suffering conveyed through poses, impossible scale and environment. No text, no watermark, no western Satan, no Christian cross, no modern objects, no floating Ksitigarbha portrait. Keep bottom center visually less busy for a narrator sprite. All five consequences are views of the SAME Avici hell, not five separately named punishments. View four: a deep Avici procession corridor crowded with shadowy adult souls and massive copper-clawed yaksha wardens, teeth glinting like blades, eyes like lightning. Overhead iron eagles with sharp metallic beaks circle against a furnace-lit ceiling, while thick iron serpents coil around pillars. Foreground broken iron shackles, middle ground a terrified line escorted toward a red-hot gate, background stairs descending endlessly into smoldering darkness. Intense horror, elegant high-contrast composition, no visible injury close-ups."
+    },
+    {
+      "key": "theft-cause",
+      "id": "theft",
+      "kind": "cause",
+      "label": "偷窃常住财物、谷米、饮食、衣服",
+      "prompt": "Create an exceptionally detailed cinematic scene for a Buddhist scripture narrative, a photorealistic 2.5D matte-painting environment with very clear near/middle/far depth, realistic historical Chinese architecture, lifelike fully clothed adult humans, fine natural skin and fabrics, dramatic but legible light, wide landscape composition 16:9. Inspired by the layered storytelling and expressive compositions of traditional Chinese Ten Kings of Hell scroll paintings, transformed into convincing live-action film realism rather than painted line art. This is the EARTHLY WRONGDOING scene in a cause-and-consequence pair, not hell. Show the wrongdoing clearly, no text or captions, no frames, no Ksitigarbha/Buddha portrait floating in foreground. Keep the bottom center fairly open for an overlay character. An ancient monastery granary at midnight. Two fully clothed adult thieves carry away sacks of donated rice and folded winter robes from a communal storehouse, looking furtively toward the doorway. One sack has spilled grains over the stone threshold. The remaining shelf contains simple food bowls and an almost-empty charity chest; a small plain oil lamp shows these were goods meant to sustain the community. Clear clandestine theft, realistic anatomy, intricate woven sacks and weathered timber, blue night light contrasting warm lamplight. No text or modern objects."
+    },
+    {
+      "key": "theft-hell",
+      "id": "theft",
+      "kind": "hell",
+      "label": "偷窃常住财物、谷米、饮食、衣服",
+      "prompt": "Create an exceptionally detailed wide 16:9 cinematic Avici hell environment for a Buddhist scripture narrative, realistic 2.5D matte painting with strong foreground/midground/background depth. Oppressive, terrifying, believable scorched iron architecture, monumental scale, sulfurous black smoke, windblown ash, deep vermilion flames, heat-shimmer light, hot metal surfaces with detailed corrosion. Inspired by the flame rhythms, terrifying wardens and layered depth in classical East Asian Hell Scroll and Ten Kings paintings, rendered with sophisticated photoreal film-level texture and lighting rather than cartoon or a simplistic game. Humans are small in scale, ALL adults in ragged fully covered robes, no nudity, no exposed organs or close-up wounds. Fear and immense unending suffering conveyed through poses, impossible scale and environment. No text, no watermark, no western Satan, no Christian cross, no modern objects, no floating Ksitigarbha portrait. Keep bottom center visually less busy for a narrator sprite. All five consequences are views of the SAME Avici hell, not five separately named punishments. View five: an Avici furnace court filled with monumental iron cauldrons, glowing iron nets and chains suspended over fiery pits. Enormous wardens tend the furnaces while small terrified adult souls in ragged full robes stand on narrow iron bridges between them. Molten metal pours down distant channels, sparks shower through smoke, claustrophobic iron bars frame the foreground. The cauldrons and unending machinery recede into a seemingly infinite chasm. Severe, realistic and frightening; avoid visible bodily gore or nudity."
+    },
+    {
+      "key": "jewel-floor",
+      "prompt": "Use the supplied heavenly palace reference only as visual style and material reference. Generate ONE perfectly square top-down orthographic architectural floor texture: polished very pale blue-white marble with fine natural translucent veins, delicate gold inlay scrolling borders and a centered large eight-petal lotus rosette made of sapphire blue, muted jade, pale rose crystal and champagne gold. Magnificent refined jeweled floor matching the reference's foreground. Completely flat orthographic overhead view, no perspective, no shadows of buildings, no reflected scene baked in, no text, no objects, no people. Symmetrical motif, straight square border with enough quiet white marble around the lotus. Fine realistic mineral grain and precision gold filigree. The image is a material texture for a real 3D plaza, no scene background.",
+      "referenced_image_paths": [
+        "/var/folders/zb/g0tsckf107lcq0w4xjzqc3yr0000gn/T/codex-clipboard-78003cbc-b6ad-4d4e-9e04-8ad8b7bd6e32.png"
+      ],
+      "transparent_background": false
+    },
+    {
+      "key": "heaven-blossom-tree",
+      "prompt": "Use the supplied palace garden image only as STYLE REFERENCE. Create a complete isolated magnificent broad-canopied celestial flowering tree in the exact graceful realistic style of the huge luminous tree on the LEFT of the reference. Ancient intricately branching ivory-gold trunk with natural bark, hundreds of delicate ivory-white and pale blush pink blossom clusters and soft sage leaves, fine airy gaps between branches, a splendid wide asymmetrical crown, subtle warm sunlight lighting flower tips. Full tree including all branches and trunk base; no roots projecting outside base, no scene, no floor, no pedestal, no buildings, no people, no halo. Front three-quarter view, real botanical detail and harmonious soft white/pink color, no hard polygon facets or foam ball clusters. Entire silhouette with transparent margins. Genuine transparent background. Wide tree silhouette about as wide as tall.",
+      "referenced_image_paths": [
+        "/var/folders/zb/g0tsckf107lcq0w4xjzqc3yr0000gn/T/codex-clipboard-78003cbc-b6ad-4d4e-9e04-8ad8b7bd6e32.png"
+      ],
+      "transparent_background": true
+    },
+    {
+      "key": "heaven-facade",
+      "prompt": "Use the attached celestial palace reference as the EXACT art direction for a game-ready facade texture. Generate ONLY a straight-on orthographic elevation of a single continuous temple interior BACK WALL, very wide rectangular aspect ratio 2.1:1, with four tall ornamental arched doorway bays, intricately carved glowing champagne gold openwork, white alabaster and translucent pale blue crystal piers, immense detailed golden doors, deep dark blue recesses and pearl swags, tiny pink and blue gemstones. Architectural gemstone inlay, reliefs and convincing reflections, spectacular photoreal AAA environment art, sunlit but rich contrast, no cartoon simplification. Entire image is filled edge to edge with this flat rectangular architectural wall texture; no roofs, no stairs, no ground, no sky, no people, no plants, no text, no border outside the facade, no perspective or tilt. This material will be applied behind actual 3D columns. The golden portals should be lavish, luminous and intricate like the reference main palace.",
+      "referenced_image_paths": [
+        "/var/folders/zb/g0tsckf107lcq0w4xjzqc3yr0000gn/T/codex-clipboard-78003cbc-b6ad-4d4e-9e04-8ad8b7bd6e32.png"
+      ],
+      "transparent_background": false
+    },
+    {
+      "key": "heaven-roof",
+      "prompt": "Use the attached image's vivid cobalt sapphire blue glazed palace roof and ornate bright polished gold detailing as precise material style reference. Generate a square flat orthographic TOP-DOWN surface texture of densely laid narrow cobalt-blue and lapis-blue ceramic roof tiles, luxurious very fine gold filigree and tiny pearl gilt joins, high-frequency rich crystalline blue striations, realistic enamel translucency and moderate specular highlights, exquisitely patterned but predominantly saturated royal blue (80%) with slender gold (20%). Physically plausible miniature surface relief, subtle variation, tiled without obvious large motifs. Uniform daylight across texture, no directional cast shadows. Fill whole square edge-to-edge. NO building, NO roof silhouette, NO sky, NO people, NO letters. It is a material map for actual curved 3D roofs, not a picture of a roof.",
+      "referenced_image_paths": [
+        "/var/folders/zb/g0tsckf107lcq0w4xjzqc3yr0000gn/T/codex-clipboard-78003cbc-b6ad-4d4e-9e04-8ad8b7bd6e32.png"
+      ],
+      "transparent_background": false
+    },
+    {
+      "key": "heaven-cloud-sky",
+      "prompt": "Generate a spectacular photoreal clean heavenly sky environment panorama inspired by the BLUE SKY AND WHITE CLOUDS of the attached image. 360-degree equirectangular panoramic environment, wide 2:1 landscape. Radiant luminous white towering cumulonimbus cloud banks near the horizon, delicate white wisps across rich clear cerulean-blue upper sky; realistic voluminous billowing cloud depth and sunlight from upper left, pale blue shadows, brightest clouds on right third, open blue window across middle upper half. Horizon in lower third, soft layer of cloud sea below. No architecture, no land, no mountains, no sun disk, no rainbow, no people, no objects, no text. Vivid azure and pure white, airy radiant daytime, extremely fine natural detail. Should wrap around a celestial Chinese temple scene and preserve this reference's ethereal beauty.",
+      "referenced_image_paths": [
+        "/var/folders/zb/g0tsckf107lcq0w4xjzqc3yr0000gn/T/codex-clipboard-78003cbc-b6ad-4d4e-9e04-8ad8b7bd6e32.png"
+      ],
+      "transparent_background": false
+    }
+  ]
+}

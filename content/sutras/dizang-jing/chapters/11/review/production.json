@@ -1,0 +1,33 @@
+{
+  "status": "通过",
+  "number": 11,
+  "chapter": "地神护法品第十一",
+  "sourceHash": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520",
+  "paragraphs": 5,
+  "sentences": 39,
+  "segments": 42,
+  "characters": 683,
+  "sections": 4,
+  "scenes": 1,
+  "speakers": [
+    "jianlao",
+    "narrator",
+    "shakyamuni"
+  ],
+  "maxSegmentCharacters": 50,
+  "checks": [
+    "保存底本哈希一致",
+    "从原始校订文本独立抽取后与全经快照逐段相等",
+    "分屏逐字覆盖，无重复无遗漏",
+    "段落偏移、原句范围、行号全部可追溯",
+    "叙述引导语与角色引语分别标注",
+    "每屏独立中文白话完整",
+    "场景、镜头、角色及真实图集引用完整",
+    "主佛与主要菩萨尺度延续第一品"
+  ],
+  "limitations": [
+    "本品法会人物与相应镜头可游历；未为所讲每一种果报制作独立动画。",
+    "长句气泡沿用全站限定高度，完整经文与白话在下方阅读区呈现。"
+  ],
+  "browserValidation": "review/browser-validation.json"
+}

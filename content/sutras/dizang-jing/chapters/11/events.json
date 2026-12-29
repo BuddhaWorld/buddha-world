@@ -1,0 +1,22 @@
+[
+  {
+    "id": "event-ch11-vow",
+    "sectionId": "ch11-vow",
+    "radiance": 0.35
+  },
+  {
+    "id": "event-ch11-offering",
+    "sectionId": "ch11-offering",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch11-protection",
+    "sectionId": "ch11-protection",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch11-charge",
+    "sectionId": "ch11-charge",
+    "radiance": 0.48
+  }
+]

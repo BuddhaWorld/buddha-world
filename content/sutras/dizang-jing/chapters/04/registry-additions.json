@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cast-ch04-king-sarvajna",
+    "version": 1,
+    "source": "以现有故事图集为风格参照，用内置图像生成制作；身份与事件取自已保存《地藏经》第四品。",
+    "license": "项目生成的艺术素材；参照底本的经文引用保留其来源与许可。",
+    "file": "apps/web/public/cast/ch04-king-sarvajna.png",
+    "files": [
+      "apps/web/public/cast/ch04-king-sarvajna.png"
+    ],
+    "sha256": {
+      "apps/web/public/cast/ch04-king-sarvajna.png": "48de2063615990d397b3625aec363b5fb59ae7324ec0a20f9796542439f4dacf"
+    },
+    "usedBy": [
+      "king-sarvajna"
+    ],
+    "creator": "本项目图像生成与人工选用",
+    "artistic": "未出家为国王时不使用佛发髻或佛光。脸型、衣饰与年龄为叙事区分而设计，不是经文规定的定相。",
+    "placeholder": false,
+    "promptRecord": "content/sutras/dizang-jing/chapters/04/asset-prompts.json"
+  },
+  {
+    "id": "cast-ch04-guangmu-child",
+    "version": 1,
+    "source": "以现有故事图集为风格参照，用内置图像生成制作；身份与事件取自已保存《地藏经》第四品。",
+    "license": "项目生成的艺术素材；参照底本的经文引用保留其来源与许可。",
+    "file": "apps/web/public/cast/ch04-guangmu-child.png",
+    "files": [
+      "apps/web/public/cast/ch04-guangmu-child.png"
+    ],
+    "sha256": {
+      "apps/web/public/cast/ch04-guangmu-child.png": "dd0b73cbeb7c2e333bf164e879ca2d24f3f957b4757e00d8bae7d2ea5d546b5f"
+    },
+    "usedBy": [
+      "guangmu-child"
+    ],
+    "creator": "本项目图像生成与人工选用",
+    "artistic": "仅依据经文婴儿身份绘制，不用成年菩萨面容冒充婴儿。藤篮、衣被颜色和表情属于艺术表达。",
+    "placeholder": false,
+    "promptRecord": "content/sutras/dizang-jing/chapters/04/asset-prompts.json"
+  }
+]

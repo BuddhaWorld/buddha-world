@@ -1,0 +1,232 @@
+[
+  {
+    "id": "ch02-heaven",
+    "name": "忉利法会 · 分身集会",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "focus-manjushri": {
+        "position": [
+          -3.0,
+          14,
+          48
+        ],
+        "target": [
+          -6.6000000000000005,
+          8,
+          0.3
+        ]
+      },
+      "focus-ksitigarbha": {
+        "position": [
+          3.0,
+          14,
+          48
+        ],
+        "target": [
+          6.6000000000000005,
+          8,
+          -0.3
+        ]
+      },
+      "focus-guanyin": {
+        "position": [
+          -5.5,
+          14,
+          48
+        ],
+        "target": [
+          -12.100000000000001,
+          8,
+          -5.7
+        ]
+      },
+      "focus-samantabhadra": {
+        "position": [
+          5.5,
+          14,
+          48
+        ],
+        "target": [
+          12.100000000000001,
+          8,
+          -5.7
+        ]
+      },
+      "focus-maya": {
+        "position": [
+          2.25,
+          14,
+          48
+        ],
+        "target": [
+          4.95,
+          8,
+          -5.1
+        ]
+      },
+      "focus-maitreya": {
+        "position": [
+          -3.75,
+          14,
+          48
+        ],
+        "target": [
+          -8.25,
+          8,
+          -8.7
+        ]
+      },
+      "focus-akasagarbha": {
+        "position": [
+          4.0,
+          14,
+          48
+        ],
+        "target": [
+          8.8,
+          8,
+          -9.299999999999999
+        ]
+      },
+      "four-kings": {
+        "position": [
+          0,
+          18,
+          68
+        ],
+        "target": [
+          0,
+          9,
+          -5
+        ]
+      }
+    },
+    "artistic": "本品问答发生于忉利法会；文中所说地狱不是人物离会后的实地行程。巨构和人物比例沿用主场景艺术设定。"
+  }
+]

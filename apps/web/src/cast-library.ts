@@ -1,0 +1,31 @@
+import {textureURL} from '../../../packages/scene-runtime/texture-resources.ts';
+import portraits from '../../../content/art-reference/prerendered/portraits.json';
+import celestial from '../../../content/art-reference/prerendered/celestial-assembly.json';
+const currentPortraits:Record<string,{file:string;appearance:string}>=portraits;
+import {Converter} from 'opencc-js';
+const simplified=Converter({from:'tw',to:'cn'});
+import catalog from '../../../content/sutras/dizang-jing/cast.json';
+type Entry=typeof catalog.entries[number];
+type CelestialEntry=typeof celestial.cells[number];
+const celestialPortrait=(entry:CelestialEntry,full=false)=>`<span role="img" aria-label="${entry.name}的华服立绘" class="cast-portrait" style="background-image:url('${import.meta.env.BASE_URL+(full?entry.file:entry.thumbnail)}');background-size:contain;background-position:center;background-repeat:no-repeat"></span>`;
+const numerals=['','一','二','三','四','五','六','七','八','九','十','十一','十二','十三'];
+export function portrait(entry:Entry,className=''){const current=currentPortraits[entry.id];if(current)return `<span role="img" aria-label="${entry.name}的人物形象" class="cast-portrait ${className}" style="background-image:url('${textureURL(current.file)}');background-size:contain;background-position:center;background-repeat:no-repeat"></span>`;const a=entry.art;return `<span role="img" aria-label="${entry.name}的彩绘形象" class="cast-portrait ${className}" style="background-image:url('${textureURL(a.file)}');background-size:${a.columns*100}% ${a.rows*100}%;background-position:${a.columns>1?(a.cell%a.columns)/(a.columns-1)*100:0}% ${a.rows>1?Math.floor(a.cell/a.columns)/(a.rows-1)*100:0}%"></span>`;}
+export function mountCastLibrary(body:HTMLElement){
+ body.innerHTML=`<p class="panel-intro">通览十三品 · 诸佛、菩萨与来会大众</p><p class="cast-intro">各有面容，各有因缘。点选人物，查看形象、出场品目与绘像依据。</p><label class="cast-search-label" for="cast-search">寻找名号</label><input id="cast-search" placeholder="如文殊、主命、无毒" type="search" autocomplete="off"><div class="cast-filters" role="group" aria-label="人物类别">${['全部','华服会众',...new Set(catalog.entries.map(e=>e.category))].map((c,i)=>`<button data-category="${c}" aria-pressed="${i===0}">${c}</button>`).join('')}</div><div id="cast-count" role="status"></div><div class="cast-layout"><div id="cast-grid" class="cast-grid"></div><article id="cast-detail" class="cast-detail" aria-label="人物形象与依据"></article></div><details class="heaven-register"><summary>来会的天界与众生层次</summary><p>第一品列举二十六处天界，场景以远近分层的群像表现无量来会之意，不将天界名称当作单个人物。</p><p>${catalog.heavens.join('、')}。</p></details><p class="cast-footnote">十三品可逐句游历；图谱收录全经人物。传统绘像也有不同传承。经文未规定的面容与衣色，均明确标作艺术表达。</p>`;
+ let category='全部',query='',selected='shakyamuni';
+ const grid=body.querySelector<HTMLElement>('#cast-grid')!,detail=body.querySelector<HTMLElement>('#cast-detail')!;
+ function select(entry:Entry){selected=entry.id;grid.querySelectorAll<HTMLButtonElement>('[data-cast]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.cast===entry.id)));
+ detail.innerHTML=`<div class="cast-hero">${portrait(entry)}</div><div class="cast-detail-copy"><span class="cast-category">${entry.category}</span><h3>${entry.name}</h3><p>${currentPortraits[entry.id]?.appearance??entry.appearance}</p>${entry.identity?`<p class="cast-identity">${entry.identity}</p>`:''}<h4>经文提及</h4><p>${entry.chapters.map(n=>'第'+numerals[n]+'品').join('、')||'依经文所述的众生类别绘制'}</p>${entry.passages.slice(0,2).map(p=>`<blockquote>“${simplified(p.excerpt)}……”<small>第${numerals[p.chapter]}品</small></blockquote>`).join('')}<h4>${entry.evidence}</h4><p>${entry.note}</p><ul class="source-links">${entry.references.map(id=>catalog.sources.find(s=>s.id===id)!).map(s=>`<li><a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.title}</a><small>${s.note}</small></li>`).join('')}</ul></div>`;
+ }
+ function selectCelestial(entry:CelestialEntry){selected=entry.id;grid.querySelectorAll<HTMLButtonElement>('[data-celestial]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.celestial===entry.id)));const source=celestial.sources.find(s=>s.paragraph===entry.sourceParagraph);detail.innerHTML=`<div class="cast-hero">${celestialPortrait(entry,true)}</div><div class="cast-detail-copy"><span class="cast-category">法会会众 · ${entry.family}</span><h3>${entry.name}</h3><p>法会中景中的独立会众形象，可在场景中走近观赏。</p><h4>经文依据</h4>${source?`<blockquote>${simplified(source.text)}<small>忉利天宫神通品第一</small></blockquote>`:''}<h4>华服与族类形貌</h4><p>族类名目依据本经，形貌参考佛教传统绘像。冠服、面容、配色和持物为艺术表达，并非经文规定。六十位均为匿名会众，不代表经文指定的个人。</p></div>`;}
+ function render(){
+  if(category==='华服会众'){
+   const filtered=celestial.cells.filter(e=>(e.name+e.family).includes(query));body.querySelector('#cast-count')!.textContent=`共 ${filtered.length} 张独立华服立绘`;
+   grid.innerHTML=filtered.length?filtered.map(e=>`<button data-celestial="${e.id}" aria-pressed="${selected===e.id}">${celestialPortrait(e)}<span>${e.name}</span></button>`).join(''):'<p class="cast-empty">未找到这个族类，请换一个称呼试试。</p>';
+   grid.querySelectorAll<HTMLButtonElement>('[data-celestial]').forEach(b=>b.onclick=()=>selectCelestial(celestial.cells.find(e=>e.id===b.dataset.celestial)!));
+   if(filtered.length)selectCelestial(filtered.find(e=>e.id===selected)??filtered[0]);return;
+  }
+  const filtered=catalog.entries.filter(e=>(category==='全部'||e.category===category)&&[e.name,...e.aliases,e.identity].join('').includes(query));body.querySelector('#cast-count')!.textContent=`共 ${filtered.length} 项形象`;grid.innerHTML=filtered.length?filtered.map(e=>`<button data-cast="${e.id}" aria-pressed="${selected===e.id}">${portrait(e)}<span>${e.name}</span></button>`).join(''):'<p class="cast-empty">未找到这个名号，请换一个称呼试试。</p>';grid.querySelectorAll<HTMLButtonElement>('[data-cast]').forEach(b=>b.onclick=()=>select(catalog.entries.find(e=>e.id===b.dataset.cast)!));if(filtered.length&&!filtered.some(e=>e.id===selected))select(filtered[0]);}
+ body.querySelectorAll<HTMLButtonElement>('[data-category]').forEach(b=>b.onclick=()=>{category=b.dataset.category!;body.querySelectorAll('[data-category]').forEach(el=>el.setAttribute('aria-pressed',String(el===b)));render();});
+ body.querySelector<HTMLInputElement>('#cast-search')!.oninput=e=>{query=(e.target as HTMLInputElement).value.trim();render();};render();select(catalog.entries[0]);
+}

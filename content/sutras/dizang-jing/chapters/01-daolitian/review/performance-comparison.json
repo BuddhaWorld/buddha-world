@@ -1,0 +1,59 @@
+{
+  "method": "同一台电脑、同一浏览器、同一视口与细致画质；同一脚本采样一百五十帧，并执行相同的一百次拖动动作。属于本机短时比较，不代表所有设备。",
+  "before": {
+    "browser": "158.0.8127.108",
+    "viewport": "1440×900",
+    "quality": "细致",
+    "motion": "持续拖动视角",
+    "frames": 150,
+    "medianMs": 33.399999999999636,
+    "p95Ms": 50,
+    "averageMs": 37.554,
+    "state": {
+      "index": 0,
+      "sceneId": "heaven",
+      "speakerId": "narrator",
+      "follow": false,
+      "camera": [
+        20.1162208973108,
+        7.6993937593224615,
+        15.862437180370119
+      ],
+      "calls": 637,
+      "triangles": 5276893
+    },
+    "errors": []
+  },
+  "after": {
+    "browser": "158.0.8127.108",
+    "viewport": "1440×900",
+    "quality": "细致",
+    "motion": "持续拖动视角",
+    "frames": 150,
+    "medianMs": 16.699999999999818,
+    "p95Ms": 16.799999999999272,
+    "averageMs": 16.665999999999997,
+    "state": {
+      "index": 0,
+      "sceneId": "heaven",
+      "speakerId": "narrator",
+      "follow": false,
+      "camera": [
+        11.752476884029205,
+        7.026888877546618,
+        20.39415657984322
+      ],
+      "calls": 128,
+      "triangles": 572452,
+      "crowdCount": 1310,
+      "dragons": 9,
+      "portals": [
+        "elder",
+        "brahmin"
+      ]
+    },
+    "errors": []
+  },
+  "drawCallReductionPercent": 79.9,
+  "triangleReductionPercent": 89.2
+}

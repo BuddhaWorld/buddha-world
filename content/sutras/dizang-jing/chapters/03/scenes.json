@@ -1,0 +1,520 @@
+[
+  {
+    "id": "ch03-heaven",
+    "name": "忉利法会 · 摩耶问业",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          -7,
+          0.6,
+          11
+        ],
+        "scale": 1.5,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "focus-manjushri": {
+        "position": [
+          -3.0,
+          14,
+          48
+        ],
+        "target": [
+          -6.6000000000000005,
+          8,
+          0.3
+        ]
+      },
+      "focus-ksitigarbha": {
+        "position": [
+          3.0,
+          14,
+          48
+        ],
+        "target": [
+          6.6000000000000005,
+          8,
+          -0.3
+        ]
+      },
+      "focus-guanyin": {
+        "position": [
+          -5.5,
+          14,
+          48
+        ],
+        "target": [
+          -12.100000000000001,
+          8,
+          -5.7
+        ]
+      },
+      "focus-samantabhadra": {
+        "position": [
+          5.5,
+          14,
+          48
+        ],
+        "target": [
+          12.100000000000001,
+          8,
+          -5.7
+        ]
+      },
+      "focus-maya": {
+        "position": [
+          -1.75,
+          14,
+          48
+        ],
+        "target": [
+          -3.8500000000000005,
+          8,
+          3.3
+        ]
+      },
+      "focus-maitreya": {
+        "position": [
+          -3.75,
+          14,
+          48
+        ],
+        "target": [
+          -8.25,
+          8,
+          -8.7
+        ]
+      },
+      "focus-akasagarbha": {
+        "position": [
+          4.0,
+          14,
+          48
+        ],
+        "target": [
+          8.8,
+          8,
+          -9.299999999999999
+        ]
+      },
+      "four-kings": {
+        "position": [
+          0,
+          18,
+          68
+        ],
+        "target": [
+          0,
+          9,
+          -5
+        ]
+      }
+    },
+    "artistic": "本品问答发生于忉利法会；文中所说地狱不是人物离会后的实地行程。巨构和人物比例沿用主场景艺术设定。"
+  },
+  {
+    "id": "ch03-hell-avici",
+    "name": "无间地狱 · 铁城示意",
+    "environment": "hell",
+    "artwork": "hells/hell-01.png",
+    "description": "地藏菩萨讲述 · 无间地狱示意",
+    "artistic": "问答仍发生于忉利法会；画面随地藏菩萨的讲述作艺术示意，不表示人物离会。复用已有铁城、铁围山与刑具意象，表现同一无间地狱讲述中的局部，不另立本品未列的地狱名号，也不新增罪因与刑具的对应关系。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch03-hell-iron-ring",
+    "name": "无间地狱 · 铁围山",
+    "environment": "hell",
+    "artwork": "hells/hell-46.png",
+    "description": "地藏菩萨讲述 · 无间地狱示意",
+    "artistic": "问答仍发生于忉利法会；画面随地藏菩萨的讲述作艺术示意，不表示人物离会。复用已有铁城、铁围山与刑具意象，表现同一无间地狱讲述中的局部，不另立本品未列的地狱名号，也不新增罪因与刑具的对应关系。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch03-hell-iron-bed",
+    "name": "无间地狱 · 狱中铁床",
+    "environment": "hell",
+    "artwork": "hells/hell-09.png",
+    "description": "地藏菩萨讲述 · 无间地狱示意",
+    "artistic": "问答仍发生于忉利法会；画面随地藏菩萨的讲述作艺术示意，不表示人物离会。复用已有铁城、铁围山与刑具意象，表现同一无间地狱讲述中的局部，不另立本品未列的地狱名号，也不新增罪因与刑具的对应关系。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch03-hell-yakshas",
+    "name": "无间地狱 · 夜叉示意",
+    "environment": "hell",
+    "artwork": "hells/hell-47.png",
+    "description": "地藏菩萨讲述 · 无间地狱示意",
+    "artistic": "问答仍发生于忉利法会；画面随地藏菩萨的讲述作艺术示意，不表示人物离会。复用已有铁城、铁围山与刑具意象，表现同一无间地狱讲述中的局部，不另立本品未列的地狱名号，也不新增罪因与刑具的对应关系。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch03-hell-iron-serpents",
+    "name": "无间地狱 · 铁蛇示意",
+    "environment": "hell",
+    "artwork": "hells/hell-52.png",
+    "description": "地藏菩萨讲述 · 无间地狱示意",
+    "artistic": "问答仍发生于忉利法会；画面随地藏菩萨的讲述作艺术示意，不表示人物离会。复用已有铁城、铁围山与刑具意象，表现同一无间地狱讲述中的局部，不另立本品未列的地狱名号，也不新增罪因与刑具的对应关系。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch03-hell-cauldrons",
+    "name": "无间地狱 · 镬汤示意",
+    "environment": "hell",
+    "artwork": "hells/hell-48.png",
+    "description": "地藏菩萨讲述 · 无间地狱示意",
+    "artistic": "问答仍发生于忉利法会；画面随地藏菩萨的讲述作艺术示意，不表示人物离会。复用已有铁城、铁围山与刑具意象，表现同一无间地狱讲述中的局部，不另立本品未列的地狱名号，也不新增罪因与刑具的对应关系。",
+    "actors": [
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "assetId": "cast-principal",
+        "position": [
+          -6,
+          0.1,
+          1
+        ],
+        "scale": 2,
+        "rotation": 0.12
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      },
+      "speaker": {
+        "position": [
+          0,
+          9,
+          35
+        ],
+        "target": [
+          0,
+          6.5,
+          -9
+        ]
+      }
+    }
+  }
+]

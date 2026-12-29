@@ -1,0 +1,52 @@
+[
+  {
+    "id": "event-ch10-inquiry",
+    "sectionId": "ch10-inquiry",
+    "radiance": 0.26
+  },
+  {
+    "id": "event-ch10-hearing",
+    "sectionId": "ch10-hearing",
+    "radiance": 0.3
+  },
+  {
+    "id": "event-ch10-compassion",
+    "sectionId": "ch10-compassion",
+    "radiance": 0.36
+  },
+  {
+    "id": "event-ch10-offerings",
+    "sectionId": "ch10-offerings",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch10-care",
+    "sectionId": "ch10-care",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch10-dedication",
+    "sectionId": "ch10-dedication",
+    "radiance": 0.38
+  },
+  {
+    "id": "event-ch10-roots",
+    "sectionId": "ch10-roots",
+    "radiance": 0.42
+  },
+  {
+    "id": "event-ch10-sutras",
+    "sectionId": "ch10-sutras",
+    "radiance": 0.42
+  },
+  {
+    "id": "event-ch10-restoration",
+    "sectionId": "ch10-restoration",
+    "radiance": 0.38
+  },
+  {
+    "id": "event-ch10-universal",
+    "sectionId": "ch10-universal",
+    "radiance": 0.55
+  }
+]

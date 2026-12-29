@@ -1,0 +1,8 @@
+import {readFileSync,writeFileSync,readdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+const file='packages/shared-assets/registry.json',registry=JSON.parse(readFileSync(file,'utf8'));
+const manifest=JSON.parse(readFileSync('docs/PRERENDERED_ASSEMBLY.json','utf8'));
+const files=[...manifest.assets.map(a=>a.file),...(manifest.references??[]),'docs/PRERENDERED_ASSEMBLY.json',...readdirSync('content/art-reference/prerendered').map(f=>'content/art-reference/prerendered/'+f),'packages/scene-runtime/painted-figures.ts','packages/scene-runtime/radiance.ts','packages/scene-runtime/heaven-atmosphere.ts','packages/scene-runtime/world.ts','packages/scene-runtime/first-person.ts','apps/web/src/cast-library.ts','apps/web/src/character-labels.ts','packages/scene-runtime/story-ground.ts','packages/scene-runtime/participation-garden.ts'];
+const entry={id:'prerendered-principal-assembly-v1',version:2,source:'用户认可的高清面容、视频人物参考与光圈图片；内置图像生成制作透明全身图。保留原天宫建筑，新增程序虹彩光圈与分层云海。',license:'用户提供参考，仅用于当前本地项目；第三方参考未声明权利转让。生成图依服务条款使用，代码由项目制作。',creator:'OpenAI 图像生成；本地场景与着色器制作',artistic:manifest.direction+' '+manifest.limitations.join(' '),file:'docs/PRERENDERED_ASSEMBLY.json',files,usedBy:['heaven','dizang-jing'],promptRecord:'docs/PRERENDERED_ASSEMBLY.json',placeholder:false,sha256:Object.fromEntries(files.map(f=>[f,createHash('sha256').update(readFileSync(f)).digest('hex')]))};
+const index=registry.findIndex(a=>a.id===entry.id);if(index<0)registry.push(entry);else {entry.version=registry[index].version+(JSON.stringify(registry[index].sha256)===JSON.stringify(entry.sha256)?0:1);registry[index]=entry;}
+writeFileSync(file,JSON.stringify(registry,null,2)+'\n');console.log('登记主会场与故事人物、独立会众、云天与光圈；原有建筑保留。');

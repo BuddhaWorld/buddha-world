@@ -1,0 +1,36 @@
+{
+  "mode": "内置图像生成",
+  "assets": [
+    {
+      "file": "apps/web/public/stories/sea-concept-v3.png",
+      "purpose": "业海构图初稿，仅用于美术参考，不作为全屏展示页或经文证据",
+      "prompt": "Use case: illustration-story. Asset type: wide cinematic art-direction concept for a navigable Buddhist scripture scene, 16:9. Reference image is ONLY reference for the Brahmin maiden's identity, white sari with lavender and gold embroidered borders, realistic painted face, long dark hair and the epic luminous painted style. Create a completely new much more vast ocean composition. Depict the first sea of karmic suffering from Ksitigarbha Sutra. A horizon-spanning turbulent dark teal sea with copper ember reflections, enormous sense of depth, far distant iron mountain range visible only as tiny jagged silhouettes at the horizon through layered mist. No near shore or surrounding near rocks. Camera floats above the water looking across immense ocean. Brahmin maiden in upper left foreground floating FAR ABOVE water, wrapped in gentle luminous golden protective light, full body visible, feet clearly above waves, compassionate expression watching suffering beings below. Opposite her upper right a courteous Wudu ghost king hovering at similar altitude: dignified nonhuman teal ghost face, long ears, small horns and tusks, dark brocade robe, gold crown, hands together. No Buddha, no goddess crown on the woman. Below them countless small adult clothed people struggling in waves, reaching hands, swimming and recoiling, organized into readable groups from near to far. MANY smaller multi-armed yakshas standing or flying near the water pursuing or reaching toward those people; iron-scaled crocodilian and winged beasts diving toward or circling groups, interactions visibly connected. No gore, wounds, torn flesh or graphic violence. Real faces and fabric, elaborate creature anatomy, no toy/cartoon sculpt appearance. Natural dramatic foam, splashes, volumetric sea mist and torn storm clouds with golden light around the maiden, atmospheric ember light elsewhere. Most canvas is expansive ocean; the heroes high above and smaller demons below show vertical scale. Painterly cinematic Chinese Buddhist fantasy illustration with fine material detail. No text, labels, borders or UI."
+    },
+    {
+      "file": "apps/web/public/stories/sea-environment-v3.png",
+      "purpose": "三维空间远处天空与海平线纹理",
+      "prompt": "Use case: historical-scene. Asset type: seamless panoramic sky and distant horizon texture for a real navigable 3D sea; landscape 3:1. Use the attached concept ONLY as a reference for colors, storm cloud quality and ocean atmosphere. Create an EMPTY environment with NO woman, NO ghost king, NO people, NO animals, NO boats, NO foreground shore. Huge endless deep teal turbulent ocean fills lower half. Copper ember highlights and fine sea spray. ONLY on the far horizon a very low tiny silhouette of distant black iron mountains, almost lost in haze. Above it immense dark layered storm clouds, ember-red rifts low near the horizon, gold light breaking through a small region on the left, mist, rich detailed painted cinematic realism. Aim for equirectangular panoramic use, horizon exactly at half height, nearly continuous left and right edges, wide natural cloud forms, no dominant foreground object. The image will be a texture behind actual animated water and models; don't include figures. No text or labels or frames."
+    },
+    {
+      "file": "work/buddha-model-v1/buddha-back.png",
+      "purpose": "试验模型的背面补绘；原图未提供背面，不宣称准确还原",
+      "prompt": "Use case: identity-preserve. Asset type: rear-view texture reference for an actual 3D character mesh, portrait 3:4, transparent background. Reference: the supplied front painting is the exact same Buddha character, posture, robe color and lotus base. Create a DIRECTLY REAR orthographic view of this single full-body figure, looking at his back. Preserve body proportions, head tilted slightly down to his right, rounded dark blue-black small curl hair, warm natural skin on ears/neck, golden yellow flowing layered Buddhist robe with green inner trim, drapery fine folds, left lowered arm and raised lotus-holding opposite hand consistent with the turned character. Pink lotus pedestal under his feet. Back must contain only back of head and robe, absolutely no face, eyes, front chest or duplicated front artwork. Clothing colored as luminous silk, not gold metal or stone; finely painted anime/devotional illustration that matches the front. Fit complete figure and complete base, margins matching reference, no halo, glow, scenery, text or watermark. True transparent background."
+    },
+    {
+      "file": "apps/web/public/stories/garden-environment-v2.png",
+      "productionBrief": "参考长者发愿图，制作无人菩提林苑与远处佛塔；宽幅细致彩绘。"
+    },
+    {
+      "file": "apps/web/public/stories/shrine-environment-v2.png",
+      "productionBrief": "参考婆罗门女塔寺图，保留丰富雕花石柱、供桌、花灯与中间空佛龛，不绘人物；宽幅三比一。"
+    },
+    {
+      "file": "apps/web/public/stories/home-environment-v2.png",
+      "productionBrief": "与塔寺人物匹配的古印度居舍，无人物，织物、木梁、日光与寝具，宽幅三比一。"
+    },
+    {
+      "file": "apps/web/public/stories/bodhi-foliage-v2.png",
+      "productionBrief": "透明背景菩提枝叶簇，真实叶脉、柔和透光与细枝；用作实例化树冠材质。"
+    }
+  ]
+}

@@ -1,0 +1,2535 @@
+{
+  "atlas-materials/aerial_grass_rock-color.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "7e9ffbdb492e949c013515341a59951d980d5547fe4e367a7c206c631e341365",
+    "sourceBytes": 245920,
+    "high": {
+      "file": "atlas-materials/aerial_grass_rock-color.webp",
+      "bytes": 245920,
+      "width": 1024,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/7e9ffbdb492e/atlas-materials/aerial_grass_rock-color.webp",
+      "bytes": 215914,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/aerial_grass_rock-normal.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "b2721c3d8b41ec0e8c6bbb53e74e706b710981b8bba8e824f7e96103f1d5096e",
+    "sourceBytes": 415718,
+    "high": {
+      "file": "atlas-materials/aerial_grass_rock-normal.webp",
+      "bytes": 415718,
+      "width": 1024,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/b2721c3d8b41/atlas-materials/aerial_grass_rock-normal.webp",
+      "bytes": 1733586,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/aerial_grass_rock-rough.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "e7285ed3e93c5cd32f3fed691974e193b4f9c424abbfc3f630d178b021cffd61",
+    "sourceBytes": 149058,
+    "high": {
+      "file": "atlas-materials/aerial_grass_rock-rough.webp",
+      "bytes": 149058,
+      "width": 1024,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/e7285ed3e93c/atlas-materials/aerial_grass_rock-rough.webp",
+      "bytes": 137570,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/bark_brown_02-color.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "7d1361eb1b40a148bea99669da666eb9d61c36fa88bc770d4d773f4eb22287e3",
+    "sourceBytes": 1057664,
+    "high": {
+      "file": "atlas-materials/bark_brown_02-color.webp",
+      "bytes": 1057664,
+      "width": 2048,
+      "height": 2048
+    },
+    "compact": {
+      "file": "runtime-textures/compact/7d1361eb1b40/atlas-materials/bark_brown_02-color.webp",
+      "bytes": 319448,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/bark_brown_02-normal.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "213beef77206d37946fab480591870b530ddc1541a8b46a48d8e6a0e4a257472",
+    "sourceBytes": 1692284,
+    "high": {
+      "file": "atlas-materials/bark_brown_02-normal.webp",
+      "bytes": 1692284,
+      "width": 2048,
+      "height": 2048
+    },
+    "compact": {
+      "file": "runtime-textures/compact/213beef77206/atlas-materials/bark_brown_02-normal.webp",
+      "bytes": 2059410,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/bark_brown_02-rough.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "479549bc2652e9f77f8309d42954038b30a8cf6386a048f805d7df1b86bea871",
+    "sourceBytes": 467434,
+    "high": {
+      "file": "atlas-materials/bark_brown_02-rough.webp",
+      "bytes": 467434,
+      "width": 2048,
+      "height": 2048
+    },
+    "compact": {
+      "file": "runtime-textures/compact/479549bc2652/atlas-materials/bark_brown_02-rough.webp",
+      "bytes": 139102,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/heaven-blossom-tree.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "0b3c9d5e8874ea7983af43d1b5dd86717c8769004c3cba71792da70928d8fd2c",
+    "sourceBytes": 2844894,
+    "high": {
+      "file": "runtime-textures/high/0b3c9d5e8874/atlas-materials/heaven-blossom-tree.webp",
+      "bytes": 730240,
+      "width": 1536,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/0b3c9d5e8874/atlas-materials/heaven-blossom-tree.webp",
+      "bytes": 351636,
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "atlas-materials/heaven-cloud-sky.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "e2b476e4e769a17f4ee3d7f02f490f79debec73b4d1c69bde36e0321e224cab8",
+    "sourceBytes": 2031180,
+    "high": {
+      "file": "runtime-textures/high/e2b476e4e769/atlas-materials/heaven-cloud-sky.webp",
+      "bytes": 241544,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/e2b476e4e769/atlas-materials/heaven-cloud-sky.webp",
+      "bytes": 73944,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "atlas-materials/heaven-facade.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "60ebd83746a50dd76e201b0d1c42ce19a12172f00491668b977c281259211a16",
+    "sourceBytes": 4068125,
+    "high": {
+      "file": "runtime-textures/high/60ebd83746a5/atlas-materials/heaven-facade.webp",
+      "bytes": 803566,
+      "width": 1817,
+      "height": 866
+    },
+    "compact": {
+      "file": "runtime-textures/compact/60ebd83746a5/atlas-materials/heaven-facade.webp",
+      "bytes": 222938,
+      "width": 1024,
+      "height": 488
+    }
+  },
+  "atlas-materials/heaven-grove.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "40e445501207ff79ac256b1fe1b28cf7e2e9a2684063654d8814aaad8ef4e391",
+    "sourceBytes": 2655785,
+    "high": {
+      "file": "runtime-textures/high/40e445501207/atlas-materials/heaven-grove.webp",
+      "bytes": 927746,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/40e445501207/atlas-materials/heaven-grove.webp",
+      "bytes": 588188,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/heaven-marquetry.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "0f2316bd26d93a3c1e8f03151cb16df22d2329f92ce089f69dbf0d5df1316468",
+    "sourceBytes": 3479701,
+    "high": {
+      "file": "runtime-textures/high/0f2316bd26d9/atlas-materials/heaven-marquetry.webp",
+      "bytes": 591174,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/0f2316bd26d9/atlas-materials/heaven-marquetry.webp",
+      "bytes": 297582,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/heaven-peonies.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "b133112ab289491695320a437b03944145b01dd487b5e7d857f5f74e77dffb44",
+    "sourceBytes": 2569253,
+    "high": {
+      "file": "runtime-textures/high/b133112ab289/atlas-materials/heaven-peonies.webp",
+      "bytes": 707934,
+      "width": 1860,
+      "height": 846
+    },
+    "compact": {
+      "file": "runtime-textures/compact/b133112ab289/atlas-materials/heaven-peonies.webp",
+      "bytes": 212682,
+      "width": 1024,
+      "height": 466
+    }
+  },
+  "atlas-materials/heaven-roof.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "125122fb7c52ebc16739f2a55ce42e1309d09834fbdd52cafb6cce7cec1d0052",
+    "sourceBytes": 3840346,
+    "high": {
+      "file": "runtime-textures/high/125122fb7c52/atlas-materials/heaven-roof.webp",
+      "bytes": 825290,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/125122fb7c52/atlas-materials/heaven-roof.webp",
+      "bytes": 462232,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/heaven-trim.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "ed355338b75e8a44dc6a39f968bb018d15cc544ceb3cfd50926d8311b85369d5",
+    "sourceBytes": 3059427,
+    "high": {
+      "file": "runtime-textures/high/ed355338b75e/atlas-materials/heaven-trim.webp",
+      "bytes": 530082,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/ed355338b75e/atlas-materials/heaven-trim.webp",
+      "bytes": 283666,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/jewel-floor.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "92c25efe58c423e53347cc1eceb922b401339ed08cac1fdb1355c43b60345389",
+    "sourceBytes": 3514137,
+    "high": {
+      "file": "runtime-textures/high/92c25efe58c4/atlas-materials/jewel-floor.webp",
+      "bytes": 605232,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/92c25efe58c4/atlas-materials/jewel-floor.webp",
+      "bytes": 316052,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/rocky_terrain_02-color.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "af58290d1734a27f32d107b1fdd37dc6cd416ee9b21176f56bc60e4303d53591",
+    "sourceBytes": 187440,
+    "high": {
+      "file": "atlas-materials/rocky_terrain_02-color.webp",
+      "bytes": 187440,
+      "width": 1024,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/af58290d1734/atlas-materials/rocky_terrain_02-color.webp",
+      "bytes": 166820,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/rocky_terrain_02-normal.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "9553af904be680bcb5ab55caf9873a2ca23f55c314130b6db3f5404f48d5245c",
+    "sourceBytes": 398494,
+    "high": {
+      "file": "atlas-materials/rocky_terrain_02-normal.webp",
+      "bytes": 398494,
+      "width": 1024,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/9553af904be6/atlas-materials/rocky_terrain_02-normal.webp",
+      "bytes": 1639818,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/rocky_terrain_02-rough.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "e2a3881ded8d10844fa69c897be6b117993f3b76622df2ffccdd7539132f52a5",
+    "sourceBytes": 46138,
+    "high": {
+      "file": "atlas-materials/rocky_terrain_02-rough.webp",
+      "bytes": 46138,
+      "width": 1024,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/e2a3881ded8d/atlas-materials/rocky_terrain_02-rough.webp",
+      "bytes": 33418,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/sandstone_blocks_05-color.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "592dc93243e33db769ac4180d3fd189830a55b9a48757703ad8212d4e66f18c4",
+    "sourceBytes": 1021192,
+    "high": {
+      "file": "atlas-materials/sandstone_blocks_05-color.webp",
+      "bytes": 1021192,
+      "width": 2048,
+      "height": 2048
+    },
+    "compact": {
+      "file": "runtime-textures/compact/592dc93243e3/atlas-materials/sandstone_blocks_05-color.webp",
+      "bytes": 262386,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/sandstone_blocks_05-normal.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "35b5cc67840028096b16926727086513ab7ca3b6882c800294f591903983c496",
+    "sourceBytes": 1903312,
+    "high": {
+      "file": "atlas-materials/sandstone_blocks_05-normal.webp",
+      "bytes": 1903312,
+      "width": 2048,
+      "height": 2048
+    },
+    "compact": {
+      "file": "runtime-textures/compact/35b5cc678400/atlas-materials/sandstone_blocks_05-normal.webp",
+      "bytes": 2055356,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/sandstone_blocks_05-rough.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "c56b36d7953306cc9a19ba53df541a049366bfeb4fcfc6cbb79d3fe6454e01fc",
+    "sourceBytes": 178070,
+    "high": {
+      "file": "atlas-materials/sandstone_blocks_05-rough.webp",
+      "bytes": 178070,
+      "width": 2048,
+      "height": 2048
+    },
+    "compact": {
+      "file": "runtime-textures/compact/c56b36d79533/atlas-materials/sandstone_blocks_05-rough.webp",
+      "bytes": 42148,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/stone_floor-color.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "fd52af96c1da4e95c169a59909e7fe4b551785d516f17a3fbe7156e1412f7025",
+    "sourceBytes": 1193680,
+    "high": {
+      "file": "atlas-materials/stone_floor-color.webp",
+      "bytes": 1193680,
+      "width": 2048,
+      "height": 2048
+    },
+    "compact": {
+      "file": "runtime-textures/compact/fd52af96c1da/atlas-materials/stone_floor-color.webp",
+      "bytes": 230434,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/stone_floor-normal.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "461a3bbed654ef47f883543f93e8546c1694c1a0152f3ea000ddd57e9ba318a3",
+    "sourceBytes": 1542548,
+    "high": {
+      "file": "atlas-materials/stone_floor-normal.webp",
+      "bytes": 1542548,
+      "width": 2048,
+      "height": 2048
+    },
+    "compact": {
+      "file": "runtime-textures/compact/461a3bbed654/atlas-materials/stone_floor-normal.webp",
+      "bytes": 1793020,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "atlas-materials/stone_floor-rough.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "5736049785d673bd21f6385f1165b2ce3804b4c7628717262a5542429a23f75e",
+    "sourceBytes": 261624,
+    "high": {
+      "file": "atlas-materials/stone_floor-rough.webp",
+      "bytes": 261624,
+      "width": 2048,
+      "height": 2048
+    },
+    "compact": {
+      "file": "runtime-textures/compact/5736049785d6/atlas-materials/stone_floor-rough.webp",
+      "bytes": 29712,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "cast/assembly-1.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "ae8789f54f97c4928e832b826ab53ebe2aee4bfc2ff9cc1aa67e03aaf2ce32d3",
+    "sourceBytes": 3688629,
+    "high": {
+      "file": "runtime-textures/high/ae8789f54f97/cast/assembly-1.webp",
+      "bytes": 1213166,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/ae8789f54f97/cast/assembly-1.webp",
+      "bytes": 775364,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "cast/assembly-2.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "25cfff43aef78aed2a0d1836da3f759edb95506e7965acddb623bf7d998dc445",
+    "sourceBytes": 3153707,
+    "high": {
+      "file": "runtime-textures/high/25cfff43aef7/cast/assembly-2.webp",
+      "bytes": 1081688,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/25cfff43aef7/cast/assembly-2.webp",
+      "bytes": 684472,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "cast/brahmin-seated.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "375cdb928178330139ff6e5a858a0b8787ba2d81896b238e37404adac035f707",
+    "sourceBytes": 1632136,
+    "high": {
+      "file": "runtime-textures/high/375cdb928178/cast/brahmin-seated.webp",
+      "bytes": 336854,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/375cdb928178/cast/brahmin-seated.webp",
+      "bytes": 195812,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "cast/buddhas-1.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "cedfc8b6907812fdf5c823f3755a710be5fb8e4410513126de176c40f31409dd",
+    "sourceBytes": 2387659,
+    "high": {
+      "file": "runtime-textures/high/cedfc8b69078/cast/buddhas-1.webp",
+      "bytes": 773628,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/cedfc8b69078/cast/buddhas-1.webp",
+      "bytes": 491776,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "cast/buddhas-2.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "18f3c8451e356a18fb53b8e894798b178adc77bd74256f098c381bbcfbfeef13",
+    "sourceBytes": 2457572,
+    "high": {
+      "file": "runtime-textures/high/18f3c8451e35/cast/buddhas-2.webp",
+      "bytes": 717660,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/18f3c8451e35/cast/buddhas-2.webp",
+      "bytes": 446506,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "cast/celestial/assembly-01.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "581fee79a570d676e8ab816be2534cbd73ac824aa62bb78e16de82d422b47971",
+    "sourceBytes": 3758062,
+    "high": {
+      "file": "runtime-textures/high/581fee79a570/cast/celestial/assembly-01.webp",
+      "bytes": 1345972,
+      "width": 2240,
+      "height": 1344
+    },
+    "compact": {
+      "file": "runtime-textures/compact/581fee79a570/cast/celestial/assembly-01.webp",
+      "bytes": 328286,
+      "width": 1120,
+      "height": 672
+    }
+  },
+  "cast/celestial/assembly-02.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "5c7aae6cc45b87797b99097fa50565c7af0d9be7b79b83af3dd3863ff005201b",
+    "sourceBytes": 3532902,
+    "high": {
+      "file": "runtime-textures/high/5c7aae6cc45b/cast/celestial/assembly-02.webp",
+      "bytes": 1217088,
+      "width": 2240,
+      "height": 1344
+    },
+    "compact": {
+      "file": "runtime-textures/compact/5c7aae6cc45b/cast/celestial/assembly-02.webp",
+      "bytes": 315650,
+      "width": 1120,
+      "height": 672
+    }
+  },
+  "cast/celestial/assembly-03.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "6d83dacb6aebc0929ee3690b58e2c58618d1ffc76bbc4f4bbbb80d000d733c38",
+    "sourceBytes": 3902600,
+    "high": {
+      "file": "runtime-textures/high/6d83dacb6aeb/cast/celestial/assembly-03.webp",
+      "bytes": 1357556,
+      "width": 2240,
+      "height": 1344
+    },
+    "compact": {
+      "file": "runtime-textures/compact/6d83dacb6aeb/cast/celestial/assembly-03.webp",
+      "bytes": 350942,
+      "width": 1120,
+      "height": 672
+    }
+  },
+  "cast/celestial/assembly-04.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "3a4b5091fb06e717d50e23dca6d11685212e868b0c69812c9498378148aac71c",
+    "sourceBytes": 3816606,
+    "high": {
+      "file": "runtime-textures/high/3a4b5091fb06/cast/celestial/assembly-04.webp",
+      "bytes": 1365384,
+      "width": 2240,
+      "height": 1344
+    },
+    "compact": {
+      "file": "runtime-textures/compact/3a4b5091fb06/cast/celestial/assembly-04.webp",
+      "bytes": 337158,
+      "width": 1120,
+      "height": 672
+    }
+  },
+  "cast/celestial/assembly-05.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "39bba51458733bf86986cb7c450e4a57af55ed7696e7f46488db771d48195af8",
+    "sourceBytes": 3796510,
+    "high": {
+      "file": "runtime-textures/high/39bba5145873/cast/celestial/assembly-05.webp",
+      "bytes": 1374892,
+      "width": 2240,
+      "height": 1344
+    },
+    "compact": {
+      "file": "runtime-textures/compact/39bba5145873/cast/celestial/assembly-05.webp",
+      "bytes": 335098,
+      "width": 1120,
+      "height": 672
+    }
+  },
+  "cast/celestial/assembly-06.webp": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "7063b0be15e88a18f0ad5c16d96f5dd8445a723c5cbf5aaa964de7994a562533",
+    "sourceBytes": 3900600,
+    "high": {
+      "file": "runtime-textures/high/7063b0be15e8/cast/celestial/assembly-06.webp",
+      "bytes": 1305952,
+      "width": 2240,
+      "height": 1344
+    },
+    "compact": {
+      "file": "runtime-textures/compact/7063b0be15e8/cast/celestial/assembly-06.webp",
+      "bytes": 335048,
+      "width": 1120,
+      "height": 672
+    }
+  },
+  "cast/ch04-guangmu-child.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "dd0b73cbeb7c2e333bf164e879ca2d24f3f957b4757e00d8bae7d2ea5d546b5f",
+    "sourceBytes": 1948566,
+    "high": {
+      "file": "runtime-textures/high/dd0b73cbeb7c/cast/ch04-guangmu-child.webp",
+      "bytes": 334506,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/dd0b73cbeb7c/cast/ch04-guangmu-child.webp",
+      "bytes": 142394,
+      "width": 768,
+      "height": 1024
+    }
+  },
+  "cast/ch04-king-sarvajna.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "48de2063615990d397b3625aec363b5fb59ae7324ec0a20f9796542439f4dacf",
+    "sourceBytes": 1525755,
+    "high": {
+      "file": "runtime-textures/high/48de20636159/cast/ch04-king-sarvajna.webp",
+      "bytes": 337576,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/48de20636159/cast/ch04-king-sarvajna.webp",
+      "bytes": 161248,
+      "width": 768,
+      "height": 1024
+    }
+  },
+  "cast/flying-dragon.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "04bb80c8394d2cc453ec204af119f5d9025bb0eb54d89eb3f3c41390b1bcdf8c",
+    "sourceBytes": 1890749,
+    "high": {
+      "file": "runtime-textures/high/04bb80c8394d/cast/flying-dragon.webp",
+      "bytes": 639726,
+      "width": 1881,
+      "height": 836
+    },
+    "compact": {
+      "file": "runtime-textures/compact/04bb80c8394d/cast/flying-dragon.webp",
+      "bytes": 196370,
+      "width": 1024,
+      "height": 455
+    }
+  },
+  "cast/ghosts-1.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "2c0bcf0b98e2272123edd4eb72caefab550c36b1aa31fcc5a559a052fb0c5319",
+    "sourceBytes": 3218620,
+    "high": {
+      "file": "runtime-textures/high/2c0bcf0b98e2/cast/ghosts-1.webp",
+      "bytes": 848720,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/2c0bcf0b98e2/cast/ghosts-1.webp",
+      "bytes": 519824,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "cast/ghosts-2.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "9bed725e63a940955c531757a2a08044ed82347becf34af427a4f3a993eb06a5",
+    "sourceBytes": 3145004,
+    "high": {
+      "file": "runtime-textures/high/9bed725e63a9/cast/ghosts-2.webp",
+      "bytes": 880044,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/9bed725e63a9/cast/ghosts-2.webp",
+      "bytes": 547554,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "cast/ghosts-3.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "4681dcb60c099e73ddc718d4d57dc725af9f816384f50402411ea0e6b68d5c71",
+    "sourceBytes": 3340905,
+    "high": {
+      "file": "runtime-textures/high/4681dcb60c09/cast/ghosts-3.webp",
+      "bytes": 977752,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/4681dcb60c09/cast/ghosts-3.webp",
+      "bytes": 607718,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "cast/ghosts-4.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "1253a9f563c16ab9e3d946bc150fdbe6a5ceb1adfd142cfaa116d8235699c9dd",
+    "sourceBytes": 3240556,
+    "high": {
+      "file": "runtime-textures/high/1253a9f563c1/cast/ghosts-4.webp",
+      "bytes": 1034658,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/1253a9f563c1/cast/ghosts-4.webp",
+      "bytes": 652940,
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "cast/prerendered/akasagarbha.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "9c5de399867981136d2abd16dc7b25f9978f9db4197a3cf3120828c2526268cb",
+    "sourceBytes": 1540764,
+    "high": {
+      "file": "runtime-textures/high/9c5de3998679/cast/prerendered/akasagarbha.webp",
+      "bytes": 1075026,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/9c5de3998679/cast/prerendered/akasagarbha.webp",
+      "bytes": 881896,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/arhat.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "a8ebe00a545fd5e76cae097abed1a2a3f338b986091d8076dcfcb44da9c7e752",
+    "sourceBytes": 1560924,
+    "high": {
+      "file": "runtime-textures/high/a8ebe00a545f/cast/prerendered/arhat.webp",
+      "bytes": 1033124,
+      "width": 1448,
+      "height": 1086
+    },
+    "compact": {
+      "file": "runtime-textures/compact/a8ebe00a545f/cast/prerendered/arhat.webp",
+      "bytes": 833416,
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "cast/prerendered/assembly-visitors.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "a1ec6ae979ba78e57d09c74696778a7bdbd111ee80f89b9520efdba349483481",
+    "sourceBytes": 1066137,
+    "high": {
+      "file": "runtime-textures/high/a1ec6ae979ba/cast/prerendered/assembly-visitors.webp",
+      "bytes": 705568,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/a1ec6ae979ba/cast/prerendered/assembly-visitors.webp",
+      "bytes": 404718,
+      "width": 1280,
+      "height": 640
+    }
+  },
+  "cast/prerendered/brahmin-seated.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "132ff39deb4432b76b24d237be59e74d093b5ed1c8f8defd4243cc2664eeb763",
+    "sourceBytes": 1731600,
+    "high": {
+      "file": "runtime-textures/high/132ff39deb44/cast/prerendered/brahmin-seated.webp",
+      "bytes": 1177096,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/132ff39deb44/cast/prerendered/brahmin-seated.webp",
+      "bytes": 1177096,
+      "width": 1254,
+      "height": 1254
+    }
+  },
+  "cast/prerendered/brahmin.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "b3bce2357fe6a1ed146e27a903e4ff86e9029020f04aef35b5c9b21bf363bec5",
+    "sourceBytes": 1358498,
+    "high": {
+      "file": "runtime-textures/high/b3bce2357fe6/cast/prerendered/brahmin.webp",
+      "bytes": 911094,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/b3bce2357fe6/cast/prerendered/brahmin.webp",
+      "bytes": 736856,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/buddha-4-mural.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "35feee3e09941adf7833c7cb2cdf3919b406513df01a2a38d8709d009ad184a8",
+    "sourceBytes": 3427237,
+    "high": {
+      "file": "runtime-textures/high/35feee3e0994/cast/prerendered/buddha-4-mural.webp",
+      "bytes": 2323154,
+      "width": 1087,
+      "height": 1446
+    },
+    "compact": {
+      "file": "runtime-textures/compact/35feee3e0994/cast/prerendered/buddha-4-mural.webp",
+      "bytes": 1861410,
+      "width": 962,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/buddha-4.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "fe8496e083480dc042842fb0b856e5080177ee38945a75efa8772a105f9b1eb3",
+    "sourceBytes": 2215695,
+    "high": {
+      "file": "runtime-textures/high/fe8496e08348/cast/prerendered/buddha-4.webp",
+      "bytes": 1486782,
+      "width": 1087,
+      "height": 1447
+    },
+    "compact": {
+      "file": "runtime-textures/compact/fe8496e08348/cast/prerendered/buddha-4.webp",
+      "bytes": 1205668,
+      "width": 962,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/elder.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "da94ba3f2d9e410ab1092316812c35d5bca539a565f4280d891495de420ad0a2",
+    "sourceBytes": 1949546,
+    "high": {
+      "file": "runtime-textures/high/da94ba3f2d9e/cast/prerendered/elder.webp",
+      "bytes": 1289926,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/da94ba3f2d9e/cast/prerendered/elder.webp",
+      "bytes": 1046116,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/flower-buddha.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "548a4c5b97ef2fb12094e08db667b0434b39e3a960490d791e94e797701ce579",
+    "sourceBytes": 1814920,
+    "high": {
+      "file": "runtime-textures/high/548a4c5b97ef/cast/prerendered/flower-buddha.webp",
+      "bytes": 1154912,
+      "width": 1085,
+      "height": 1450
+    },
+    "compact": {
+      "file": "runtime-textures/compact/548a4c5b97ef/cast/prerendered/flower-buddha.webp",
+      "bytes": 940684,
+      "width": 958,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/guangmu-child.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "8688bfcf271a1c69d299fd4b8af40d9001d0829c25950769c8c75bba70f07e1d",
+    "sourceBytes": 2300952,
+    "high": {
+      "file": "runtime-textures/high/8688bfcf271a/cast/prerendered/guangmu-child.webp",
+      "bytes": 1480182,
+      "width": 1448,
+      "height": 1086
+    },
+    "compact": {
+      "file": "runtime-textures/compact/8688bfcf271a/cast/prerendered/guangmu-child.webp",
+      "bytes": 1186182,
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "cast/prerendered/guangmu.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "e2ed6d55f8d31a2bcee8fa6cdb7a19a6ac87e31d1777ec569d7de5eef44c7177",
+    "sourceBytes": 1547816,
+    "high": {
+      "file": "runtime-textures/high/e2ed6d55f8d3/cast/prerendered/guangmu.webp",
+      "bytes": 1060058,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/e2ed6d55f8d3/cast/prerendered/guangmu.webp",
+      "bytes": 861600,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/guanyin.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "69886f4618d5fca25937050b6c4b8fe1dd77141d73f44a3cd5b2deda2543ea0d",
+    "sourceBytes": 1611578,
+    "high": {
+      "file": "runtime-textures/high/69886f4618d5/cast/prerendered/guanyin.webp",
+      "bytes": 1082820,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/69886f4618d5/cast/prerendered/guanyin.webp",
+      "bytes": 875678,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/heaven-panorama.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "0885e87968ee791beb2a86f936fbab089c11daadd613923cfb13e2368fb949e3",
+    "sourceBytes": 2361914,
+    "high": {
+      "file": "runtime-textures/high/0885e87968ee/cast/prerendered/heaven-panorama.webp",
+      "bytes": 1888394,
+      "width": 1942,
+      "height": 809
+    },
+    "compact": {
+      "file": "runtime-textures/compact/0885e87968ee/cast/prerendered/heaven-panorama.webp",
+      "bytes": 893948,
+      "width": 1280,
+      "height": 533
+    }
+  },
+  "cast/prerendered/king-sarvajna.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "201a2add7aff74231f385b7e538d03f8f11156f307400fff91fb30bcabd1173a",
+    "sourceBytes": 1585726,
+    "high": {
+      "file": "runtime-textures/high/201a2add7aff/cast/prerendered/king-sarvajna.webp",
+      "bytes": 1097622,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/201a2add7aff/cast/prerendered/king-sarvajna.webp",
+      "bytes": 883234,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/ksitigarbha.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "7e1aff344d8653fe100d384f12843ec0c95e8c08a1e204c4879f35d1f2d75f47",
+    "sourceBytes": 1745017,
+    "high": {
+      "file": "runtime-textures/high/7e1aff344d86/cast/prerendered/ksitigarbha.webp",
+      "bytes": 1241854,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/7e1aff344d86/cast/prerendered/ksitigarbha.webp",
+      "bytes": 1002610,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/lion-buddha.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "4d2e0713eae141f7597dea324694f908d5059c62939d2b9ada73c08e87194b25",
+    "sourceBytes": 1885674,
+    "high": {
+      "file": "runtime-textures/high/4d2e0713eae1/cast/prerendered/lion-buddha.webp",
+      "bytes": 1273258,
+      "width": 1087,
+      "height": 1447
+    },
+    "compact": {
+      "file": "runtime-textures/compact/4d2e0713eae1/cast/prerendered/lion-buddha.webp",
+      "bytes": 1037172,
+      "width": 962,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/maitreya.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "7970a7c29f9372ca18da20a95b43c411c959a3f0e9306ffd3c5c9e83273ced8a",
+    "sourceBytes": 1511870,
+    "high": {
+      "file": "runtime-textures/high/7970a7c29f93/cast/prerendered/maitreya.webp",
+      "bytes": 1044688,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/7970a7c29f93/cast/prerendered/maitreya.webp",
+      "bytes": 852434,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/manjushri.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "adeca45f8e3047e45e1c000531cb86db8b9ccce5e953aac6103b42bddc64a6c8",
+    "sourceBytes": 1515893,
+    "high": {
+      "file": "runtime-textures/high/adeca45f8e30/cast/prerendered/manjushri.webp",
+      "bytes": 1016406,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/adeca45f8e30/cast/prerendered/manjushri.webp",
+      "bytes": 826396,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/maya.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "f43408f3bca224756940bd47ad42626ed121d8d45e0135f4bccbff68f55ae348",
+    "sourceBytes": 1926693,
+    "high": {
+      "file": "runtime-textures/high/f43408f3bca2/cast/prerendered/maya.webp",
+      "bytes": 1309790,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/f43408f3bca2/cast/prerendered/maya.webp",
+      "bytes": 1078416,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/samantabhadra.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "3c190aa233fe13958976c3d2c2543a5b65167d0af59723e37ee37c5ad0f81068",
+    "sourceBytes": 1409639,
+    "high": {
+      "file": "runtime-textures/high/3c190aa233fe/cast/prerendered/samantabhadra.webp",
+      "bytes": 960244,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/3c190aa233fe/cast/prerendered/samantabhadra.webp",
+      "bytes": 787326,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/shakyamuni.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "6e98ae244a63524b93932b92938eeb8e42c70bfdbd37e0f736577c6e18558bf4",
+    "sourceBytes": 1846345,
+    "high": {
+      "file": "runtime-textures/high/6e98ae244a63/cast/prerendered/shakyamuni.webp",
+      "bytes": 1217894,
+      "width": 1254,
+      "height": 1254
+    },
+    "compact": {
+      "file": "runtime-textures/compact/6e98ae244a63/cast/prerendered/shakyamuni.webp",
+      "bytes": 1217894,
+      "width": 1254,
+      "height": 1254
+    }
+  },
+  "cast/prerendered/vow-king.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "51a31a4efe7340c160576c13f24fa149bac74f4223542ba55de3e31055b421a2",
+    "sourceBytes": 1715948,
+    "high": {
+      "file": "runtime-textures/high/51a31a4efe73/cast/prerendered/vow-king.webp",
+      "bytes": 1163150,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/51a31a4efe73/cast/prerendered/vow-king.webp",
+      "bytes": 941366,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/wudu.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "c87b7a394fd1fed9dac94996496c9f2f26f8862350684c1b22ec331845790bd0",
+    "sourceBytes": 2088534,
+    "high": {
+      "file": "runtime-textures/high/c87b7a394fd1/cast/prerendered/wudu.webp",
+      "bytes": 1410978,
+      "width": 1086,
+      "height": 1448
+    },
+    "compact": {
+      "file": "runtime-textures/compact/c87b7a394fd1/cast/prerendered/wudu.webp",
+      "bytes": 1141260,
+      "width": 960,
+      "height": 1280
+    }
+  },
+  "cast/prerendered/yuedili.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "cbc26e4b6a7faf2380712d5cc45664dc84a8c277308bb621fd553e0795b3f1ed",
+    "sourceBytes": 2507991,
+    "high": {
+      "file": "runtime-textures/high/cbc26e4b6a7f/cast/prerendered/yuedili.webp",
+      "bytes": 1710222,
+      "width": 1024,
+      "height": 1536
+    },
+    "compact": {
+      "file": "runtime-textures/compact/cbc26e4b6a7f/cast/prerendered/yuedili.webp",
+      "bytes": 961130,
+      "width": 853,
+      "height": 1280
+    }
+  },
+  "cast/principal-profile.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "63a12b9f94bf7ac9ff1f6e4d07eed02571d59197feb79f41bb515846a0ff11dd",
+    "sourceBytes": 2640431,
+    "high": {
+      "file": "runtime-textures/high/63a12b9f94bf/cast/principal-profile.webp",
+      "bytes": 614124,
+      "width": 1536,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/63a12b9f94bf/cast/principal-profile.webp",
+      "bytes": 397760,
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "cast/principal-rear.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "63eafbfa3dec764e3f561d21188ace32a6e2cb3dd0c0c4974e84d8e725f265c6",
+    "sourceBytes": 2653239,
+    "high": {
+      "file": "runtime-textures/high/63eafbfa3dec/cast/principal-rear.webp",
+      "bytes": 580158,
+      "width": 1536,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/63eafbfa3dec/cast/principal-rear.webp",
+      "bytes": 363032,
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "cast/principal.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "bd1fc44b7e514a903c553959a67bc86537457a505ddb39885a42081ecf6837b9",
+    "sourceBytes": 2645380,
+    "high": {
+      "file": "runtime-textures/high/bd1fc44b7e51/cast/principal.webp",
+      "bytes": 476850,
+      "width": 1536,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/bd1fc44b7e51/cast/principal.webp",
+      "bytes": 257236,
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "cast/seated-listeners.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "20aacbf660affee70ec5e7cd84f33759355996c75202798480e0a2b7c45a6030",
+    "sourceBytes": 1626520,
+    "high": {
+      "file": "runtime-textures/high/20aacbf660af/cast/seated-listeners.webp",
+      "bytes": 406360,
+      "width": 2172,
+      "height": 724
+    },
+    "compact": {
+      "file": "runtime-textures/compact/20aacbf660af/cast/seated-listeners.webp",
+      "bytes": 93330,
+      "width": 1024,
+      "height": 341
+    }
+  },
+  "cast/story.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "2de64b755eee04c49fecd28bff28e76b058979483afe6a9a88f6aae1272649c9",
+    "sourceBytes": 2427752,
+    "high": {
+      "file": "runtime-textures/high/2de64b755eee/cast/story.webp",
+      "bytes": 339958,
+      "width": 1536,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/2de64b755eee/cast/story.webp",
+      "bytes": 163452,
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "cast/support.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "75fb3f73dd4704bca43f3d9fad7adaeee83f8bbc5c6eca9c2315f4ddd6fa3358",
+    "sourceBytes": 2954207,
+    "high": {
+      "file": "runtime-textures/high/75fb3f73dd47/cast/support.webp",
+      "bytes": 614796,
+      "width": 1536,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/75fb3f73dd47/cast/support.webp",
+      "bytes": 385902,
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "cast/wudu-profile.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "52638bc48d64016d070e47b840fb65c766c2f77ba30c5a536b95d7532377370f",
+    "sourceBytes": 2389460,
+    "high": {
+      "file": "runtime-textures/high/52638bc48d64/cast/wudu-profile.webp",
+      "bytes": 392458,
+      "width": 1024,
+      "height": 1536
+    },
+    "compact": {
+      "file": "runtime-textures/compact/52638bc48d64/cast/wudu-profile.webp",
+      "bytes": 170058,
+      "width": 683,
+      "height": 1024
+    }
+  },
+  "cast/wudu-rear.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "fe4cc042f5c4caa004d035614f511a4e5ced28e869bf3fab20e821298dc04129",
+    "sourceBytes": 2706430,
+    "high": {
+      "file": "runtime-textures/high/fe4cc042f5c4/cast/wudu-rear.webp",
+      "bytes": 471608,
+      "width": 1024,
+      "height": 1536
+    },
+    "compact": {
+      "file": "runtime-textures/compact/fe4cc042f5c4/cast/wudu-rear.webp",
+      "bytes": 195626,
+      "width": 683,
+      "height": 1024
+    }
+  },
+  "hells/hell-01.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "1a8c869f4df233038efc1a321ab38d5187de05a6c1b4a1af395a6166d8760c2f",
+    "sourceBytes": 2938219,
+    "high": {
+      "file": "runtime-textures/high/1a8c869f4df2/hells/hell-01.webp",
+      "bytes": 507118,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/1a8c869f4df2/hells/hell-01.webp",
+      "bytes": 137314,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-02.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "3875b3517312543d83b4db9f8f564e6ae86fffe46a799481b97e8c4dd54b18b9",
+    "sourceBytes": 2745589,
+    "high": {
+      "file": "runtime-textures/high/3875b3517312/hells/hell-02.webp",
+      "bytes": 440192,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/3875b3517312/hells/hell-02.webp",
+      "bytes": 124770,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-03.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "ee944d2bf847c46bfcd108064c723a6367e609ac5284009b60a891eb9a781f3b",
+    "sourceBytes": 2924043,
+    "high": {
+      "file": "runtime-textures/high/ee944d2bf847/hells/hell-03.webp",
+      "bytes": 474314,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/ee944d2bf847/hells/hell-03.webp",
+      "bytes": 132974,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-04.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "3ec43c0786603597117bde808f0ca4b9d134721546e6473753851d20ec803c1f",
+    "sourceBytes": 3028233,
+    "high": {
+      "file": "runtime-textures/high/3ec43c078660/hells/hell-04.webp",
+      "bytes": 513546,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/3ec43c078660/hells/hell-04.webp",
+      "bytes": 141862,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-05.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "6b4c7748bb8628399779003cb94fec5e561ef2d42f4299016fbb8cd6f812ee2d",
+    "sourceBytes": 2706783,
+    "high": {
+      "file": "runtime-textures/high/6b4c7748bb86/hells/hell-05.webp",
+      "bytes": 414342,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/6b4c7748bb86/hells/hell-05.webp",
+      "bytes": 113594,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-06.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "55e4ee84d440639b7be23845e78002ebc57384b561a4503209b867e075c12552",
+    "sourceBytes": 2772510,
+    "high": {
+      "file": "runtime-textures/high/55e4ee84d440/hells/hell-06.webp",
+      "bytes": 420178,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/55e4ee84d440/hells/hell-06.webp",
+      "bytes": 113070,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-07.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "8ae076d3bac66caf70d9715a6a78c3d64c4b80c01068a2b4f94ec866220129df",
+    "sourceBytes": 2802824,
+    "high": {
+      "file": "runtime-textures/high/8ae076d3bac6/hells/hell-07.webp",
+      "bytes": 454758,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/8ae076d3bac6/hells/hell-07.webp",
+      "bytes": 129296,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-08.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "93435705396a36303eecb1b3057901030d6cc3fac7dff9805d26dec229ed91cc",
+    "sourceBytes": 3117183,
+    "high": {
+      "file": "runtime-textures/high/93435705396a/hells/hell-08.webp",
+      "bytes": 544432,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/93435705396a/hells/hell-08.webp",
+      "bytes": 148504,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-09.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "22e1075ce97fa09b33725269b1b660c654996e0f8072171bb51755e9ce26b140",
+    "sourceBytes": 2727006,
+    "high": {
+      "file": "runtime-textures/high/22e1075ce97f/hells/hell-09.webp",
+      "bytes": 408876,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/22e1075ce97f/hells/hell-09.webp",
+      "bytes": 109860,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-10.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "d1e3379fb6596c0926995c8302d8c71224c8957bb69d4602dd5626a3da19082f",
+    "sourceBytes": 2705055,
+    "high": {
+      "file": "runtime-textures/high/d1e3379fb659/hells/hell-10.webp",
+      "bytes": 394194,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/d1e3379fb659/hells/hell-10.webp",
+      "bytes": 113190,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-11.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "8cb21260f1f23afc702cb3ad934c832a9fb2a2857b79f575cf6a7596d8d13bcf",
+    "sourceBytes": 2877581,
+    "high": {
+      "file": "runtime-textures/high/8cb21260f1f2/hells/hell-11.webp",
+      "bytes": 463072,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/8cb21260f1f2/hells/hell-11.webp",
+      "bytes": 131820,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-12.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "a3319052b9296ec816e2135082b5437beec1f9fa21b8399c810ba8d453473592",
+    "sourceBytes": 2860948,
+    "high": {
+      "file": "runtime-textures/high/a3319052b929/hells/hell-12.webp",
+      "bytes": 440162,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/a3319052b929/hells/hell-12.webp",
+      "bytes": 123986,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-13.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "42ee170865e93d989795edd4ac1a239c8c308ad52b5d026e5ad3412a59488b54",
+    "sourceBytes": 2810991,
+    "high": {
+      "file": "runtime-textures/high/42ee170865e9/hells/hell-13.webp",
+      "bytes": 431418,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/42ee170865e9/hells/hell-13.webp",
+      "bytes": 125856,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-14.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "db3bf7ed2facec97294eeeaa304007de4231e15155767289588387b0b846219c",
+    "sourceBytes": 3059170,
+    "high": {
+      "file": "runtime-textures/high/db3bf7ed2fac/hells/hell-14.webp",
+      "bytes": 532436,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/db3bf7ed2fac/hells/hell-14.webp",
+      "bytes": 148240,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-15.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "e9e91d6da966ca3a7be7682eb80043a6fe0a83eae7e5dcc878f00b9ee169f704",
+    "sourceBytes": 3009327,
+    "high": {
+      "file": "runtime-textures/high/e9e91d6da966/hells/hell-15.webp",
+      "bytes": 520934,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/e9e91d6da966/hells/hell-15.webp",
+      "bytes": 141794,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-16.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "5fc6d35beb36308110566130b8e82b4e4179ecc5eb00b9e879aa6bf2abc22c21",
+    "sourceBytes": 2812486,
+    "high": {
+      "file": "runtime-textures/high/5fc6d35beb36/hells/hell-16.webp",
+      "bytes": 459524,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/5fc6d35beb36/hells/hell-16.webp",
+      "bytes": 124962,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-17.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "cd18113c389cceaaa6b451cae61cd7a21c684ec4b97eab8cfa85410543e68d37",
+    "sourceBytes": 2753779,
+    "high": {
+      "file": "runtime-textures/high/cd18113c389c/hells/hell-17.webp",
+      "bytes": 435688,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/cd18113c389c/hells/hell-17.webp",
+      "bytes": 118926,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-18.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "18ac1ee111fcf4a3193fbb2dc51abebe093799a6373a493b0fdb10baf8cd22eb",
+    "sourceBytes": 2752604,
+    "high": {
+      "file": "runtime-textures/high/18ac1ee111fc/hells/hell-18.webp",
+      "bytes": 406994,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/18ac1ee111fc/hells/hell-18.webp",
+      "bytes": 109008,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-19.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "82a5adb65a62b7c06fc225a7d6bf79979b1ad6eb5fa4f2c5cf41e48e869f3689",
+    "sourceBytes": 2854280,
+    "high": {
+      "file": "runtime-textures/high/82a5adb65a62/hells/hell-19.webp",
+      "bytes": 477652,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/82a5adb65a62/hells/hell-19.webp",
+      "bytes": 133710,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-20.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "f245870546ecdc7e051846ee2d4df1fe43727b647d43007b24b5360d5e0975fe",
+    "sourceBytes": 2877071,
+    "high": {
+      "file": "runtime-textures/high/f245870546ec/hells/hell-20.webp",
+      "bytes": 411228,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/f245870546ec/hells/hell-20.webp",
+      "bytes": 114130,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-21.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "f34e5ae04bc406a3376f133c0ada62997707448231f90d362eba6e22ff376ff5",
+    "sourceBytes": 2897973,
+    "high": {
+      "file": "runtime-textures/high/f34e5ae04bc4/hells/hell-21.webp",
+      "bytes": 476958,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/f34e5ae04bc4/hells/hell-21.webp",
+      "bytes": 138242,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-22.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "d02dce28eb3cea0f2590ed180e9a4174ce34c530e68418c0d76f3481bb3b1fda",
+    "sourceBytes": 2682391,
+    "high": {
+      "file": "runtime-textures/high/d02dce28eb3c/hells/hell-22.webp",
+      "bytes": 374438,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/d02dce28eb3c/hells/hell-22.webp",
+      "bytes": 101558,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-23.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "607fd03842f85dc90749948d00bb8e0ea294e63cbfbf3ddc8772b82dfcd987bf",
+    "sourceBytes": 2712370,
+    "high": {
+      "file": "runtime-textures/high/607fd03842f8/hells/hell-23.webp",
+      "bytes": 416732,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/607fd03842f8/hells/hell-23.webp",
+      "bytes": 114258,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-24.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "fd2e3806a3ede95def97c8f8882c6fb05578dc43bb37dc24df9c894b8d1f9c17",
+    "sourceBytes": 2985240,
+    "high": {
+      "file": "runtime-textures/high/fd2e3806a3ed/hells/hell-24.webp",
+      "bytes": 505500,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/fd2e3806a3ed/hells/hell-24.webp",
+      "bytes": 142614,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-25.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "96b2ab27cf7439e722e0b07926808b7dceaed609d5bc8e1290510a1eb6f603ec",
+    "sourceBytes": 2702650,
+    "high": {
+      "file": "runtime-textures/high/96b2ab27cf74/hells/hell-25.webp",
+      "bytes": 357966,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/96b2ab27cf74/hells/hell-25.webp",
+      "bytes": 98358,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-26.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "01385b751fe01635e104e479008fbfb680b1575e1ca840575bed4d6eb510ca66",
+    "sourceBytes": 2804948,
+    "high": {
+      "file": "runtime-textures/high/01385b751fe0/hells/hell-26.webp",
+      "bytes": 432000,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/01385b751fe0/hells/hell-26.webp",
+      "bytes": 123136,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-27.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "f2388f3da486a8780c0255deb6bed593f48f43792038ad1e614c825692f7537d",
+    "sourceBytes": 2881048,
+    "high": {
+      "file": "runtime-textures/high/f2388f3da486/hells/hell-27.webp",
+      "bytes": 461282,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/f2388f3da486/hells/hell-27.webp",
+      "bytes": 126596,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-28.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "f21c4eed5b6d6b8bcd4160b26ed4163c8081ea59781bca4314804c8196ed1f41",
+    "sourceBytes": 3091459,
+    "high": {
+      "file": "runtime-textures/high/f21c4eed5b6d/hells/hell-28.webp",
+      "bytes": 528372,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/f21c4eed5b6d/hells/hell-28.webp",
+      "bytes": 146400,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-29.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "d5436db3e00b89c49435c15b32ce98acd27d960dbae8094308a946e53d493c98",
+    "sourceBytes": 2953742,
+    "high": {
+      "file": "runtime-textures/high/d5436db3e00b/hells/hell-29.webp",
+      "bytes": 498528,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/d5436db3e00b/hells/hell-29.webp",
+      "bytes": 139864,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-30.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "1e3f7c4c7abeec5307414055ebf1a86830f0332283235ff8517205a58f279f07",
+    "sourceBytes": 2933929,
+    "high": {
+      "file": "runtime-textures/high/1e3f7c4c7abe/hells/hell-30.webp",
+      "bytes": 488760,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/1e3f7c4c7abe/hells/hell-30.webp",
+      "bytes": 134200,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-31.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "d7d9919f4850fea64bee9155b2873d5dca9584c173b754056eae1faeba17a708",
+    "sourceBytes": 2878907,
+    "high": {
+      "file": "runtime-textures/high/d7d9919f4850/hells/hell-31.webp",
+      "bytes": 479472,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/d7d9919f4850/hells/hell-31.webp",
+      "bytes": 134710,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-32.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "38a24d22c2e4207a60f229bc4a51ed2a3f4fd012bdb3955b98ecaa28872afad6",
+    "sourceBytes": 2756336,
+    "high": {
+      "file": "runtime-textures/high/38a24d22c2e4/hells/hell-32.webp",
+      "bytes": 435116,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/38a24d22c2e4/hells/hell-32.webp",
+      "bytes": 124286,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-33.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "7a9f0d2a9300e7106cedd81776892a73216813a525959b376590228f19ffb48f",
+    "sourceBytes": 2944554,
+    "high": {
+      "file": "runtime-textures/high/7a9f0d2a9300/hells/hell-33.webp",
+      "bytes": 489582,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/7a9f0d2a9300/hells/hell-33.webp",
+      "bytes": 135712,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-34.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "b04c69981ca84b6982486bdd0911a0592bd931407d5a352cafd8f301994d0335",
+    "sourceBytes": 2882978,
+    "high": {
+      "file": "runtime-textures/high/b04c69981ca8/hells/hell-34.webp",
+      "bytes": 490038,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/b04c69981ca8/hells/hell-34.webp",
+      "bytes": 135838,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-35.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "9a7e407841eb255195314219c084776dd1d188c56a15760998386317a0927c37",
+    "sourceBytes": 2921458,
+    "high": {
+      "file": "runtime-textures/high/9a7e407841eb/hells/hell-35.webp",
+      "bytes": 516212,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/9a7e407841eb/hells/hell-35.webp",
+      "bytes": 143484,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-36.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "9f53f32e28031377b5bad99b0abc2bcf25289ca87276a5ac3f7426c0133bdf0a",
+    "sourceBytes": 2937941,
+    "high": {
+      "file": "runtime-textures/high/9f53f32e2803/hells/hell-36.webp",
+      "bytes": 503946,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/9f53f32e2803/hells/hell-36.webp",
+      "bytes": 141750,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-37.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "d5ed8558bd9cc50b7342a277ca8f1192aef753b7ba5b5fe4c2c62a4d0cd0c1bb",
+    "sourceBytes": 2951156,
+    "high": {
+      "file": "runtime-textures/high/d5ed8558bd9c/hells/hell-37.webp",
+      "bytes": 485350,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/d5ed8558bd9c/hells/hell-37.webp",
+      "bytes": 129856,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-38.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "f81648c23cf316476a32dd89d214df74f350c005714dbfb73491b529117f7572",
+    "sourceBytes": 3127516,
+    "high": {
+      "file": "runtime-textures/high/f81648c23cf3/hells/hell-38.webp",
+      "bytes": 520794,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/f81648c23cf3/hells/hell-38.webp",
+      "bytes": 136316,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-39.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "6a5e7db86d91f3b528fa6de5b3a26e89c0713661e83ce3357ecea143693b5409",
+    "sourceBytes": 3062288,
+    "high": {
+      "file": "runtime-textures/high/6a5e7db86d91/hells/hell-39.webp",
+      "bytes": 500042,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/6a5e7db86d91/hells/hell-39.webp",
+      "bytes": 133994,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-40.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "0779a08e7af20488e281b29cfbe4318bc702bf3171e17f39fe4f40d91ef59c82",
+    "sourceBytes": 2947788,
+    "high": {
+      "file": "runtime-textures/high/0779a08e7af2/hells/hell-40.webp",
+      "bytes": 452780,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/0779a08e7af2/hells/hell-40.webp",
+      "bytes": 113116,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-41.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "dec126f56c3963aaf8f88d61651f101a0ed5a0de2002cf16708403901df42e62",
+    "sourceBytes": 3172636,
+    "high": {
+      "file": "runtime-textures/high/dec126f56c39/hells/hell-41.webp",
+      "bytes": 552134,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/dec126f56c39/hells/hell-41.webp",
+      "bytes": 146376,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-42.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "8344b6e0a52a5db6e05986e7be2d49292fb796e75807890612e26d258c42bbe5",
+    "sourceBytes": 3284955,
+    "high": {
+      "file": "runtime-textures/high/8344b6e0a52a/hells/hell-42.webp",
+      "bytes": 573490,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/8344b6e0a52a/hells/hell-42.webp",
+      "bytes": 154046,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-43.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "18a59d8ecf29677faf3b8f5ff42d5034dfe92702ec6d0863a90c773ef2f4d52e",
+    "sourceBytes": 2959322,
+    "high": {
+      "file": "runtime-textures/high/18a59d8ecf29/hells/hell-43.webp",
+      "bytes": 493268,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/18a59d8ecf29/hells/hell-43.webp",
+      "bytes": 127878,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-44.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "dc3802fc3a7add9aac85b09fcb02804dd2e7829e7b17c7a98cce6d1ea4be8137",
+    "sourceBytes": 3090084,
+    "high": {
+      "file": "runtime-textures/high/dc3802fc3a7a/hells/hell-44.webp",
+      "bytes": 540708,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/dc3802fc3a7a/hells/hell-44.webp",
+      "bytes": 147026,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-45.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "ed1e0b48973dfa6498b8f42dc5080dc2ecbde181d2a1a4445307c71b028b5c23",
+    "sourceBytes": 3152883,
+    "high": {
+      "file": "runtime-textures/high/ed1e0b48973d/hells/hell-45.webp",
+      "bytes": 543992,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/ed1e0b48973d/hells/hell-45.webp",
+      "bytes": 144814,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-46.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "1a12d5fb1499c716763957def50695a9c51a1ca6fba4695dbd94265d6f1f9a7d",
+    "sourceBytes": 2720955,
+    "high": {
+      "file": "runtime-textures/high/1a12d5fb1499/hells/hell-46.webp",
+      "bytes": 381808,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/1a12d5fb1499/hells/hell-46.webp",
+      "bytes": 98458,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-47.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "9f1622513f6a7a91de419194b62a954075b223c6246f853c573db75cf05b661e",
+    "sourceBytes": 2576350,
+    "high": {
+      "file": "runtime-textures/high/9f1622513f6a/hells/hell-47.webp",
+      "bytes": 372016,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/9f1622513f6a/hells/hell-47.webp",
+      "bytes": 111632,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-48.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "7eead128af26632380a66646d6269c79c097c7f6b93036b7df2e4f547cd2521d",
+    "sourceBytes": 2966438,
+    "high": {
+      "file": "runtime-textures/high/7eead128af26/hells/hell-48.webp",
+      "bytes": 476122,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/7eead128af26/hells/hell-48.webp",
+      "bytes": 126574,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-49.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "355d3accd76274086c5c055372b751337a0f5024f3e0871da771f32f1b5adee8",
+    "sourceBytes": 3035854,
+    "high": {
+      "file": "runtime-textures/high/355d3accd762/hells/hell-49.webp",
+      "bytes": 440570,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/355d3accd762/hells/hell-49.webp",
+      "bytes": 120064,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-50.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "8011da752ee11382bcefa4e8e6c4cc4570ff17cebece4a428e7e58a1c308ca1c",
+    "sourceBytes": 2900492,
+    "high": {
+      "file": "runtime-textures/high/8011da752ee1/hells/hell-50.webp",
+      "bytes": 444064,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/8011da752ee1/hells/hell-50.webp",
+      "bytes": 119646,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-51.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "269c0a2206d64659b7a4254309b9e0aaf6ff1cce8e6474d1df29c89efcd44361",
+    "sourceBytes": 3243678,
+    "high": {
+      "file": "runtime-textures/high/269c0a2206d6/hells/hell-51.webp",
+      "bytes": 565024,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/269c0a2206d6/hells/hell-51.webp",
+      "bytes": 150568,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-52.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "806fcf0c3fd73229d2694fbb9032f4c867fafdf481918209e621e8a27d60b918",
+    "sourceBytes": 2789770,
+    "high": {
+      "file": "runtime-textures/high/806fcf0c3fd7/hells/hell-52.webp",
+      "bytes": 441238,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/806fcf0c3fd7/hells/hell-52.webp",
+      "bytes": 130856,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/hell-53.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "9ffa446043203e24002ec5af4fd05dee146ccb0acdc372c1c4911f4888844234",
+    "sourceBytes": 2994689,
+    "high": {
+      "file": "runtime-textures/high/9ffa44604320/hells/hell-53.webp",
+      "bytes": 473284,
+      "width": 1774,
+      "height": 887
+    },
+    "compact": {
+      "file": "runtime-textures/compact/9ffa44604320/hells/hell-53.webp",
+      "bytes": 131032,
+      "width": 1024,
+      "height": 512
+    }
+  },
+  "hells/karma-false-monks-cause.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "42698eecf540ac26512784f26bc62c85d5f48afede92401b580f68f5b67ef19c",
+    "sourceBytes": 2613845,
+    "high": {
+      "file": "runtime-textures/high/42698eecf540/hells/karma-false-monks-cause.webp",
+      "bytes": 347036,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/42698eecf540/hells/karma-false-monks-cause.webp",
+      "bytes": 107942,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "hells/karma-false-monks-hell.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "5c75c47047d7f850af18a8596121de348fc4627606e2a5bb12603db263c8ca0e",
+    "sourceBytes": 3295103,
+    "high": {
+      "file": "runtime-textures/high/5c75c47047d7/hells/karma-false-monks-hell.webp",
+      "bytes": 598960,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/5c75c47047d7/hells/karma-false-monks-hell.webp",
+      "bytes": 187926,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "hells/karma-monastery-cause.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "100e0acfa6ef5abf81c09e8e47bf33915d6e6491c62827f6215ae137fa823a17",
+    "sourceBytes": 3339534,
+    "high": {
+      "file": "runtime-textures/high/100e0acfa6ef/hells/karma-monastery-cause.webp",
+      "bytes": 531880,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/100e0acfa6ef/hells/karma-monastery-cause.webp",
+      "bytes": 168160,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "hells/karma-monastery-hell.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "068a6757c4078c1b8b8de6500d3d2735b102f18b9838a9f8d704010197028a51",
+    "sourceBytes": 3199085,
+    "high": {
+      "file": "runtime-textures/high/068a6757c407/hells/karma-monastery-hell.webp",
+      "bytes": 592502,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/068a6757c407/hells/karma-monastery-hell.webp",
+      "bytes": 180424,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "hells/karma-parents-cause.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "881c33b9e32c05de2daece4defd9bcef424e79f480c9a0d528cd93472d994347",
+    "sourceBytes": 2839407,
+    "high": {
+      "file": "runtime-textures/high/881c33b9e32c/hells/karma-parents-cause.webp",
+      "bytes": 395686,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/881c33b9e32c/hells/karma-parents-cause.webp",
+      "bytes": 123680,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "hells/karma-parents-hell.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "9691f5f9004fd4b5ac33e4ce14b633b30fdd758cd5f381b2cfee8a3a76353948",
+    "sourceBytes": 3223764,
+    "high": {
+      "file": "runtime-textures/high/9691f5f9004f/hells/karma-parents-hell.webp",
+      "bytes": 556426,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/9691f5f9004f/hells/karma-parents-hell.webp",
+      "bytes": 168604,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "hells/karma-sacred-cause.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "82ca87fa3bd3a490d5a3db5514837cac54ebdaa41da3ea7e99cb13a3a93745aa",
+    "sourceBytes": 2884292,
+    "high": {
+      "file": "runtime-textures/high/82ca87fa3bd3/hells/karma-sacred-cause.webp",
+      "bytes": 409310,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/82ca87fa3bd3/hells/karma-sacred-cause.webp",
+      "bytes": 128240,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "hells/karma-sacred-hell.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "f842ff0f2eaf265b05ab77d6944b591692ca4cc922bc5549b39dab28ea336517",
+    "sourceBytes": 3442471,
+    "high": {
+      "file": "runtime-textures/high/f842ff0f2eaf/hells/karma-sacred-hell.webp",
+      "bytes": 630940,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/f842ff0f2eaf/hells/karma-sacred-hell.webp",
+      "bytes": 201050,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "hells/karma-theft-cause.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "6d50615da1a46ea44a1d8102ea2ebfb3169ba5ec1f802b6a37199e0c32a3d039",
+    "sourceBytes": 2734418,
+    "high": {
+      "file": "runtime-textures/high/6d50615da1a4/hells/karma-theft-cause.webp",
+      "bytes": 382628,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/6d50615da1a4/hells/karma-theft-cause.webp",
+      "bytes": 116888,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "hells/karma-theft-hell.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "7214ae37babf01bb30df4c14bb407ad923d836351a4fe500b467bae93eb12458",
+    "sourceBytes": 3115662,
+    "high": {
+      "file": "runtime-textures/high/7214ae37babf/hells/karma-theft-hell.webp",
+      "bytes": 549394,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/7214ae37babf/hells/karma-theft-hell.webp",
+      "bytes": 172666,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "stories/bodhi-foliage-v2.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "34e57817a23fbe4cb6298af74a0b7b20e38c5f17ee7f0fc7824f1266bf4921cf",
+    "sourceBytes": 2431124,
+    "high": {
+      "file": "runtime-textures/high/34e57817a23f/stories/bodhi-foliage-v2.webp",
+      "bytes": 421710,
+      "width": 1536,
+      "height": 1024
+    },
+    "compact": {
+      "file": "runtime-textures/compact/34e57817a23f/stories/bodhi-foliage-v2.webp",
+      "bytes": 221014,
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "stories/brahmin-home.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "a675b6ad401e86456d9137c52821f3928bf5b941151e7668e406c6f8a75da8c9",
+    "sourceBytes": 2652164,
+    "high": {
+      "file": "runtime-textures/high/a675b6ad401e/stories/brahmin-home.webp",
+      "bytes": 366142,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/a675b6ad401e/stories/brahmin-home.webp",
+      "bytes": 105472,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "stories/brahmin-sea.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "9df87e680add4030d92984b29d738875a41f315eb48da682a40f6df304223974",
+    "sourceBytes": 2582015,
+    "high": {
+      "file": "runtime-textures/high/9df87e680add/stories/brahmin-sea.webp",
+      "bytes": 347232,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/9df87e680add/stories/brahmin-sea.webp",
+      "bytes": 99972,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "stories/brahmin-temple.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "2a38872faf6ba543f918f8623948d82a9a0eafccf9005ae7a6726931c91f985f",
+    "sourceBytes": 3213518,
+    "high": {
+      "file": "runtime-textures/high/2a38872faf6b/stories/brahmin-temple.webp",
+      "bytes": 554576,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/2a38872faf6b/stories/brahmin-temple.webp",
+      "bytes": 170660,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "stories/elder-vow.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "709358463615d3918b32075904511dea97c5d8ec753e853f4e6c78f8f8dfe47e",
+    "sourceBytes": 3449016,
+    "high": {
+      "file": "runtime-textures/high/709358463615/stories/elder-vow.webp",
+      "bytes": 640984,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/709358463615/stories/elder-vow.webp",
+      "bytes": 203648,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "stories/garden-environment-v2.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "89b900c996959b154f28b90502b89db22b5065dd8845756ad72a013d75166cf4",
+    "sourceBytes": 3788356,
+    "high": {
+      "file": "runtime-textures/high/89b900c99695/stories/garden-environment-v2.webp",
+      "bytes": 735660,
+      "width": 2172,
+      "height": 724
+    },
+    "compact": {
+      "file": "runtime-textures/compact/89b900c99695/stories/garden-environment-v2.webp",
+      "bytes": 152578,
+      "width": 1024,
+      "height": 341
+    }
+  },
+  "stories/home-environment-v2.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "04234d301a3ed6477c1c6e37e4523be2e66cfae62fedb1165e26b185aed4804c",
+    "sourceBytes": 3236255,
+    "high": {
+      "file": "runtime-textures/high/04234d301a3e/stories/home-environment-v2.webp",
+      "bytes": 574736,
+      "width": 2172,
+      "height": 724
+    },
+    "compact": {
+      "file": "runtime-textures/compact/04234d301a3e/stories/home-environment-v2.webp",
+      "bytes": 105034,
+      "width": 1024,
+      "height": 341
+    }
+  },
+  "stories/sea-concept-v3.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "ed09ff089dd76bd690c93f5677a8b557f57a5f4b95856a462edb8e4d40c32029",
+    "sourceBytes": 3103053,
+    "high": {
+      "file": "runtime-textures/high/ed09ff089dd7/stories/sea-concept-v3.webp",
+      "bytes": 504254,
+      "width": 1672,
+      "height": 941
+    },
+    "compact": {
+      "file": "runtime-textures/compact/ed09ff089dd7/stories/sea-concept-v3.webp",
+      "bytes": 157866,
+      "width": 1024,
+      "height": 576
+    }
+  },
+  "stories/sea-environment-v3.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "f88ef8c60f991e6c083d190e0be6264d47e8f5c9227b4e5b847a29e51abd0984",
+    "sourceBytes": 2346819,
+    "high": {
+      "file": "runtime-textures/high/f88ef8c60f99/stories/sea-environment-v3.webp",
+      "bytes": 299264,
+      "width": 2172,
+      "height": 724
+    },
+    "compact": {
+      "file": "runtime-textures/compact/f88ef8c60f99/stories/sea-environment-v3.webp",
+      "bytes": 59396,
+      "width": 1024,
+      "height": 341
+    }
+  },
+  "stories/shrine-environment-v2.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "76c8f7d35588934f2adc344c12f79376f61923df873276764aa6dbf7c1772d64",
+    "sourceBytes": 3405675,
+    "high": {
+      "file": "runtime-textures/high/76c8f7d35588/stories/shrine-environment-v2.webp",
+      "bytes": 618076,
+      "width": 2172,
+      "height": 724
+    },
+    "compact": {
+      "file": "runtime-textures/compact/76c8f7d35588/stories/shrine-environment-v2.webp",
+      "bytes": 121086,
+      "width": 1024,
+      "height": 341
+    }
+  },
+  "textures/celestial-cloud.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "31468a0ccf17b510bfe02824674fc14cc656f3149889b3509c691ef89eb412d5",
+    "sourceBytes": 1256883,
+    "high": {
+      "file": "runtime-textures/high/31468a0ccf17/textures/celestial-cloud.webp",
+      "bytes": 893786,
+      "width": 2172,
+      "height": 724
+    },
+    "compact": {
+      "file": "runtime-textures/compact/31468a0ccf17/textures/celestial-cloud.webp",
+      "bytes": 334460,
+      "width": 1280,
+      "height": 427
+    }
+  },
+  "textures/lotus-botanical.png": {
+    "recipe": "webp-v1-m3-lossless45-high90-compact82",
+    "sourceSha256": "ac37b5d7686d4e89ee6efdcb01e62364ec1f78d5f1469964eeecfaca70c61bee",
+    "sourceBytes": 1558436,
+    "high": {
+      "file": "runtime-textures/high/ac37b5d7686d/textures/lotus-botanical.webp",
+      "bytes": 497754,
+      "width": 2172,
+      "height": 724
+    },
+    "compact": {
+      "file": "runtime-textures/compact/ac37b5d7686d/textures/lotus-botanical.webp",
+      "bytes": 116068,
+      "width": 1024,
+      "height": 341
+    }
+  }
+}

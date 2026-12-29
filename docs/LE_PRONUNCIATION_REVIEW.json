@@ -1,0 +1,491 @@
+{
+  "reviewDate": "2026-12-08",
+  "scope": "固定经文底本中全部乐字；按用户指定注音图逐处核对，仅影响配音输入。注音本与底本的文字差异不引入原文。",
+  "counts": {
+    "yào": 5,
+    "yuè": 2,
+    "lè": 41
+  },
+  "occurrences": [
+    {
+      "chapter": 1,
+      "sentence": 4,
+      "segmentId": "dz01-pT13p0777c1205-c0048",
+      "charOffset": 37,
+      "context": "众生，知苦乐法，各遣侍",
+      "reading": "yào",
+      "sourceImage": "page-0-008.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169.html"
+    },
+    {
+      "chapter": 1,
+      "sentence": 10,
+      "segmentId": "dz01-pT13p0777c2705-c0040",
+      "charOffset": 22,
+      "context": "率陀天、化乐天、他化自",
+      "reading": "lè",
+      "sourceImage": "page-0-009.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169.html"
+    },
+    {
+      "chapter": 1,
+      "sentence": 131,
+      "segmentId": "dz01-pT13p0778c2311-c0570",
+      "charOffset": 23,
+      "context": "此日悉得受乐，俱同生讫",
+      "reading": "lè",
+      "sourceImage": "page-0-014.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169.html"
+    },
+    {
+      "chapter": 2,
+      "sentence": 10,
+      "segmentId": "dz02-pT13p0779c0116-c0028",
+      "charOffset": 81,
+      "context": "死，至涅槃乐。",
+      "reading": "lè",
+      "sourceImage": "page-0-016.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169.html"
+    },
+    {
+      "chapter": 4,
+      "sentence": 12,
+      "segmentId": "dz04-pT13p0780c0209-c0185",
+      "charOffset": 15,
+      "context": "苦，令是安乐，得至菩提",
+      "reading": "lè",
+      "sourceImage": "page-0-021.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169.html"
+    },
+    {
+      "chapter": 4,
+      "sentence": 46,
+      "segmentId": "dz04-pT13p0781b0302-c0093",
+      "charOffset": 50,
+      "context": "诸天受胜妙乐。若天福尽",
+      "reading": "lè",
+      "sourceImage": "page-0-023.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169.html"
+    },
+    {
+      "chapter": 4,
+      "sentence": 56,
+      "segmentId": "dz04-pT13p0781b2501-c0005",
+      "charOffset": 8,
+      "context": "，世尊！愿乐欲闻。」",
+      "reading": "yào",
+      "sourceImage": "page-0-024.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169.html"
+    },
+    {
+      "chapter": 6,
+      "sentence": 3,
+      "segmentId": "dz06-pT13p0782b2101-c0104",
+      "charOffset": 39,
+      "context": "生，证涅槃乐。」",
+      "reading": "lè",
+      "sourceImage": "page-1-038.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 6,
+      "sentence": 13,
+      "segmentId": "dz06-pT13p0782c0612-c0012",
+      "charOffset": 1,
+      "context": "愿乐欲闻。」",
+      "reading": "yào",
+      "sourceImage": "page-1-038.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 6,
+      "sentence": 28,
+      "segmentId": "dz06-pT13p0782c2704-c0007",
+      "charOffset": 20,
+      "context": "前，作诸伎乐，及歌咏赞",
+      "reading": "yuè",
+      "sourceImage": "page-1-039.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 6,
+      "sentence": 39,
+      "segmentId": "dz06-pT13p0783a1314-c0007",
+      "charOffset": 70,
+      "context": "苦，惨凄不乐者，此皆是",
+      "reading": "lè",
+      "sourceImage": "page-1-040.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 6,
+      "sentence": 65,
+      "segmentId": "dz06-pT13p0783b1907-c0080",
+      "charOffset": 21,
+      "context": "得解脱，安乐易养，寿命",
+      "reading": "lè",
+      "sourceImage": "page-1-042.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 6,
+      "sentence": 66,
+      "segmentId": "dz06-pT13p0783b1907-c0110",
+      "charOffset": 10,
+      "context": "者，转增安乐，及与寿命",
+      "reading": "lè",
+      "sourceImage": "page-1-042.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 6,
+      "sentence": 76,
+      "segmentId": "dz06-pT13p0783c0605-c0047",
+      "charOffset": 38,
+      "context": "现在殊妙安乐，未来之世",
+      "reading": "lè",
+      "sourceImage": "page-1-042.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 7,
+      "sentence": 13,
+      "segmentId": "dz07-pT13p0784a0509-c0147",
+      "charOffset": 39,
+      "context": "天，受胜妙乐，现在眷属",
+      "reading": "lè",
+      "sourceImage": "page-1-044.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 8,
+      "sentence": 37,
+      "segmentId": "dz08-pT13p0785a0513-c0149",
+      "charOffset": 28,
+      "context": "道，令得安乐，而语之言",
+      "reading": "lè",
+      "sourceImage": "page-1-048.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 8,
+      "sentence": 46,
+      "segmentId": "dz08-pT13p0785a1904-c0000",
+      "charOffset": 28,
+      "context": "中，令受妙乐。",
+      "reading": "lè",
+      "sourceImage": "page-1-048.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 8,
+      "sentence": 74,
+      "segmentId": "dz08-pT13p0785b1502-c0036",
+      "charOffset": 17,
+      "context": "母，得大安乐，利益眷属",
+      "reading": "lè",
+      "sourceImage": "page-1-050.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 8,
+      "sentence": 76,
+      "segmentId": "dz08-pT13p0785b1502-c0080",
+      "charOffset": 12,
+      "context": "酒食肉，歌乐弦管，能令",
+      "reading": "yuè",
+      "sourceImage": "page-1-050.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 8,
+      "sentence": 76,
+      "segmentId": "dz08-pT13p0785b1502-c0080",
+      "charOffset": 24,
+      "context": "母，不得安乐。",
+      "reading": "lè",
+      "sourceImage": "page-1-050.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 8,
+      "sentence": 79,
+      "segmentId": "dz08-pT13p0785b2007-c0027",
+      "charOffset": 19,
+      "context": "母，使令安乐，而得利益",
+      "reading": "lè",
+      "sourceImage": "page-1-050.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 8,
+      "sentence": 80,
+      "segmentId": "dz08-pT13p0785b2007-c0053",
+      "charOffset": 7,
+      "context": "之人，见安乐故，便合设",
+      "reading": "lè",
+      "sourceImage": "page-1-050.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 8,
+      "sentence": 92,
+      "segmentId": "dz08-pT13p0785c0814-c0030",
+      "charOffset": 31,
+      "context": "脱，永得安乐。」",
+      "reading": "lè",
+      "sourceImage": "page-1-051.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 8,
+      "sentence": 94,
+      "segmentId": "dz08-pT13p0785c1201-c0006",
+      "charOffset": 28,
+      "context": "时，俱得安乐。",
+      "reading": "lè",
+      "sourceImage": "page-1-051.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 8,
+      "sentence": 100,
+      "segmentId": "dz08-pT13p0785c1502-c0081",
+      "charOffset": 3,
+      "context": "劫名安乐，世界名净",
+      "reading": "lè",
+      "sourceImage": "page-1-051.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 9,
+      "sentence": 23,
+      "segmentId": "dz09-pT13p0786a1602-c0016",
+      "charOffset": 26,
+      "context": "天，受胜妙乐。",
+      "reading": "lè",
+      "sourceImage": "page-1-053.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 9,
+      "sentence": 25,
+      "segmentId": "dz09-pT13p0786a1805-c0025",
+      "charOffset": 27,
+      "context": "上，受胜妙乐。",
+      "reading": "lè",
+      "sourceImage": "page-1-053.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_1.html"
+    },
+    {
+      "chapter": 10,
+      "sentence": 10,
+      "segmentId": "dz10-pT13p0786b1815-c0006",
+      "charOffset": 7,
+      "context": "疑是事，愿乐欲闻。」",
+      "reading": "yào",
+      "sourceImage": "page-2-063.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 10,
+      "sentence": 19,
+      "segmentId": "dz10-pT13p0786b2815-c0056",
+      "charOffset": 17,
+      "context": "身，受胜妙乐。",
+      "reading": "lè",
+      "sourceImage": "page-2-064.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 10,
+      "sentence": 28,
+      "segmentId": "dz10-pT13p0786c1207-c0007",
+      "charOffset": 51,
+      "context": "具，使令安乐。",
+      "reading": "lè",
+      "sourceImage": "page-2-064.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 10,
+      "sentence": 37,
+      "segmentId": "dz10-pT13p0786c2110-c0054",
+      "charOffset": 55,
+      "context": "天，受胜妙乐。",
+      "reading": "lè",
+      "sourceImage": "page-2-065.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 10,
+      "sentence": 49,
+      "segmentId": "dz10-pT13p0787a0803-c0062",
+      "charOffset": 25,
+      "context": "中，受上妙乐。",
+      "reading": "lè",
+      "sourceImage": "page-2-066.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 10,
+      "sentence": 50,
+      "segmentId": "dz10-pT13p0787a0803-c0089",
+      "charOffset": 24,
+      "context": "，即三生受乐，舍一得万",
+      "reading": "lè",
+      "sourceImage": "page-2-066.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 11,
+      "sentence": 41,
+      "segmentId": "dz11-pT13p0787b0807-c0218",
+      "charOffset": 12,
+      "context": "海，证涅槃乐。",
+      "reading": "lè",
+      "sourceImage": "page-2-067.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 12,
+      "sentence": 14,
+      "segmentId": "dz12-pT13p0787c1705-c0021",
+      "charOffset": 67,
+      "context": "天，具受妙乐，因果将熟",
+      "reading": "lè",
+      "sourceImage": "page-2-069.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 12,
+      "sentence": 19,
+      "segmentId": "dz12-pT13p0787c2410-c0012",
+      "charOffset": 1,
+      "context": "愿乐欲闻。」",
+      "reading": "yào",
+      "sourceImage": "page-2-069.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 12,
+      "sentence": 22,
+      "segmentId": "dz12-pT13p0787c2506-c0041",
+      "charOffset": 50,
+      "context": "福，受大快乐，永不堕三",
+      "reading": "lè",
+      "sourceImage": "page-2-069.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 12,
+      "sentence": 29,
+      "segmentId": "dz12-pT13p0788a0308-c0158",
+      "charOffset": 42,
+      "context": "天，受胜妙乐，一切罪障",
+      "reading": "lè",
+      "sourceImage": "page-2-070.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 12,
+      "sentence": 36,
+      "segmentId": "dz12-pT13p0788a1404-c0130",
+      "charOffset": 53,
+      "context": "中；受胜妙乐者，即承斯",
+      "reading": "lè",
+      "sourceImage": "page-2-071.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 12,
+      "sentence": 36,
+      "segmentId": "dz12-pT13p0788a1404-c0130",
+      "charOffset": 70,
+      "context": "因，受无量乐。",
+      "reading": "lè",
+      "sourceImage": "page-2-071.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 12,
+      "sentence": 61,
+      "segmentId": "dz12-pT13p0788b2715-c0095",
+      "charOffset": 15,
+      "context": "灭，即得安乐，衣食丰溢",
+      "reading": "lè",
+      "sourceImage": "page-2-072.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 12,
+      "sentence": 61,
+      "segmentId": "dz12-pT13p0788b2715-c0095",
+      "charOffset": 32,
+      "context": "中，悉皆安乐。",
+      "reading": "lè",
+      "sourceImage": "page-2-073.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 12,
+      "sentence": 64,
+      "segmentId": "dz12-pT13p0788c0502-c0064",
+      "charOffset": 31,
+      "context": "卧，永保安乐。",
+      "reading": "lè",
+      "sourceImage": "page-2-073.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 12,
+      "sentence": 70,
+      "segmentId": "dz12-pT13p0788c1014-c0055",
+      "charOffset": 26,
+      "context": "劫，永受安乐。」",
+      "reading": "lè",
+      "sourceImage": "page-2-073.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 12,
+      "sentence": 90,
+      "segmentId": "dz12-lgT13p0788c1601-c0529",
+      "charOffset": 30,
+      "context": "养百千受妙乐，若能以此",
+      "reading": "lè",
+      "sourceImage": "page-2-074.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 13,
+      "sentence": 21,
+      "segmentId": "dz13-pT13p0789b0611-c0221",
+      "charOffset": 23,
+      "context": "天，受胜妙乐。」",
+      "reading": "lè",
+      "sourceImage": "page-2-076.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 13,
+      "sentence": 41,
+      "segmentId": "dz13-pT13p0789c0317-c0208",
+      "charOffset": 6,
+      "context": "八者眷属欢乐，十九者诸",
+      "reading": "lè",
+      "sourceImage": "page-2-077.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    },
+    {
+      "chapter": 13,
+      "sentence": 41,
+      "segmentId": "dz13-pT13p0789c0317-c0208",
+      "charOffset": 40,
+      "context": "二者夜梦安乐，二十三者",
+      "reading": "lè",
+      "sourceImage": "page-2-077.jpg",
+      "sourceUrl": "https://fodizi.net/fojing/23/7169_2.html"
+    }
+  ]
+}

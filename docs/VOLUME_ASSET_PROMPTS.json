@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-07",
+  "assets": [
+    {
+      "id": "principal-rear",
+      "file": "apps/web/public/cast/principal-rear.png",
+      "mode": "内置图像工具，根据现有正面补充背面或侧面",
+      "prompt": "Use case: identity-preserve. Asset type: rear-view texture atlas for the existing illustrated characters in a 3D Buddhist scene. The attached image is the exact reference for identities, colors, poses, garments, props and mounts. Create a REAR VIEW counterpart of all eight figures, in exactly the same 4 columns by 2 rows layout and equal-sized cells. Same full-body heights, lotus bases and cell framing as reference, generous transparent padding between cells. Every figure faces AWAY from the viewer. Preserve realistic painted/anime cloth texture and fine gold decoration, not stone sculptures, not dolls. Row1 left-to-right: standing Shakyamuni in golden yellow robe with green edging, dark curled hair; Manjushri on a teal lion with sword and lotus book, show backs of both rider and lion; shaven-headed Kshitigarbha monk in red patterned kashaya and ivory underrobe carrying staff and jewel, seen from back; white-veiled Guanyin, long flowing translucent white robes and jade-green accents, seen from back. Row2: lavender-robed Samantabhadra on a white elephant, rear of both; princely Maitreya with tower crown and saffron green robes; Akasagarbha in deep blue violet ornate robes with crown and lotus jewels; Maya in rose sari and green edging, palms joined, from rear. NO visible front-facing faces, NO duplicated front views. Anatomy and proportions match reference. Retain each figure and its mount fully inside its cell. Absolutely no text, labels, grid lines, halo disks or scenery. True transparent background, no colored backgrounds or added cast shadow.",
+      "reference": "./apps/web/public/cast/principal.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a249ec-852a-7f20-bacc-6c957bac2e17/exec-49db9920-5dd0-45bd-a629-67457b3154b5.png"
+    },
+    {
+      "id": "wudu-rear",
+      "file": "apps/web/public/cast/wudu-rear.png",
+      "mode": "内置图像工具，根据现有正面补充背面或侧面",
+      "prompt": "Use case: identity-preserve. Asset type: rear-view full-body character texture for a 3D figure. Reference is a sheet of twelve ghost kings; use ONLY the FIRST character at top left: Wudu, the calm blue-green long-haired guardian with gold crown, teal blue embroidered robe, ivory patterned sleeves and gold shoulder armor, hands joined in reverence. Produce this SAME character in a strict full-body BACK VIEW, facing away, with the same upright pose and body proportions. Elaborate gold embroidered armor, flowing teal cloak, long dark teal hair down the back, ivory brocade sleeve backs, richly textured cloth. Chinese Buddhist hand-painted anime look matching the reference, living person not a statue, no stone, not a toy. Center one figure alone, the complete crown to feet visible with 8 percent padding all around. Rear view only, no front-facing face, no extra character. True transparent background. No text, no halo, no background, no ground shadow.",
+      "reference": "./apps/web/public/cast/ghosts-1.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a249ec-852a-7f20-bacc-6c957bac2e17/exec-7ead4e0b-9052-4e90-ba8c-247f6e9a2184.png"
+    },
+    {
+      "id": "principal-profile",
+      "file": "apps/web/public/cast/principal-profile.png",
+      "mode": "内置图像工具，根据现有正面补充背面或侧面",
+      "prompt": "Use case: identity-preserve. Asset type: exact SIDE PROFILE texture atlas for 3D painted figures. The supplied image is the identity, costume, color, pose and cell-layout reference. Render all EIGHT same characters in a strict orthographic 90 degree SIDE VIEW, nose pointing RIGHT, same 4 columns x 2 rows, equal cells and full figure height. Preserve beautiful living painted anime faces, delicate skin and rich gold silk, no sculpture look. All human faces strictly in profile, one eye visible, nose silhouette pointing right. Row one: standing Shakyamuni yellow robe green edges pink lotus black curled hair; Manjushri and teal lion both side view sword lotus book; shaven Kshitigarbha red/ivory monk robes staff/jewel; white flowing Guanyin willow/vase. Row two: Samantabhadra lavender robe seated on white elephant, both profile; princely Maitreya saffron/green; Akasagarbha deep blue/violet, lotus jewels; Maya rose/green sari palms joined. Retain lotus bases, complete crowns, mounts and full bodies. Match each figure's vertical placement to its reference cell. Figure column widths comfortably fit their cell with padding. NO frontal or three-quarter faces. No extra characters, no text, no halos, no scene, no grid lines. True transparent background and no background glow.",
+      "reference": "./apps/web/public/cast/principal.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a249ec-852a-7f20-bacc-6c957bac2e17/exec-e66ee370-466c-473f-8c82-287562cb4cb5.png"
+    },
+    {
+      "id": "wudu-profile",
+      "file": "apps/web/public/cast/wudu-profile.png",
+      "mode": "内置图像工具，根据现有正面补充背面或侧面",
+      "prompt": "Use case: identity-preserve. Asset type: full body orthographic SIDE PROFILE character texture for 3D. Use ONLY the FIRST TOP LEFT figure of the supplied atlas: Wudu, calm youthful guardian with teal long hair, gold crown, gold shoulder armor, teal gold brocade robe and long ivory embroidered sleeves, palms joined. Render this exact character in strict 90 degree SIDE VIEW facing RIGHT, one eye visible and the nose projecting to right. Living painted anime person, fine face, hair and silk cloth details; not a statue. Same costume, colors, full body pose and proportions; entire crown to feet visible with 6 percent padding. Single figure only. True transparent background, no glow, halo, scenery, text or shadow. Do not include other figures from reference.",
+      "reference": "./apps/web/public/cast/ghosts-1.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a249ec-852a-7f20-bacc-6c957bac2e17/exec-7e30e9af-c15f-44c8-8c8d-aa2e2d7433ba.png"
+    }
+  ]
+}

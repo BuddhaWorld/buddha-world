@@ -1,0 +1,334 @@
+{
+  "version": 1,
+  "scope": "依据两段不同视频及一张图片逐个制作实体角色。视频背面未出现处属于艺术补全。",
+  "sources": [
+    {
+      "id": "video-1",
+      "fileName": "bili-2026-12-09-01-41-50-GMT-8.MP4",
+      "durationSeconds": 30.15,
+      "note": "两处同名文件为相同内容，只计一段视频。"
+    },
+    {
+      "id": "video-2",
+      "fileName": "ScreenRecording_12-10-2026 08-18-27_1.MP4",
+      "durationSeconds": 87.79
+    },
+    {
+      "id": "image",
+      "fileName": "IMG_-429082028.jpg"
+    }
+  ],
+  "acceptance": [
+    "完整体积与真实背面",
+    "面容及手指对位，无重影和裸灰",
+    "正侧背服装连续，无大面积拉伸",
+    "法器与手部接触合理",
+    "中性及暖光下材质可读",
+    "移动端载入和模型文件实际解码通过"
+  ],
+  "characters": [
+    {
+      "id": "shakyamuni",
+      "name": "释迦牟尼佛",
+      "sourceId": "video-1",
+      "timeSeconds": 1,
+      "visualAnchor": "白金袈裟、黑色螺发、说法手、盘坐莲台",
+      "status": "native-model-under-review",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "maya",
+      "name": "摩耶夫人",
+      "sourceId": "video-1",
+      "timeSeconds": 2,
+      "visualAnchor": "乳白金衣、发冠、端坐莲座",
+      "status": "front-back-ready",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "monk-left",
+      "name": "左侧侍者",
+      "sourceId": "video-1",
+      "timeSeconds": 1,
+      "visualAnchor": "剃发、灰白袈裟、持长柄法器；身份未标注",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "monk-right",
+      "name": "右侧侍者",
+      "sourceId": "video-1",
+      "timeSeconds": 1,
+      "visualAnchor": "年长剃发、米金袈裟、站姿；身份未标注",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "manjushri",
+      "name": "文殊菩萨",
+      "sourceId": "video-1",
+      "timeSeconds": 5,
+      "visualAnchor": "青绿长衣、金冠、红莲、年轻面容",
+      "status": "native-model-under-review",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "samantabhadra",
+      "name": "普贤菩萨",
+      "sourceId": "video-1",
+      "timeSeconds": 5,
+      "visualAnchor": "深红长衣、金冠、乳白如意",
+      "status": "front-back-ready",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "virudhaka",
+      "name": "持剑天王（增长天王）",
+      "sourceId": "video-1",
+      "timeSeconds": 10,
+      "visualAnchor": "蓝灰面、黑须、金甲、横持金剑",
+      "status": "native-model-under-review",
+      "identityNote": "四天王单名按持物惯例映射；视频只标四大天王。",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "dhritarashtra",
+      "name": "持琵琶天王（持国天王）",
+      "sourceId": "video-1",
+      "timeSeconds": 10,
+      "visualAnchor": "暖色面、金冠金甲、红褐披帛、琵琶",
+      "status": "reference-only",
+      "identityNote": "四天王单名按持物惯例映射；视频只标四大天王。",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "vaisravana",
+      "name": "持伞天王（多闻天王）",
+      "sourceId": "video-1",
+      "timeSeconds": 10,
+      "visualAnchor": "青绿面、胡须、金甲与长伞",
+      "status": "reference-only",
+      "identityNote": "四天王单名按持物惯例映射；视频只标四大天王。",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "virupaksha",
+      "name": "持龙天王（广目天王）",
+      "sourceId": "video-1",
+      "timeSeconds": 10,
+      "visualAnchor": "赤色面、黑须、金甲、盘龙",
+      "status": "reference-only",
+      "identityNote": "四天王单名按持物惯例映射；视频只标四大天王。",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "puguang",
+      "name": "普广菩萨",
+      "sourceId": "video-1",
+      "timeSeconds": 14,
+      "visualAnchor": "浅蓝长衣、金冠、合掌",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "jianlao",
+      "name": "坚牢地神",
+      "sourceId": "video-1",
+      "timeSeconds": 14,
+      "visualAnchor": "褐金衣裙、高发髻、女性面容、合掌",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "yama",
+      "name": "阎罗天子",
+      "sourceId": "video-1",
+      "timeSeconds": 16,
+      "visualAnchor": "深色金纹王服、冠冕、长须、合掌",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "zhuming",
+      "name": "主命鬼王",
+      "sourceId": "video-1",
+      "timeSeconds": 16,
+      "visualAnchor": "深青铠甲、尖冠、长须、合掌",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "edu",
+      "name": "恶毒鬼王",
+      "sourceId": "video-1",
+      "timeSeconds": 16,
+      "visualAnchor": "暗红皮肤、尖角冠、兽纹甲、合掌",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "guanyin",
+      "name": "观世音菩萨",
+      "sourceId": "video-1",
+      "timeSeconds": 20,
+      "visualAnchor": "白色垂纱、发冠、净瓶和杨柳",
+      "status": "native-model-under-review",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "akasagarbha",
+      "name": "虚空藏菩萨",
+      "sourceId": "video-1",
+      "timeSeconds": 20,
+      "visualAnchor": "淡紫衣、金冠、长剑、飘带",
+      "status": "front-back-ready",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "ksitigarbha-crowned",
+      "name": "地藏菩萨·冠服",
+      "sourceId": "video-2",
+      "timeSeconds": 76,
+      "visualAnchor": "红金袈裟、高冠、锡杖、宝珠；第一段24秒起亦见",
+      "status": "native-model-under-review",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "ksitigarbha",
+      "name": "地藏菩萨·青蓝僧衣",
+      "sourceId": "image",
+      "timeSeconds": null,
+      "visualAnchor": "剃发、青蓝金缘衣、璎珞、锡杖、透明宝珠、莲台",
+      "status": "native-model-under-review",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "elder",
+      "name": "长者子",
+      "sourceId": "video-2",
+      "timeSeconds": 16,
+      "visualAnchor": "年轻黑发男子、深色长袍、合掌",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "lion-buddha",
+      "name": "师子奋迅具足万行如来",
+      "sourceId": "video-2",
+      "timeSeconds": 9,
+      "visualAnchor": "深红袈裟、黑色螺发、盘坐白莲",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "brahmin",
+      "name": "婆罗门女",
+      "sourceId": "video-2",
+      "timeSeconds": 27,
+      "visualAnchor": "年轻女子、黑长发、白与淡青衣、合掌；32秒寺中背面",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "wudu",
+      "name": "无毒鬼王",
+      "sourceId": "video-2",
+      "timeSeconds": 27,
+      "visualAnchor": "暗色尖角甲、深灰面、合掌；部分身体被遮挡",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "flower-buddha",
+      "name": "觉华定自在王如来",
+      "sourceId": "video-2",
+      "timeSeconds": 32,
+      "visualAnchor": "寺内坐像、金色胸颈、赭红袈裟、莲座",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "king-red",
+      "name": "两王故事·红衣国王",
+      "sourceId": "video-2",
+      "timeSeconds": 50,
+      "visualAnchor": "年轻男子、红金王袍、金冠；视频标邻国王，须对照原文核定角色",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "king-ivory",
+      "name": "两王故事·白衣国王",
+      "sourceId": "video-2",
+      "timeSeconds": 50,
+      "visualAnchor": "年轻男子、乳白金纹王袍、金冠；视频标小国王，须对照原文核定角色",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "guangmu",
+      "name": "光目女",
+      "sourceId": "video-2",
+      "timeSeconds": 60,
+      "visualAnchor": "蓝色长衣、黑发、供钵／合掌；65秒抱婴儿",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "arhat",
+      "name": "光目故事中的罗汉",
+      "sourceId": "video-2",
+      "timeSeconds": 60,
+      "visualAnchor": "年长剃发、褐橙袈裟、露右肩、托钵",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "guangmu-child",
+      "name": "光目母转生婴儿",
+      "sourceId": "video-2",
+      "timeSeconds": 65,
+      "visualAnchor": "布巾襁褓、在光目怀中；面容未足够清楚",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    },
+    {
+      "id": "buddha-4",
+      "name": "清净莲华目如来",
+      "sourceId": "video-2",
+      "timeSeconds": 65,
+      "visualAnchor": "供案上彩绘佛像：黑发、青色与金色袈裟、粉莲",
+      "status": "reference-only",
+      "identityNote": "",
+      "expression": "慈祥微笑"
+    }
+  ],
+  "currentScope": "十美元预算内的主要角色测试与精修，其他角色保留参考清单。",
+  "budgetMaxUsd": 10,
+  "expressionRule": "所有角色统一慈祥、自然的闭唇微笑，包括天王及冠服地藏；不保留愤怒、严峻或苦相。"
+}

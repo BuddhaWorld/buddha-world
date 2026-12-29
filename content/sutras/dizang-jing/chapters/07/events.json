@@ -1,0 +1,42 @@
+[
+  {
+    "id": "event-ch07-burden",
+    "sectionId": "ch07-burden",
+    "radiance": 0.35
+  },
+  {
+    "id": "event-ch07-merit",
+    "sectionId": "ch07-merit",
+    "radiance": 0.35
+  },
+  {
+    "id": "event-ch07-no-killing",
+    "sectionId": "ch07-no-killing",
+    "radiance": 0.3
+  },
+  {
+    "id": "event-ch07-question",
+    "sectionId": "ch07-question",
+    "radiance": 0.35
+  },
+  {
+    "id": "event-ch07-answer",
+    "sectionId": "ch07-answer",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch07-self-practice",
+    "sectionId": "ch07-self-practice",
+    "radiance": 0.35
+  },
+  {
+    "id": "event-ch07-offering",
+    "sectionId": "ch07-offering",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch07-awakening",
+    "sectionId": "ch07-awakening",
+    "radiance": 0.6
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "king-sarvajna",
+    "name": "发愿早成佛的国王",
+    "category": "经中人物",
+    "aliases": [
+      "一切智成就如来往昔国王"
+    ],
+    "chapters": [
+      4
+    ],
+    "passages": [
+      {
+        "chapter": 4,
+        "paragraph": "pT13p0780c0209",
+        "excerpt": "一王發願，早成佛道，當度是輩，令使無餘。"
+      },
+      {
+        "chapter": 4,
+        "paragraph": "pT13p0780c1214",
+        "excerpt": "一王發願早成佛者，即一切智成就如來是。"
+      }
+    ],
+    "appearance": "无须青年国王，青绿与象牙白金绣衣、王冠，举掌与邻国王议论。",
+    "identity": "第四品两王故事中，愿早成佛再度尽众生者；经文说明后来是一切智成就如来。与地藏往昔发愿国王区分。",
+    "evidence": "艺术设定",
+    "note": "未出家为国王时不使用佛发髻或佛光。脸型、衣饰与年龄为叙事区分而设计，不是经文规定的定相。",
+    "references": [
+      "sutra"
+    ],
+    "art": {
+      "atlas": "ch04-king-sarvajna",
+      "cell": 0,
+      "columns": 1,
+      "rows": 1,
+      "file": "cast/ch04-king-sarvajna.png"
+    }
+  },
+  {
+    "id": "guangmu-child",
+    "name": "婢子（光目母转生）",
+    "category": "经中人物",
+    "aliases": [
+      "光目母转生婢子"
+    ],
+    "chapters": [
+      4
+    ],
+    "passages": [
+      {
+        "chapter": 4,
+        "paragraph": "pT13p0781a0311",
+        "excerpt": "其後家內，婢生一子，未滿三日，而乃言說，稽首悲泣，告於光目："
+      },
+      {
+        "chapter": 4,
+        "paragraph": "pT13p0781a2807",
+        "excerpt": "光目母者，即解脫菩薩是。"
+      }
+    ],
+    "appearance": "襁褓中的新生婴儿，卧于浅藤篮，乳白衣被、自然面容。",
+    "identity": "经文中的婢子是光目家内婢女所生之子，自述是光目亡母转生；后来揭示光目母是解脱菩萨往昔身份。",
+    "evidence": "艺术设定",
+    "note": "仅依据经文婴儿身份绘制，不用成年菩萨面容冒充婴儿。藤篮、衣被颜色和表情属于艺术表达。",
+    "references": [
+      "sutra"
+    ],
+    "art": {
+      "atlas": "ch04-guangmu-child",
+      "cell": 0,
+      "columns": 1,
+      "rows": 1,
+      "file": "cast/ch04-guangmu-child.png"
+    }
+  }
+]

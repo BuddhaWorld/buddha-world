@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const hash=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const manifestFile='apps/web/public/soundscapes/manifest.json',manifest=read(manifestFile);
+const registryFile='packages/shared-assets/registry.json',registry=read(registryFile);
+const files=[manifestFile,'scripts/build-sacred-soundscape.py',...manifest.tracks.map(s=>'apps/web/public'+s.src),'apps/web/public'+manifest.bed.src];
+const asset={id:'sixteen-sacred-soundscapes-v1',version:1,source:'依固定底本第一品第七、八句十六种音声名目创作；本项目程序合成，固定随机种子，无第三方录音或网络采样。',license:'本项目原创声音设计，随项目使用；无外部音源授权依赖。',creator:'本项目',artistic:manifest.artistic,file:manifestFile,files,sha256:Object.fromEntries(files.map(f=>[f,hash(f)])),usedBy:['dizang-reading','participatory-ceremony'],promptRecord:'docs/SACRED_SOUNDS.md',placeholder:false};
+const index=registry.findIndex(a=>a.id===asset.id);if(index<0)registry.push(asset);else registry[index]=asset;
+fs.writeFileSync(registryFile,JSON.stringify(registry,null,2)+'\n');
+console.log('已登记十六种音声与法会底韵。');

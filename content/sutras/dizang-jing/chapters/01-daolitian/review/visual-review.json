@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-06T17:31:40.029Z",
+  "mode": "本地预览，没有部署",
+  "screenshots": [
+    "巨构法会定稿",
+    "立体人物背面",
+    "立体人物侧面",
+    "人物斜向观察",
+    "最远视角前",
+    "最远视角后",
+    "无毒立体正面",
+    "无毒立体背面",
+    "无毒立体侧面",
+    "文殊问答",
+    "文殊问答窄屏",
+    "无毒问答",
+    "十三品目录",
+    "天宫窄屏",
+    "长经句窄屏",
+    "长者往昔",
+    "塔寺",
+    "居舍",
+    "业海"
+  ],
+  "findings": [
+    "实际查看桌面、手机、长经句、目录、问答、往昔及主角前后侧面截图，另在应用内浏览器核验当前本地入口。",
+    "佛祖与八位重要人物拥有独立前后侧绘像及闭合网格；六位菩萨为佛祖一半高度，无毒约一半。",
+    "一万六千八百六十三位群像全周延展，最大拉远前后左右均有分散群众；背景不重复诸佛图集。",
+    "巨构宫阙、无格纹琉璃地面、水晶宝树、池苑宝栏已接入；彩光细化以保留面容。",
+    "十三品目录平级，第二至十三品逐段原文与保存底本一致；第一品逐句场景、白话、消息框和往昔往返保留。",
+    "修复晶体几何合并、光门按钮遮挡及侧背贴图拉伸；相关检查已复跑。"
+  ],
+  "limitations": [
+    "人物为多视图彩绘塑形，未制作完整解剖拓扑、骨骼与口型；极近距离斜视及细小持物仍有投影拉伸。",
+    "远景群像和其他往昔人物仍为彩绘层；有限图集重复实例化，不是真正无限个独立人物。",
+    "第二至十三品为原文阅读，尚未制作对应完整逐句场景。",
+    "性能为本机同画质短时采样，不代表其他设备。"
+  ],
+  "checks": [
+    "npm run verify",
+    "npm run test:e2e",
+    "npm run test:cast",
+    "node scripts/volume-browser-check.mjs",
+    "修复后生产构建及受影响浏览器专项复查",
+    "node scripts/performance-check.mjs work/performance-volumes.json"
+  ],
+  "browserReport": "browser-validation.json",
+  "castReport": "cast-browser-validation.json",
+  "volumeReport": "volume-browser-validation.json",
+  "performanceReport": "performance-volumes.json",
+  "finalFilesSha256": {
+    "apps/web/src/main.ts": "c22b031157483083ca05910df8f48eff830298c8e9e4fc3af9d1950518548fc8",
+    "apps/web/src/style.css": "3a8fc94ce4c6b797f5cff6e76397ed01a66eab50828f03b864d7ab2ec6452877",
+    "packages/scene-runtime/painted-figures.ts": "b0912dfea80c9e57797c91edaf15341a059b72fd00fe8ba748b3dbb4e33c6373",
+    "packages/scene-runtime/volumetric-figures.ts": "0e1ced812a4e8b900736a5e10f6b30ce9bbf369208d61c3367d92b86583c3d6c",
+    "packages/scene-runtime/world.ts": "93c69af0d5ce4a290aab0e04174de9d9d94b6ba499e19ccbe874441c4f0ed6bd",
+    "packages/scene-runtime/radiance.ts": "6d996da36fe9b2953827502deb855d0987aad96c84a3776c771869e6dce92187",
+    "packages/scene-runtime/assembly-layout.ts": "58d30cf828fe9b81256620256370ef31b303436b1d77da7c88df7327a637c1e0",
+    "packages/scene-runtime/heaven-landscape.ts": "8d138e4ac6a1d15e6a01ada409bbb862a8ab9cf29894080c3e6b954ebb2d0dff",
+    "packages/scene-runtime/environments.ts": "8433684c8ace3e84d3352079ba7c71794efe86609093bface5c42b014644d2c9",
+    "content/sutras/dizang-jing/chapters/01-daolitian/scenes.json": "a370e5bae0b584ed730cfabfce5876d2713b51bb35da79df7a52aa48ebb08407",
+    "packages/shared-assets/registry.json": "e0f164e02dc06b453060cc893f40877858ab9e85c1615b9d472d5686066e8096"
+  }
+}

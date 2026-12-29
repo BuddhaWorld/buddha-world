@@ -1,0 +1,56 @@
+{
+  "source": "content/sutras/dizang-jing/chapters/01-daolitian/source/T13n0412.xml",
+  "note": "五类罪业在第三品中皆说堕无间地狱。各配图借用同品后文所述景象，不表示专属刑罚。造业情境为艺术示意，并未穷尽经文列举的行为。",
+  "cases": [
+    {
+      "id": "parents",
+      "label": "不孝父母，或至杀害",
+      "segments": [
+        "dz03-pT13p0779c2303-c0012"
+      ],
+      "cause": "hells/karma-parents-cause.png",
+      "hell": "hells/karma-parents-hell.png",
+      "hellTitle": "铁城与狱门"
+    },
+    {
+      "id": "sacred",
+      "label": "出佛身血，毁谤三宝，不敬尊经",
+      "segments": [
+        "dz03-pT13p0779c2303-c0012"
+      ],
+      "cause": "hells/karma-sacred-cause.png",
+      "hell": "hells/karma-sacred-hell.png",
+      "hellTitle": "铁蛇铁狗，火光相接"
+    },
+    {
+      "id": "monastery",
+      "label": "侵损常住，污辱僧尼等",
+      "segments": [
+        "dz03-pT13p0779c2303-c0096"
+      ],
+      "cause": "hells/karma-monastery-cause.png",
+      "hell": "hells/karma-monastery-hell.png",
+      "hellTitle": "铁床与夜叉"
+    },
+    {
+      "id": "false-monks",
+      "label": "伪作沙门，欺诳白衣，违背戒律",
+      "segments": [
+        "dz03-pT13p0779c2303-c0148"
+      ],
+      "cause": "hells/karma-false-monks-cause.png",
+      "hell": "hells/karma-false-monks-hell.png",
+      "hellTitle": "铜爪夜叉与铁鹰"
+    },
+    {
+      "id": "theft",
+      "label": "偷窃常住财物、谷米、饮食、衣服",
+      "segments": [
+        "dz03-pT13p0779c2303-c0205"
+      ],
+      "cause": "hells/karma-theft-cause.png",
+      "hell": "hells/karma-theft-hell.png",
+      "hellTitle": "镬汤铁网"
+    }
+  ]
+}

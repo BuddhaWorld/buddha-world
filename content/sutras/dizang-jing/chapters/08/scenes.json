@@ -1,0 +1,5197 @@
+[
+  {
+    "id": "ch08-assembly",
+    "name": "忉利法会 · 阎罗王众",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "yama",
+        "kind": "guardian",
+        "position": [
+          -2,
+          0.55,
+          13
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "edu",
+        "kind": "guardian",
+        "position": [
+          -28,
+          0.6,
+          -2
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-1"
+      },
+      {
+        "id": "zhuming",
+        "kind": "guardian",
+        "position": [
+          28,
+          0.6,
+          -2
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-11",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-1"
+      },
+      {
+        "id": "ghost-12",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-13",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -18.2
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-14",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-15",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -12.4
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-16",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -12.4
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-17",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-18",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-19",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-20",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-21",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          5.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-22",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          5.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-23",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-24",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-25",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          16.6
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-26",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          16.6
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-27",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-28",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -24.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-29",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-30",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-31",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -12.4
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-33",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -12.4
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-34",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-35",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-36",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-37",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-38",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          5.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-39",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          5.0
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-40",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-41",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-42",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          16.6
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-43",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          16.6
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-yama": {
+        "position": [
+          1,
+          7.997999999999998,
+          40.664
+        ],
+        "target": [
+          -2,
+          7.465999999999999,
+          13
+        ]
+      },
+      "actor-edu": {
+        "position": [
+          -25,
+          8.047999999999998,
+          25.663999999999998
+        ],
+        "target": [
+          -28,
+          7.515999999999999,
+          -2
+        ]
+      },
+      "actor-zhuming": {
+        "position": [
+          31,
+          8.047999999999998,
+          25.663999999999998
+        ],
+        "target": [
+          28,
+          7.515999999999999,
+          -2
+        ]
+      },
+      "actor-ghost-11": {
+        "position": [
+          -26,
+          3.832,
+          0.0
+        ],
+        "target": [
+          -29,
+          3.594,
+          -24.0
+        ]
+      },
+      "actor-ghost-12": {
+        "position": [
+          32,
+          4.223999999999999,
+          0.0
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          -24.0
+        ]
+      },
+      "actor-ghost-13": {
+        "position": [
+          -26,
+          4.616,
+          5.800000000000001
+        ],
+        "target": [
+          -29,
+          4.322,
+          -18.2
+        ]
+      },
+      "actor-ghost-14": {
+        "position": [
+          32,
+          3.832,
+          5.800000000000001
+        ],
+        "target": [
+          29,
+          3.594,
+          -18.2
+        ]
+      },
+      "actor-ghost-15": {
+        "position": [
+          -26,
+          4.223999999999999,
+          11.6
+        ],
+        "target": [
+          -29,
+          3.9579999999999997,
+          -12.4
+        ]
+      },
+      "actor-ghost-16": {
+        "position": [
+          32,
+          4.616,
+          11.6
+        ],
+        "target": [
+          29,
+          4.322,
+          -12.4
+        ]
+      },
+      "actor-ghost-17": {
+        "position": [
+          -26,
+          3.832,
+          17.4
+        ],
+        "target": [
+          -29,
+          3.594,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-18": {
+        "position": [
+          32,
+          4.223999999999999,
+          17.4
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-19": {
+        "position": [
+          -26,
+          4.616,
+          23.2
+        ],
+        "target": [
+          -29,
+          4.322,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-20": {
+        "position": [
+          32,
+          3.832,
+          23.2
+        ],
+        "target": [
+          29,
+          3.594,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-21": {
+        "position": [
+          -26,
+          4.223999999999999,
+          29.0
+        ],
+        "target": [
+          -29,
+          3.9579999999999997,
+          5.0
+        ]
+      },
+      "actor-ghost-22": {
+        "position": [
+          32,
+          4.616,
+          29.0
+        ],
+        "target": [
+          29,
+          4.322,
+          5.0
+        ]
+      },
+      "actor-ghost-23": {
+        "position": [
+          -26,
+          3.832,
+          34.8
+        ],
+        "target": [
+          -29,
+          3.594,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-24": {
+        "position": [
+          32,
+          4.223999999999999,
+          34.8
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-25": {
+        "position": [
+          -26,
+          4.616,
+          40.6
+        ],
+        "target": [
+          -29,
+          4.322,
+          16.6
+        ]
+      },
+      "actor-ghost-26": {
+        "position": [
+          32,
+          3.832,
+          40.6
+        ],
+        "target": [
+          29,
+          3.594,
+          16.6
+        ]
+      },
+      "actor-ghost-27": {
+        "position": [
+          -34,
+          4.223999999999999,
+          0.0
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          -24.0
+        ]
+      },
+      "actor-ghost-28": {
+        "position": [
+          40,
+          4.616,
+          0.0
+        ],
+        "target": [
+          37,
+          4.322,
+          -24.0
+        ]
+      },
+      "actor-ghost-29": {
+        "position": [
+          -34,
+          3.832,
+          5.800000000000001
+        ],
+        "target": [
+          -37,
+          3.594,
+          -18.2
+        ]
+      },
+      "actor-ghost-30": {
+        "position": [
+          40,
+          4.223999999999999,
+          5.800000000000001
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          -18.2
+        ]
+      },
+      "actor-ghost-31": {
+        "position": [
+          -34,
+          4.616,
+          11.6
+        ],
+        "target": [
+          -37,
+          4.322,
+          -12.4
+        ]
+      },
+      "actor-ghost-33": {
+        "position": [
+          40,
+          3.832,
+          11.6
+        ],
+        "target": [
+          37,
+          3.594,
+          -12.4
+        ]
+      },
+      "actor-ghost-34": {
+        "position": [
+          -34,
+          4.223999999999999,
+          17.4
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-35": {
+        "position": [
+          40,
+          4.616,
+          17.4
+        ],
+        "target": [
+          37,
+          4.322,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-36": {
+        "position": [
+          -34,
+          3.832,
+          23.2
+        ],
+        "target": [
+          -37,
+          3.594,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-37": {
+        "position": [
+          40,
+          4.223999999999999,
+          23.2
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-38": {
+        "position": [
+          -34,
+          4.616,
+          29.0
+        ],
+        "target": [
+          -37,
+          4.322,
+          5.0
+        ]
+      },
+      "actor-ghost-39": {
+        "position": [
+          40,
+          3.832,
+          29.0
+        ],
+        "target": [
+          37,
+          3.594,
+          5.0
+        ]
+      },
+      "actor-ghost-40": {
+        "position": [
+          -34,
+          4.223999999999999,
+          34.8
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-41": {
+        "position": [
+          40,
+          4.616,
+          34.8
+        ],
+        "target": [
+          37,
+          4.322,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-42": {
+        "position": [
+          -34,
+          3.832,
+          40.6
+        ],
+        "target": [
+          -37,
+          3.594,
+          16.6
+        ]
+      },
+      "actor-ghost-43": {
+        "position": [
+          40,
+          4.223999999999999,
+          40.6
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          16.6
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch08-yama",
+    "name": "忉利法会 · 阎罗王众",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "yama",
+        "kind": "guardian",
+        "position": [
+          -2,
+          0.55,
+          13
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "edu",
+        "kind": "guardian",
+        "position": [
+          -28,
+          0.6,
+          -2
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-1"
+      },
+      {
+        "id": "zhuming",
+        "kind": "guardian",
+        "position": [
+          28,
+          0.6,
+          -2
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-11",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-1"
+      },
+      {
+        "id": "ghost-12",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-13",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -18.2
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-14",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-15",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -12.4
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-16",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -12.4
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-17",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-18",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-19",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-20",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-21",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          5.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-22",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          5.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-23",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-24",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-25",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          16.6
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-26",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          16.6
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-27",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-28",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -24.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-29",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-30",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-31",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -12.4
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-33",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -12.4
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-34",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-35",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-36",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-37",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-38",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          5.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-39",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          5.0
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-40",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-41",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-42",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          16.6
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-43",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          16.6
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-yama": {
+        "position": [
+          1,
+          7.997999999999998,
+          40.664
+        ],
+        "target": [
+          -2,
+          7.465999999999999,
+          13
+        ]
+      },
+      "actor-edu": {
+        "position": [
+          -25,
+          8.047999999999998,
+          25.663999999999998
+        ],
+        "target": [
+          -28,
+          7.515999999999999,
+          -2
+        ]
+      },
+      "actor-zhuming": {
+        "position": [
+          31,
+          8.047999999999998,
+          25.663999999999998
+        ],
+        "target": [
+          28,
+          7.515999999999999,
+          -2
+        ]
+      },
+      "actor-ghost-11": {
+        "position": [
+          -26,
+          3.832,
+          0.0
+        ],
+        "target": [
+          -29,
+          3.594,
+          -24.0
+        ]
+      },
+      "actor-ghost-12": {
+        "position": [
+          32,
+          4.223999999999999,
+          0.0
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          -24.0
+        ]
+      },
+      "actor-ghost-13": {
+        "position": [
+          -26,
+          4.616,
+          5.800000000000001
+        ],
+        "target": [
+          -29,
+          4.322,
+          -18.2
+        ]
+      },
+      "actor-ghost-14": {
+        "position": [
+          32,
+          3.832,
+          5.800000000000001
+        ],
+        "target": [
+          29,
+          3.594,
+          -18.2
+        ]
+      },
+      "actor-ghost-15": {
+        "position": [
+          -26,
+          4.223999999999999,
+          11.6
+        ],
+        "target": [
+          -29,
+          3.9579999999999997,
+          -12.4
+        ]
+      },
+      "actor-ghost-16": {
+        "position": [
+          32,
+          4.616,
+          11.6
+        ],
+        "target": [
+          29,
+          4.322,
+          -12.4
+        ]
+      },
+      "actor-ghost-17": {
+        "position": [
+          -26,
+          3.832,
+          17.4
+        ],
+        "target": [
+          -29,
+          3.594,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-18": {
+        "position": [
+          32,
+          4.223999999999999,
+          17.4
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-19": {
+        "position": [
+          -26,
+          4.616,
+          23.2
+        ],
+        "target": [
+          -29,
+          4.322,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-20": {
+        "position": [
+          32,
+          3.832,
+          23.2
+        ],
+        "target": [
+          29,
+          3.594,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-21": {
+        "position": [
+          -26,
+          4.223999999999999,
+          29.0
+        ],
+        "target": [
+          -29,
+          3.9579999999999997,
+          5.0
+        ]
+      },
+      "actor-ghost-22": {
+        "position": [
+          32,
+          4.616,
+          29.0
+        ],
+        "target": [
+          29,
+          4.322,
+          5.0
+        ]
+      },
+      "actor-ghost-23": {
+        "position": [
+          -26,
+          3.832,
+          34.8
+        ],
+        "target": [
+          -29,
+          3.594,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-24": {
+        "position": [
+          32,
+          4.223999999999999,
+          34.8
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-25": {
+        "position": [
+          -26,
+          4.616,
+          40.6
+        ],
+        "target": [
+          -29,
+          4.322,
+          16.6
+        ]
+      },
+      "actor-ghost-26": {
+        "position": [
+          32,
+          3.832,
+          40.6
+        ],
+        "target": [
+          29,
+          3.594,
+          16.6
+        ]
+      },
+      "actor-ghost-27": {
+        "position": [
+          -34,
+          4.223999999999999,
+          0.0
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          -24.0
+        ]
+      },
+      "actor-ghost-28": {
+        "position": [
+          40,
+          4.616,
+          0.0
+        ],
+        "target": [
+          37,
+          4.322,
+          -24.0
+        ]
+      },
+      "actor-ghost-29": {
+        "position": [
+          -34,
+          3.832,
+          5.800000000000001
+        ],
+        "target": [
+          -37,
+          3.594,
+          -18.2
+        ]
+      },
+      "actor-ghost-30": {
+        "position": [
+          40,
+          4.223999999999999,
+          5.800000000000001
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          -18.2
+        ]
+      },
+      "actor-ghost-31": {
+        "position": [
+          -34,
+          4.616,
+          11.6
+        ],
+        "target": [
+          -37,
+          4.322,
+          -12.4
+        ]
+      },
+      "actor-ghost-33": {
+        "position": [
+          40,
+          3.832,
+          11.6
+        ],
+        "target": [
+          37,
+          3.594,
+          -12.4
+        ]
+      },
+      "actor-ghost-34": {
+        "position": [
+          -34,
+          4.223999999999999,
+          17.4
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-35": {
+        "position": [
+          40,
+          4.616,
+          17.4
+        ],
+        "target": [
+          37,
+          4.322,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-36": {
+        "position": [
+          -34,
+          3.832,
+          23.2
+        ],
+        "target": [
+          -37,
+          3.594,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-37": {
+        "position": [
+          40,
+          4.223999999999999,
+          23.2
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-38": {
+        "position": [
+          -34,
+          4.616,
+          29.0
+        ],
+        "target": [
+          -37,
+          4.322,
+          5.0
+        ]
+      },
+      "actor-ghost-39": {
+        "position": [
+          40,
+          3.832,
+          29.0
+        ],
+        "target": [
+          37,
+          3.594,
+          5.0
+        ]
+      },
+      "actor-ghost-40": {
+        "position": [
+          -34,
+          4.223999999999999,
+          34.8
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-41": {
+        "position": [
+          40,
+          4.616,
+          34.8
+        ],
+        "target": [
+          37,
+          4.322,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-42": {
+        "position": [
+          -34,
+          3.832,
+          40.6
+        ],
+        "target": [
+          -37,
+          3.594,
+          16.6
+        ]
+      },
+      "actor-ghost-43": {
+        "position": [
+          40,
+          4.223999999999999,
+          40.6
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          16.6
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch08-edu",
+    "name": "忉利法会 · 阎罗王众",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "edu",
+        "kind": "guardian",
+        "position": [
+          -2,
+          0.55,
+          13
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-1"
+      },
+      {
+        "id": "yama",
+        "kind": "guardian",
+        "position": [
+          -28,
+          0.6,
+          -2
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "zhuming",
+        "kind": "guardian",
+        "position": [
+          28,
+          0.6,
+          -2
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-11",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-1"
+      },
+      {
+        "id": "ghost-12",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-13",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -18.2
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-14",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-15",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -12.4
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-16",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -12.4
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-17",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-18",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-19",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-20",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-21",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          5.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-22",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          5.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-23",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-24",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-25",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          16.6
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-26",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          16.6
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-27",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-28",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -24.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-29",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-30",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-31",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -12.4
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-33",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -12.4
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-34",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-35",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-36",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-37",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-38",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          5.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-39",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          5.0
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-40",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-41",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-42",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          16.6
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-43",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          16.6
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-edu": {
+        "position": [
+          1,
+          7.997999999999998,
+          40.664
+        ],
+        "target": [
+          -2,
+          7.465999999999999,
+          13
+        ]
+      },
+      "actor-yama": {
+        "position": [
+          -25,
+          8.047999999999998,
+          25.663999999999998
+        ],
+        "target": [
+          -28,
+          7.515999999999999,
+          -2
+        ]
+      },
+      "actor-zhuming": {
+        "position": [
+          31,
+          8.047999999999998,
+          25.663999999999998
+        ],
+        "target": [
+          28,
+          7.515999999999999,
+          -2
+        ]
+      },
+      "actor-ghost-11": {
+        "position": [
+          -26,
+          3.832,
+          0.0
+        ],
+        "target": [
+          -29,
+          3.594,
+          -24.0
+        ]
+      },
+      "actor-ghost-12": {
+        "position": [
+          32,
+          4.223999999999999,
+          0.0
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          -24.0
+        ]
+      },
+      "actor-ghost-13": {
+        "position": [
+          -26,
+          4.616,
+          5.800000000000001
+        ],
+        "target": [
+          -29,
+          4.322,
+          -18.2
+        ]
+      },
+      "actor-ghost-14": {
+        "position": [
+          32,
+          3.832,
+          5.800000000000001
+        ],
+        "target": [
+          29,
+          3.594,
+          -18.2
+        ]
+      },
+      "actor-ghost-15": {
+        "position": [
+          -26,
+          4.223999999999999,
+          11.6
+        ],
+        "target": [
+          -29,
+          3.9579999999999997,
+          -12.4
+        ]
+      },
+      "actor-ghost-16": {
+        "position": [
+          32,
+          4.616,
+          11.6
+        ],
+        "target": [
+          29,
+          4.322,
+          -12.4
+        ]
+      },
+      "actor-ghost-17": {
+        "position": [
+          -26,
+          3.832,
+          17.4
+        ],
+        "target": [
+          -29,
+          3.594,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-18": {
+        "position": [
+          32,
+          4.223999999999999,
+          17.4
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-19": {
+        "position": [
+          -26,
+          4.616,
+          23.2
+        ],
+        "target": [
+          -29,
+          4.322,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-20": {
+        "position": [
+          32,
+          3.832,
+          23.2
+        ],
+        "target": [
+          29,
+          3.594,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-21": {
+        "position": [
+          -26,
+          4.223999999999999,
+          29.0
+        ],
+        "target": [
+          -29,
+          3.9579999999999997,
+          5.0
+        ]
+      },
+      "actor-ghost-22": {
+        "position": [
+          32,
+          4.616,
+          29.0
+        ],
+        "target": [
+          29,
+          4.322,
+          5.0
+        ]
+      },
+      "actor-ghost-23": {
+        "position": [
+          -26,
+          3.832,
+          34.8
+        ],
+        "target": [
+          -29,
+          3.594,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-24": {
+        "position": [
+          32,
+          4.223999999999999,
+          34.8
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-25": {
+        "position": [
+          -26,
+          4.616,
+          40.6
+        ],
+        "target": [
+          -29,
+          4.322,
+          16.6
+        ]
+      },
+      "actor-ghost-26": {
+        "position": [
+          32,
+          3.832,
+          40.6
+        ],
+        "target": [
+          29,
+          3.594,
+          16.6
+        ]
+      },
+      "actor-ghost-27": {
+        "position": [
+          -34,
+          4.223999999999999,
+          0.0
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          -24.0
+        ]
+      },
+      "actor-ghost-28": {
+        "position": [
+          40,
+          4.616,
+          0.0
+        ],
+        "target": [
+          37,
+          4.322,
+          -24.0
+        ]
+      },
+      "actor-ghost-29": {
+        "position": [
+          -34,
+          3.832,
+          5.800000000000001
+        ],
+        "target": [
+          -37,
+          3.594,
+          -18.2
+        ]
+      },
+      "actor-ghost-30": {
+        "position": [
+          40,
+          4.223999999999999,
+          5.800000000000001
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          -18.2
+        ]
+      },
+      "actor-ghost-31": {
+        "position": [
+          -34,
+          4.616,
+          11.6
+        ],
+        "target": [
+          -37,
+          4.322,
+          -12.4
+        ]
+      },
+      "actor-ghost-33": {
+        "position": [
+          40,
+          3.832,
+          11.6
+        ],
+        "target": [
+          37,
+          3.594,
+          -12.4
+        ]
+      },
+      "actor-ghost-34": {
+        "position": [
+          -34,
+          4.223999999999999,
+          17.4
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-35": {
+        "position": [
+          40,
+          4.616,
+          17.4
+        ],
+        "target": [
+          37,
+          4.322,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-36": {
+        "position": [
+          -34,
+          3.832,
+          23.2
+        ],
+        "target": [
+          -37,
+          3.594,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-37": {
+        "position": [
+          40,
+          4.223999999999999,
+          23.2
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-38": {
+        "position": [
+          -34,
+          4.616,
+          29.0
+        ],
+        "target": [
+          -37,
+          4.322,
+          5.0
+        ]
+      },
+      "actor-ghost-39": {
+        "position": [
+          40,
+          3.832,
+          29.0
+        ],
+        "target": [
+          37,
+          3.594,
+          5.0
+        ]
+      },
+      "actor-ghost-40": {
+        "position": [
+          -34,
+          4.223999999999999,
+          34.8
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-41": {
+        "position": [
+          40,
+          4.616,
+          34.8
+        ],
+        "target": [
+          37,
+          4.322,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-42": {
+        "position": [
+          -34,
+          3.832,
+          40.6
+        ],
+        "target": [
+          -37,
+          3.594,
+          16.6
+        ]
+      },
+      "actor-ghost-43": {
+        "position": [
+          40,
+          4.223999999999999,
+          40.6
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          16.6
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch08-zhuming",
+    "name": "忉利法会 · 阎罗王众",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "zhuming",
+        "kind": "guardian",
+        "position": [
+          -2,
+          0.55,
+          13
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "yama",
+        "kind": "guardian",
+        "position": [
+          -28,
+          0.6,
+          -2
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "edu",
+        "kind": "guardian",
+        "position": [
+          28,
+          0.6,
+          -2
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-1"
+      },
+      {
+        "id": "ghost-11",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-1"
+      },
+      {
+        "id": "ghost-12",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-13",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -18.2
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-14",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-15",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -12.4
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-16",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -12.4
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-17",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-18",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-19",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-20",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-21",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          5.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-22",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          5.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-23",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-24",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-25",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          16.6
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-26",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          16.6
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-27",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-28",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -24.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-29",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-30",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-31",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -12.4
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-33",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -12.4
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-34",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-35",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-36",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-37",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-38",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          5.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-39",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          5.0
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-40",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-41",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-42",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          16.6
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-43",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          16.6
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-zhuming": {
+        "position": [
+          1,
+          7.997999999999998,
+          40.664
+        ],
+        "target": [
+          -2,
+          7.465999999999999,
+          13
+        ]
+      },
+      "actor-yama": {
+        "position": [
+          -25,
+          8.047999999999998,
+          25.663999999999998
+        ],
+        "target": [
+          -28,
+          7.515999999999999,
+          -2
+        ]
+      },
+      "actor-edu": {
+        "position": [
+          31,
+          8.047999999999998,
+          25.663999999999998
+        ],
+        "target": [
+          28,
+          7.515999999999999,
+          -2
+        ]
+      },
+      "actor-ghost-11": {
+        "position": [
+          -26,
+          3.832,
+          0.0
+        ],
+        "target": [
+          -29,
+          3.594,
+          -24.0
+        ]
+      },
+      "actor-ghost-12": {
+        "position": [
+          32,
+          4.223999999999999,
+          0.0
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          -24.0
+        ]
+      },
+      "actor-ghost-13": {
+        "position": [
+          -26,
+          4.616,
+          5.800000000000001
+        ],
+        "target": [
+          -29,
+          4.322,
+          -18.2
+        ]
+      },
+      "actor-ghost-14": {
+        "position": [
+          32,
+          3.832,
+          5.800000000000001
+        ],
+        "target": [
+          29,
+          3.594,
+          -18.2
+        ]
+      },
+      "actor-ghost-15": {
+        "position": [
+          -26,
+          4.223999999999999,
+          11.6
+        ],
+        "target": [
+          -29,
+          3.9579999999999997,
+          -12.4
+        ]
+      },
+      "actor-ghost-16": {
+        "position": [
+          32,
+          4.616,
+          11.6
+        ],
+        "target": [
+          29,
+          4.322,
+          -12.4
+        ]
+      },
+      "actor-ghost-17": {
+        "position": [
+          -26,
+          3.832,
+          17.4
+        ],
+        "target": [
+          -29,
+          3.594,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-18": {
+        "position": [
+          32,
+          4.223999999999999,
+          17.4
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-19": {
+        "position": [
+          -26,
+          4.616,
+          23.2
+        ],
+        "target": [
+          -29,
+          4.322,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-20": {
+        "position": [
+          32,
+          3.832,
+          23.2
+        ],
+        "target": [
+          29,
+          3.594,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-21": {
+        "position": [
+          -26,
+          4.223999999999999,
+          29.0
+        ],
+        "target": [
+          -29,
+          3.9579999999999997,
+          5.0
+        ]
+      },
+      "actor-ghost-22": {
+        "position": [
+          32,
+          4.616,
+          29.0
+        ],
+        "target": [
+          29,
+          4.322,
+          5.0
+        ]
+      },
+      "actor-ghost-23": {
+        "position": [
+          -26,
+          3.832,
+          34.8
+        ],
+        "target": [
+          -29,
+          3.594,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-24": {
+        "position": [
+          32,
+          4.223999999999999,
+          34.8
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-25": {
+        "position": [
+          -26,
+          4.616,
+          40.6
+        ],
+        "target": [
+          -29,
+          4.322,
+          16.6
+        ]
+      },
+      "actor-ghost-26": {
+        "position": [
+          32,
+          3.832,
+          40.6
+        ],
+        "target": [
+          29,
+          3.594,
+          16.6
+        ]
+      },
+      "actor-ghost-27": {
+        "position": [
+          -34,
+          4.223999999999999,
+          0.0
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          -24.0
+        ]
+      },
+      "actor-ghost-28": {
+        "position": [
+          40,
+          4.616,
+          0.0
+        ],
+        "target": [
+          37,
+          4.322,
+          -24.0
+        ]
+      },
+      "actor-ghost-29": {
+        "position": [
+          -34,
+          3.832,
+          5.800000000000001
+        ],
+        "target": [
+          -37,
+          3.594,
+          -18.2
+        ]
+      },
+      "actor-ghost-30": {
+        "position": [
+          40,
+          4.223999999999999,
+          5.800000000000001
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          -18.2
+        ]
+      },
+      "actor-ghost-31": {
+        "position": [
+          -34,
+          4.616,
+          11.6
+        ],
+        "target": [
+          -37,
+          4.322,
+          -12.4
+        ]
+      },
+      "actor-ghost-33": {
+        "position": [
+          40,
+          3.832,
+          11.6
+        ],
+        "target": [
+          37,
+          3.594,
+          -12.4
+        ]
+      },
+      "actor-ghost-34": {
+        "position": [
+          -34,
+          4.223999999999999,
+          17.4
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-35": {
+        "position": [
+          40,
+          4.616,
+          17.4
+        ],
+        "target": [
+          37,
+          4.322,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-36": {
+        "position": [
+          -34,
+          3.832,
+          23.2
+        ],
+        "target": [
+          -37,
+          3.594,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-37": {
+        "position": [
+          40,
+          4.223999999999999,
+          23.2
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-38": {
+        "position": [
+          -34,
+          4.616,
+          29.0
+        ],
+        "target": [
+          -37,
+          4.322,
+          5.0
+        ]
+      },
+      "actor-ghost-39": {
+        "position": [
+          40,
+          3.832,
+          29.0
+        ],
+        "target": [
+          37,
+          3.594,
+          5.0
+        ]
+      },
+      "actor-ghost-40": {
+        "position": [
+          -34,
+          4.223999999999999,
+          34.8
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-41": {
+        "position": [
+          40,
+          4.616,
+          34.8
+        ],
+        "target": [
+          37,
+          4.322,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-42": {
+        "position": [
+          -34,
+          3.832,
+          40.6
+        ],
+        "target": [
+          -37,
+          3.594,
+          16.6
+        ]
+      },
+      "actor-ghost-43": {
+        "position": [
+          40,
+          4.223999999999999,
+          40.6
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          16.6
+        ]
+      }
+    }
+  },
+  {
+    "id": "ch08-revelation",
+    "name": "忉利法会 · 主命授记",
+    "environment": "heaven",
+    "actors": [
+      {
+        "id": "shakyamuni",
+        "kind": "buddha",
+        "position": [
+          0,
+          2.3,
+          -18
+        ],
+        "scale": 4.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "manjushri",
+        "kind": "bodhisattva",
+        "position": [
+          -12,
+          0.55,
+          1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "ksitigarbha",
+        "kind": "bodhisattva",
+        "position": [
+          12,
+          0.55,
+          -1
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "guanyin",
+        "kind": "bodhisattva",
+        "position": [
+          -22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "samantabhadra",
+        "kind": "bodhisattva",
+        "position": [
+          22,
+          1,
+          -19
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maya",
+        "kind": "woman",
+        "position": [
+          9,
+          0.6,
+          -17
+        ],
+        "scale": 1.15,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "maitreya",
+        "kind": "bodhisattva",
+        "position": [
+          -15,
+          1.3,
+          -29
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "akasagarbha",
+        "kind": "bodhisattva",
+        "position": [
+          16,
+          1.4,
+          -31
+        ],
+        "scale": 2.0,
+        "assetId": "cast-principal"
+      },
+      {
+        "id": "zhuming",
+        "kind": "guardian",
+        "position": [
+          -2,
+          0.55,
+          13
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "yama",
+        "kind": "guardian",
+        "position": [
+          -28,
+          0.6,
+          -2
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "edu",
+        "kind": "guardian",
+        "position": [
+          28,
+          0.6,
+          -2
+        ],
+        "scale": 1.9,
+        "assetId": "cast-ghosts-1"
+      },
+      {
+        "id": "ghost-11",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-1"
+      },
+      {
+        "id": "ghost-12",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-13",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -18.2
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-14",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-15",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -12.4
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-16",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -12.4
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-17",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-18",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-19",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-20",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-21",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          5.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-22",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          5.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-23",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-2"
+      },
+      {
+        "id": "ghost-24",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-25",
+        "kind": "guardian",
+        "position": [
+          -29,
+          0.5,
+          16.6
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-26",
+        "kind": "guardian",
+        "position": [
+          29,
+          0.5,
+          16.6
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-27",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -24.0
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-28",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -24.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-29",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-30",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -18.2
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-31",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -12.4
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-33",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -12.4
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-34",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-35",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -6.600000000000001
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-3"
+      },
+      {
+        "id": "ghost-36",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-37",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          -0.8000000000000007
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-38",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          5.0
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-39",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          5.0
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-40",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-41",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          10.799999999999997
+        ],
+        "scale": 1.05,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-42",
+        "kind": "guardian",
+        "position": [
+          -37,
+          0.5,
+          16.6
+        ],
+        "scale": 0.85,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "ghost-43",
+        "kind": "guardian",
+        "position": [
+          37,
+          0.5,
+          16.6
+        ],
+        "scale": 0.95,
+        "assetId": "cast-ghosts-4"
+      },
+      {
+        "id": "buddha-5",
+        "kind": "buddha",
+        "position": [
+          5,
+          0.5,
+          9
+        ],
+        "scale": 1.65,
+        "assetId": "cast-buddhas-1"
+      }
+    ],
+    "cameras": {
+      "wide": {
+        "position": [
+          0,
+          18,
+          66
+        ],
+        "target": [
+          0,
+          13,
+          -17
+        ]
+      },
+      "question": {
+        "position": [
+          -18,
+          16,
+          55
+        ],
+        "target": [
+          -2,
+          12,
+          -13
+        ]
+      },
+      "speaker": {
+        "position": [
+          3,
+          18,
+          60
+        ],
+        "target": [
+          0,
+          14,
+          -18
+        ]
+      },
+      "actor-shakyamuni": {
+        "position": [
+          3,
+          17.979999999999997,
+          40.239999999999995
+        ],
+        "target": [
+          0,
+          16.86,
+          -18
+        ]
+      },
+      "actor-manjushri": {
+        "position": [
+          -9,
+          8.389999999999999,
+          30.119999999999997
+        ],
+        "target": [
+          -12,
+          7.829999999999999,
+          1
+        ]
+      },
+      "actor-ksitigarbha": {
+        "position": [
+          15,
+          8.389999999999999,
+          28.119999999999997
+        ],
+        "target": [
+          12,
+          7.829999999999999,
+          -1
+        ]
+      },
+      "actor-guanyin": {
+        "position": [
+          -19,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          -22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-samantabhadra": {
+        "position": [
+          25,
+          8.84,
+          10.119999999999997
+        ],
+        "target": [
+          22,
+          8.28,
+          -19
+        ]
+      },
+      "actor-maya": {
+        "position": [
+          12,
+          5.107999999999999,
+          7
+        ],
+        "target": [
+          9,
+          4.786,
+          -17
+        ]
+      },
+      "actor-maitreya": {
+        "position": [
+          -12,
+          9.139999999999999,
+          0.11999999999999744
+        ],
+        "target": [
+          -15,
+          8.58,
+          -29
+        ]
+      },
+      "actor-akasagarbha": {
+        "position": [
+          19,
+          9.239999999999998,
+          -1.8800000000000026
+        ],
+        "target": [
+          16,
+          8.68,
+          -31
+        ]
+      },
+      "actor-zhuming": {
+        "position": [
+          1,
+          7.997999999999998,
+          40.664
+        ],
+        "target": [
+          -2,
+          7.465999999999999,
+          13
+        ]
+      },
+      "actor-yama": {
+        "position": [
+          -25,
+          8.047999999999998,
+          25.663999999999998
+        ],
+        "target": [
+          -28,
+          7.515999999999999,
+          -2
+        ]
+      },
+      "actor-edu": {
+        "position": [
+          31,
+          8.047999999999998,
+          25.663999999999998
+        ],
+        "target": [
+          28,
+          7.515999999999999,
+          -2
+        ]
+      },
+      "actor-ghost-11": {
+        "position": [
+          -26,
+          3.832,
+          0.0
+        ],
+        "target": [
+          -29,
+          3.594,
+          -24.0
+        ]
+      },
+      "actor-ghost-12": {
+        "position": [
+          32,
+          4.223999999999999,
+          0.0
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          -24.0
+        ]
+      },
+      "actor-ghost-13": {
+        "position": [
+          -26,
+          4.616,
+          5.800000000000001
+        ],
+        "target": [
+          -29,
+          4.322,
+          -18.2
+        ]
+      },
+      "actor-ghost-14": {
+        "position": [
+          32,
+          3.832,
+          5.800000000000001
+        ],
+        "target": [
+          29,
+          3.594,
+          -18.2
+        ]
+      },
+      "actor-ghost-15": {
+        "position": [
+          -26,
+          4.223999999999999,
+          11.6
+        ],
+        "target": [
+          -29,
+          3.9579999999999997,
+          -12.4
+        ]
+      },
+      "actor-ghost-16": {
+        "position": [
+          32,
+          4.616,
+          11.6
+        ],
+        "target": [
+          29,
+          4.322,
+          -12.4
+        ]
+      },
+      "actor-ghost-17": {
+        "position": [
+          -26,
+          3.832,
+          17.4
+        ],
+        "target": [
+          -29,
+          3.594,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-18": {
+        "position": [
+          32,
+          4.223999999999999,
+          17.4
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-19": {
+        "position": [
+          -26,
+          4.616,
+          23.2
+        ],
+        "target": [
+          -29,
+          4.322,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-20": {
+        "position": [
+          32,
+          3.832,
+          23.2
+        ],
+        "target": [
+          29,
+          3.594,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-21": {
+        "position": [
+          -26,
+          4.223999999999999,
+          29.0
+        ],
+        "target": [
+          -29,
+          3.9579999999999997,
+          5.0
+        ]
+      },
+      "actor-ghost-22": {
+        "position": [
+          32,
+          4.616,
+          29.0
+        ],
+        "target": [
+          29,
+          4.322,
+          5.0
+        ]
+      },
+      "actor-ghost-23": {
+        "position": [
+          -26,
+          3.832,
+          34.8
+        ],
+        "target": [
+          -29,
+          3.594,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-24": {
+        "position": [
+          32,
+          4.223999999999999,
+          34.8
+        ],
+        "target": [
+          29,
+          3.9579999999999997,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-25": {
+        "position": [
+          -26,
+          4.616,
+          40.6
+        ],
+        "target": [
+          -29,
+          4.322,
+          16.6
+        ]
+      },
+      "actor-ghost-26": {
+        "position": [
+          32,
+          3.832,
+          40.6
+        ],
+        "target": [
+          29,
+          3.594,
+          16.6
+        ]
+      },
+      "actor-ghost-27": {
+        "position": [
+          -34,
+          4.223999999999999,
+          0.0
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          -24.0
+        ]
+      },
+      "actor-ghost-28": {
+        "position": [
+          40,
+          4.616,
+          0.0
+        ],
+        "target": [
+          37,
+          4.322,
+          -24.0
+        ]
+      },
+      "actor-ghost-29": {
+        "position": [
+          -34,
+          3.832,
+          5.800000000000001
+        ],
+        "target": [
+          -37,
+          3.594,
+          -18.2
+        ]
+      },
+      "actor-ghost-30": {
+        "position": [
+          40,
+          4.223999999999999,
+          5.800000000000001
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          -18.2
+        ]
+      },
+      "actor-ghost-31": {
+        "position": [
+          -34,
+          4.616,
+          11.6
+        ],
+        "target": [
+          -37,
+          4.322,
+          -12.4
+        ]
+      },
+      "actor-ghost-33": {
+        "position": [
+          40,
+          3.832,
+          11.6
+        ],
+        "target": [
+          37,
+          3.594,
+          -12.4
+        ]
+      },
+      "actor-ghost-34": {
+        "position": [
+          -34,
+          4.223999999999999,
+          17.4
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-35": {
+        "position": [
+          40,
+          4.616,
+          17.4
+        ],
+        "target": [
+          37,
+          4.322,
+          -6.600000000000001
+        ]
+      },
+      "actor-ghost-36": {
+        "position": [
+          -34,
+          3.832,
+          23.2
+        ],
+        "target": [
+          -37,
+          3.594,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-37": {
+        "position": [
+          40,
+          4.223999999999999,
+          23.2
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          -0.8000000000000007
+        ]
+      },
+      "actor-ghost-38": {
+        "position": [
+          -34,
+          4.616,
+          29.0
+        ],
+        "target": [
+          -37,
+          4.322,
+          5.0
+        ]
+      },
+      "actor-ghost-39": {
+        "position": [
+          40,
+          3.832,
+          29.0
+        ],
+        "target": [
+          37,
+          3.594,
+          5.0
+        ]
+      },
+      "actor-ghost-40": {
+        "position": [
+          -34,
+          4.223999999999999,
+          34.8
+        ],
+        "target": [
+          -37,
+          3.9579999999999997,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-41": {
+        "position": [
+          40,
+          4.616,
+          34.8
+        ],
+        "target": [
+          37,
+          4.322,
+          10.799999999999997
+        ]
+      },
+      "actor-ghost-42": {
+        "position": [
+          -34,
+          3.832,
+          40.6
+        ],
+        "target": [
+          -37,
+          3.594,
+          16.6
+        ]
+      },
+      "actor-ghost-43": {
+        "position": [
+          40,
+          4.223999999999999,
+          40.6
+        ],
+        "target": [
+          37,
+          3.9579999999999997,
+          16.6
+        ]
+      },
+      "actor-buddha-5": {
+        "position": [
+          8,
+          6.967999999999998,
+          33.024
+        ],
+        "target": [
+          5,
+          6.505999999999999,
+          9
+        ]
+      }
+    },
+    "artistic": "无相如来绘像为未来授记的随文观想，不表示过去与未来两身同时实际出场。",
+    "description": "未来授记的随文观想 · 主命鬼王与无相如来"
+  }
+]

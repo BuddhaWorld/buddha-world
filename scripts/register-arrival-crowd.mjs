@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const hash=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const settingsFile='content/ceremony/arrival-sound.json',settings=read(settingsFile),file='apps/web/public'+settings.clip.src;
+const registryFile='packages/shared-assets/registry.json',registry=read(registryFile);
+const files=[file,settingsFile,'scripts/build-arrival-crowd.py'];
+const asset={id:'arrival-crowd-audio-v1',version:2,source:'按用户入场人山人海环境声要求，通过 fal 的 ElevenLabs Sound Effects V3 生成一段二十秒原声，再在本地拼接为柔和循环并调整响度。',license:'生成素材依 fal 与模型提供方服务条款使用；当前为本地体验。',creator:'本项目提示与混音；声音生成模型',artistic:settings.artistic,file,files,sha256:Object.fromEntries(files.map(f=>[f,hash(f)])),usedBy:['participatory-ceremony-arrival'],promptRecord:'docs/ARRIVAL_CROWD.md',placeholder:false};
+const i=registry.findIndex(a=>a.id===asset.id);if(i<0)registry.push(asset);else registry[i]=asset;
+fs.writeFileSync(registryFile,JSON.stringify(registry,null,2)+'\n');console.log('已登记入场人群音效与落座时间标记。');

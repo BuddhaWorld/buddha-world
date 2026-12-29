@@ -1,0 +1,66 @@
+import {chromium} from '@playwright/test';
+import assert from 'node:assert/strict';
+import {promises as fs,readFileSync} from 'node:fs';
+import path from 'node:path';
+import {tmpdir} from 'node:os';
+import {spawn} from 'node:child_process';
+import {createServer} from 'node:net';
+import {once} from 'node:events';
+import {courtHeight} from '../packages/scene-runtime/court-layout.ts';
+const output=process.env.CEREMONY_REPORT_DIR??'work/participatory-assembly';await fs.mkdir(output,{recursive:true});
+const temporary=await fs.mkdtemp(path.join(tmpdir(),'ceremony-browser-'));
+const fixture=path.join(temporary,'synthetic-test.wav'),pcm=Buffer.alloc(44+32000*12);pcm.write('RIFF');pcm.writeUInt32LE(pcm.length-8,4);pcm.write('WAVEfmt ',8);pcm.writeUInt32LE(16,16);pcm.writeUInt16LE(1,20);pcm.writeUInt16LE(1,22);pcm.writeUInt32LE(16000,24);pcm.writeUInt32LE(32000,28);pcm.writeUInt16LE(2,32);pcm.writeUInt16LE(16,34);pcm.write('data',36);pcm.writeUInt32LE(pcm.length-44,40);for(let i=0;i<16000*12;i++)pcm.writeInt16LE(Math.round(Math.sin(i*.12)*5000),44+i*2);await fs.writeFile(fixture,pcm);
+const probe=createServer();await new Promise(resolve=>probe.listen(0,'127.0.0.1',resolve));const port=probe.address().port;await new Promise(resolve=>probe.close(resolve));
+const base=`http://127.0.0.1:${port}/`;const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','preview','--host','127.0.0.1','--port',String(port),'--strictPort','--bypass-lock'],{env:{...process.env,CHOIR_STORE_DIR:path.join(temporary,'library')},stdio:'ignore'});
+let browser;const errors=[],requests=[],report={checks:[],errors,requests,status:'进行中'};
+const check=s=>{report.checks.push(s);console.log(s);};
+try{
+ for(let i=0;i<100;i++){if(server.exitCode!==null)throw Error('隔离仪式预览未能启动');try{if((await fetch(base)).ok)break;}catch{}await new Promise(r=>setTimeout(r,200));}
+ browser=await chromium.launch({channel:'chrome',headless:true,args:['--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream','--use-file-for-fake-audio-capture='+fixture]});
+ const context=await browser.newContext({viewport:{width:1440,height:900},locale:'zh-CN',permissions:['microphone']});
+ await context.addInitScript(()=>{
+  window.__testAudios=[];const OriginalAudio=window.Audio;window.Audio=class extends OriginalAudio{constructor(...args){super(...args);window.__testAudios.push(this);this.addEventListener('play',()=>{this.playbackRate=8;});}};
+  window.__testMic={calls:0,tracks:[]};const capture=navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);navigator.mediaDevices.getUserMedia=async(...args)=>{window.__testMic.calls++;const stream=await capture(...args);window.__testMic.tracks.push(...stream.getTracks());return stream;};
+ });
+ const page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});page.on('response',r=>{if(r.status()>=400)requests.push({url:r.url(),status:r.status()});});
+ const state=()=>page.evaluate(()=>window.__buddhaReview.getState());const ready=()=>page.waitForSelector('#app[data-ready="true"]',{timeout:45000});
+ const shot=async name=>{await page.waitForFunction(()=>!document.querySelector('#portal-transition.active'));await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));await page.screenshot({path:output+'/'+name+'.png'});};
+ await page.goto(base+'?法会=地藏经&参会=1&句=1&品=1');await ready();await shot('参会桌面入口');
+ assert.equal((await state()).firstPerson,true);const [x,y,z]=(await state()).camera;assert(Math.abs(y-courtHeight(x,z)-1.65)<.01);check('初始第一视角在听经台面上方，保留站立视高');
+ await page.locator('#ceremony-entry-record').click();await page.waitForFunction(()=>document.querySelector('#choir-library-note').textContent.includes('本机'));
+ assert.equal(await page.locator('#choir-record').isDisabled(),true);assert.equal(await page.locator('#choir-consent').isChecked(),false);assert.equal(await page.evaluate(()=>window.__testMic.calls),0);
+ assert((await page.locator('#choir-script').innerText()).includes('无上甚深微妙法'));await page.locator('#choir-guide').click();await page.waitForFunction(()=>document.querySelector('#choir-guide-prompt').textContent.startsWith('轮到你了'),{timeout:15000});assert.equal(await page.evaluate(()=>window.__testMic.calls),0);assert.equal(await page.locator('#choir-record').isDisabled(),true);check('完整台词、真实领诵结束后邀请跟念，同意前无麦克风调用');
+ await shot('领诵跟念桌面');await page.locator('#choir-record-consent').check();await page.locator('#choir-record').click();await page.waitForSelector('#choir-clock:not([hidden])');await page.waitForTimeout(2200);await page.locator('#choir-record').click();await page.waitForSelector('#choir-preview:not([hidden])');
+ assert.equal(await page.evaluate(()=>window.__testMic.calls),1);assert.equal(await page.evaluate(()=>window.__testMic.tracks.every(t=>t.readyState==='ended')),true);assert.equal(await page.locator('#choir-submit').isDisabled(),true);check('勾选后才录音，停止时释放麦克风，试听后单独授权提交');
+ await page.locator('#choir-consent').check();await page.locator('#choir-submit').click();await page.waitForFunction(()=>document.querySelector('#choir-status').textContent.includes('录音已保存'));
+ const receipts=await page.evaluate(()=>JSON.parse(localStorage.getItem('buddha-world:choir-receipts:v1')));assert.equal(receipts.length,1);assert.equal(receipts[0].status,'pending');
+ const raw=await fs.readdir(path.join(temporary,'library'));assert.equal(raw.filter(f=>f.endsWith('.wav')).length,1);await page.locator('#choir-receipts button').click();await page.waitForFunction(()=>document.querySelector('#choir-receipts').textContent.includes('已撤回'));assert.equal((await fs.readdir(path.join(temporary,'library'))).filter(f=>f.endsWith('.wav')).length,0);check('隔离音源库真实保存与撤回；没有污染用户音源库');
+ await page.locator('#choir-close').click();await page.evaluate(()=>{window.__seen=[];window.__observer=setInterval(()=>{const c=window.__buddhaReview.getState().ceremony;const key=[c.phase,c.step,c.round].join(':');if(window.__seen.at(-1)!==key)window.__seen.push(key);},40);});
+ await page.locator('#ceremony-start').click();await page.waitForFunction(()=>window.__buddhaReview.getState().ceremony.phase==='opening',null,{timeout:30000});
+ await page.locator('#ceremony-pause').click();await page.locator('#ceremony-record').click();assert.equal((await state()).ceremony.running,false);await page.locator('#choir-close').click();assert.equal((await state()).ceremony.running,false);await page.locator('#ceremony-pause').click();
+ await page.locator('#ceremony-record').click();assert.equal((await state()).ceremony.running,false);await page.locator('#choir-close').click();assert.equal((await state()).ceremony.running,true);check('开经偈阶段仍可自愿录音，返回时正确恢复原播放状态');
+ await page.waitForFunction(()=>window.__buddhaReview.getState().ceremony.phase==='scripture',null,{timeout:30000});
+ const seen=await page.evaluate(()=>window.__seen);for(const id of ['opening'])for(const n of [1,2,3])assert(seen.includes('opening:'+id+':'+n),id+' 第 '+n+' 遍');assert.equal((await state()).ceremony.seated,true);assert(!seen.some(key=>/opening:(body|speech|mind|purification|land):/.test(key)));check('迎请入座后只诵开经偈三遍，随后自动听经');
+ await page.waitForFunction(()=>window.__buddhaReview.getState().index>=1,null,{timeout:25000});await page.locator('#ceremony-pause').click();const paused=await state();await page.waitForTimeout(1200);assert.equal((await state()).index,paused.index);assert.equal((await state()).voice.elapsedSeconds,paused.voice.elapsedSeconds);check('真实经文音频自动连续播放，暂停保留进度');
+ assert.equal(await page.locator('.dialogue').isVisible(),true);assert.equal(await page.locator('#plain-meaning').isVisible(),true);assert((await page.locator('#plain-meaning').innerText()).length>0);
+ assert.equal(await page.locator('#ceremony-record').isVisible(),false);assert.equal(await page.locator('#ceremony-dedicate').isVisible(),false);assert.equal(await page.locator('#previous').isVisible(),true);assert.equal(await page.locator('#next').isVisible(),true);
+ const before=(await state()).index;await page.locator('#next').click();assert.equal((await state()).index,before+1);await page.locator('#previous').click();assert.equal((await state()).index,before);assert.equal((await state()).voice.status,'paused');await page.waitForTimeout(1000);assert.equal((await state()).index,before);
+ await page.locator('#world').press('PageDown');assert.equal((await state()).index,before+1);await page.locator('#world').press('PageUp');assert.equal((await state()).index,before);check('正文保留白话、上一句下一句与翻页键；隐藏回向和录音入口，暂停翻句保持静音');
+ await page.evaluate(()=>window.__buddhaReview.go(15));await page.waitForSelector('#speech-bubble:not([hidden])',{timeout:5000});await shot('正文经文白话与人物消息框');check('第一视角正文恢复人物消息框');await page.locator('#ceremony-pause').click();
+ const first=JSON.parse(readFileSync('content/sutras/dizang-jing/chapters/01-daolitian/scripture.json','utf8'));
+ await page.evaluate(i=>window.__buddhaReview.go(i),first.segments.length-1);await page.waitForFunction(()=>window.__buddhaReview.getState().chapter===2,null,{timeout:30000});assert.equal((await state()).index,0);check('第一品末句真实播完后自动进入第二品第一句');
+ await page.evaluate(()=>{window.__buddhaReview.chapter(13);window.__buddhaReview.go(window.__buddhaReview.getState().segmentCount-1);});await page.waitForFunction(()=>window.__buddhaReview.getState().ceremony.phase==='complete',null,{timeout:40000});assert.equal((await state()).ceremony.running,false);check('末品末句自动邀请回向，回向一遍后安静结束');
+ await page.locator('#ceremony-exit').click();assert.equal((await state()).firstPerson,false);await page.locator('#enter-ceremony').click();await page.setViewportSize({width:390,height:844});await shot('参会手机入口');assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+ await page.locator('#ceremony-entry-record').click();assert.deepEqual(await page.locator('#choir-piece option').allTextContents(),['开经偈','回向偈']);await shot('跟念手机上部');await page.locator('#choir-record-consent').scrollIntoViewIfNeeded();await shot('跟念手机同意说明');assert.equal(await page.evaluate(()=>document.querySelector('.choir-dialog').scrollWidth>document.querySelector('.choir-dialog').clientWidth),false);await page.locator('#choir-close').click();
+ await page.locator('#ceremony-start').click();await page.waitForFunction(()=>window.__buddhaReview.getState().ceremony.phase==='welcome');await page.locator('#ceremony-listen').click();
+ await page.waitForFunction(()=>{const c=window.__buddhaReview.getState().ceremony;return c.phase==='opening'&&c.step==='opening'&&c.round===1&&c.running;});
+ assert.equal((await state()).ceremony.arrival.stage,'silent');assert.equal((await state()).ceremony.seated,true);assert.equal(await page.locator('#ceremony-listen').isVisible(),false);await shot('开始听经直达开经偈');
+ for(const round of [2,3])await page.waitForFunction(n=>{const c=window.__buddhaReview.getState().ceremony;return c.step==='opening'&&c.round===n;},round,{timeout:15000});
+ await page.waitForFunction(()=>window.__buddhaReview.getState().ceremony.phase==='scripture',null,{timeout:15000});check('开始听经先跳到开经偈第一遍，停止迎请人群声，三遍播完才自动进入经文');
+ await page.locator('#ceremony-pause').click();await page.evaluate(()=>window.__buddhaReview.chapter(1));
+ const longest=first.segments.reduce((a,s,i)=>s.text.length>first.segments[a].text.length?i:a,0);await page.evaluate(i=>window.__buddhaReview.go(i),longest);await shot('参会手机长经句');assert.equal(await page.locator('#plain-meaning').isVisible(),true);assert.equal(await page.locator('#previous').isVisible(),true);assert.equal(await page.locator('#next').isVisible(),true);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert.equal((await state()).ceremony.running,false);assert.equal((await state()).voice.status,'paused');check('手机入口、跟念说明、长经文无横向溢出，暂停换句保持静音');
+ await page.evaluate(()=>window.__buddhaReview.go(25));await page.waitForSelector('#speech-bubble:not([hidden])');await shot('手机场外人物消息框');check('手机第一视角下场外人物发言仍显示带姓名的消息框');
+ await page.setViewportSize({width:1440,height:900});await page.evaluate(i=>window.__buddhaReview.go(i),first.sections.find(s=>s.id==='elder-vow').startIndex);await shot('第一视角庭院');const position=(await state()).camera;await page.locator('#world').press('w',{delay:500});assert.notDeepEqual((await state()).camera,position);assert((await state()).camera[1]<2.5);check('故事庭院第一视角落地行走与立体植被');
+ report.render=await state();report.playbackRate=8;report.note='真实音频以八倍速验证结束与切换，未逐秒听完约两小时经文；录音仅使用合成测试波形和隔离临时库。';assert.deepEqual(errors,[]);assert.deepEqual(requests,[]);report.status='通过';
+}catch(error){report.status='失败';report.failure=String(error);console.error(error);process.exitCode=1;}
+finally{await fs.writeFile(output+'/ceremony-browser-report.json',JSON.stringify(report,null,2)+'\n');await browser?.close();if(server.exitCode===null){const exited=once(server,'exit');server.kill('SIGTERM');await exited;}await fs.rm(temporary,{recursive:true,force:true});}

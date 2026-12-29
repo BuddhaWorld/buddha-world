@@ -1,0 +1,12 @@
+[
+ {"id":"event-assembly","sectionId":"assembly","radiance":0.25},
+ {"id":"event-radiance","sectionId":"radiance","radiance":1},
+ {"id":"event-gathering","sectionId":"gathering","radiance":0.6},
+ {"id":"event-dialogue","sectionId":"dialogue","radiance":0.25},
+ {"id":"event-elder-vow","sectionId":"elder-vow","radiance":0.25},
+ {"id":"event-remembering","sectionId":"remembering","radiance":0.25},
+ {"id":"event-meditation","sectionId":"meditation","radiance":0.25},
+ {"id":"event-ocean","sectionId":"ocean","radiance":0.25},
+ {"id":"event-great-vow","sectionId":"great-vow","radiance":0.25},
+ {"id":"event-revelation","sectionId":"revelation","radiance":0.25}
+]

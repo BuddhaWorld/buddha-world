@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07",
+  "status": "通过",
+  "scope": "画卷与三维空间的功能及构建验收；不是精细美术完工认定。",
+  "conceptImages": 3,
+  "catalogEntries": 122,
+  "checks": [
+    "默认地图为明确标识的意境画卷，目录悬浮与法会说明保留",
+    "三张画卷加载、缩放、出处说明、沉浸显示、三维切换与刷新恢复",
+    "大尺度地形、初始观景距离与近地行走",
+    "其他场景沿用三维空间，无画卷时不显示空入口；无色界保持抽象",
+    "手机画卷、三维切换、世界目录、搜索与无横向溢出",
+    "全部 122 处场景入口回归通过",
+    "原有地藏法会浏览器回归通过",
+    "林园入口清理视线、净土连续地面及相关五处场景定向复核",
+    "原文、资产、状态、类型与生产构建通过"
+  ],
+  "errors": [],
+  "remaining": [
+    "三维独立资产、岩体和建筑细部、精细材质仍低于概念图目标。",
+    "多数场景仍复用构件，未完成 122 处独立美术制作。",
+    "没有进行全藏穷尽审查或按经文距离的实际比例复原。"
+  ],
+  "files": {
+    "packages/world-atlas/data.ts": "704c0faf2deb2883383fe57d615b6bffeda91b137bbc84f0880ef4f98a981359",
+    "packages/world-atlas/art.ts": "53266e721375761dac034761ff0e0794dcb02d4c2e6cc6ce39a0fafaebaaba70",
+    "packages/world-atlas/scenery.ts": "50e3fe2ee5f74b21b5139ceb0930088b88cecc10b1901a0882fa6f960243feaa",
+    "packages/world-atlas/landscapes.ts": "cd55ad177d57367c75508e54df670c0b926d394bf8b9f0d82cf97b1b3b4c245e",
+    "packages/world-atlas/models.ts": "2bba3d4139d45e160c64930f91831d92792108ced8665fc51037a0e613d72213",
+    "packages/world-atlas/viewer.ts": "5b1f798403782f95791f38a0b3330e614a060417e1aa6a806e402179eb66f345"
+  }
+}

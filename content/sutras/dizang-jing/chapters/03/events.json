@@ -1,0 +1,37 @@
+[
+  {
+    "id": "event-ch03-section-question",
+    "sectionId": "ch03-section-question",
+    "radiance": 0.25
+  },
+  {
+    "id": "event-ch03-section-worlds",
+    "sectionId": "ch03-section-worlds",
+    "radiance": 0.25
+  },
+  {
+    "id": "event-ch03-section-deeds",
+    "sectionId": "ch03-section-deeds",
+    "radiance": 0.25
+  },
+  {
+    "id": "event-ch03-section-name",
+    "sectionId": "ch03-section-name",
+    "radiance": 0.25
+  },
+  {
+    "id": "event-ch03-section-description",
+    "sectionId": "ch03-section-description",
+    "radiance": 0.25
+  },
+  {
+    "id": "event-ch03-section-five",
+    "sectionId": "ch03-section-five",
+    "radiance": 0.25
+  },
+  {
+    "id": "event-ch03-section-closing",
+    "sectionId": "ch03-section-closing",
+    "radiance": 0.25
+  }
+]

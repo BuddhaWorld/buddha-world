@@ -1,0 +1,62 @@
+[
+  {
+    "id": "event-ch12-light",
+    "sectionId": "ch12-light",
+    "radiance": 0.9
+  },
+  {
+    "id": "event-ch12-inquiry",
+    "sectionId": "ch12-inquiry",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch12-praise",
+    "sectionId": "ch12-praise",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch12-heavenly",
+    "sectionId": "ch12-heavenly",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch12-deathbed",
+    "sectionId": "ch12-deathbed",
+    "radiance": 0.38
+  },
+  {
+    "id": "event-ch12-family",
+    "sectionId": "ch12-family",
+    "radiance": 0.38
+  },
+  {
+    "id": "event-ch12-resolve",
+    "sectionId": "ch12-resolve",
+    "radiance": 0.42
+  },
+  {
+    "id": "event-ch12-wisdom",
+    "sectionId": "ch12-wisdom",
+    "radiance": 0.42
+  },
+  {
+    "id": "event-ch12-peace",
+    "sectionId": "ch12-peace",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch12-journey",
+    "sectionId": "ch12-journey",
+    "radiance": 0.38
+  },
+  {
+    "id": "event-ch12-circulation",
+    "sectionId": "ch12-circulation",
+    "radiance": 0.5
+  },
+  {
+    "id": "event-ch12-verses",
+    "sectionId": "ch12-verses",
+    "radiance": 0.55
+  }
+]

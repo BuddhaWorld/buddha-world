@@ -1,0 +1,32 @@
+[
+  {
+    "id": "event-ch13-charge",
+    "sectionId": "ch13-charge",
+    "radiance": 0.5
+  },
+  {
+    "id": "event-ch13-acceptance",
+    "sectionId": "ch13-acceptance",
+    "radiance": 0.52
+  },
+  {
+    "id": "event-ch13-inquiry",
+    "sectionId": "ch13-inquiry",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch13-benefits",
+    "sectionId": "ch13-benefits",
+    "radiance": 0.5
+  },
+  {
+    "id": "event-ch13-devas",
+    "sectionId": "ch13-devas",
+    "radiance": 0.5
+  },
+  {
+    "id": "event-ch13-closing",
+    "sectionId": "ch13-closing",
+    "radiance": 0.72
+  }
+]

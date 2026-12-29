@@ -1,0 +1,294 @@
+{
+  "browser": "158.0.8127.108",
+  "viewport": "1440×900",
+  "quality": "细致",
+  "motion": "连续拖动，停手与松手后检查零漂移",
+  "frames": 210,
+  "medianMs": 16.699999999999818,
+  "p95Ms": 16.700000000000728,
+  "averageMs": 16.665714285714284,
+  "over33ms": 0,
+  "drag": {
+    "index": 0,
+    "chapter": 1,
+    "chapterId": "dizang-01",
+    "segmentCount": 139,
+    "sceneId": "heaven",
+    "speakerId": "narrator",
+    "follow": false,
+    "camera": [
+      37.0473309454279,
+      27.422024605201077,
+      56.030818673399935
+    ],
+    "calls": 215,
+    "triangles": 1092505,
+    "crowdCount": 16863,
+    "dragons": 9,
+    "portals": [
+      "elder",
+      "brahmin"
+    ],
+    "film": {
+      "open": false,
+      "time": 0,
+      "paused": true,
+      "ready": 0
+    },
+    "portalVideos": [
+      {
+        "id": "elder",
+        "time": 0.8901,
+        "paused": true,
+        "ready": 4
+      },
+      {
+        "id": "brahmin",
+        "time": 0.8889,
+        "paused": true,
+        "ready": 4
+      }
+    ],
+    "figures": [
+      {
+        "id": "shakyamuni",
+        "height": 22.4,
+        "rays": true,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.463992504310382
+      },
+      {
+        "id": "manjushri",
+        "height": 11.2,
+        "rays": false,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.7279710405461102
+      },
+      {
+        "id": "ksitigarbha",
+        "height": 11.2,
+        "rays": false,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.4138275484018634
+      },
+      {
+        "id": "guanyin",
+        "height": 11.2,
+        "rays": false,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.6667478637649248
+      },
+      {
+        "id": "samantabhadra",
+        "height": 11.2,
+        "rays": false,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.19792307210847815
+      },
+      {
+        "id": "maya",
+        "height": 6.4399999999999995,
+        "rays": false,
+        "halo": false,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.3666793655820721
+      },
+      {
+        "id": "maitreya",
+        "height": 11.2,
+        "rays": false,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.5492688019386261
+      },
+      {
+        "id": "akasagarbha",
+        "height": 11.2,
+        "rays": false,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.23728184562009416
+      }
+    ],
+    "sceneBuildMs": 9.599999994039536,
+    "backgroundId": "17e3c569-bafb-4476-bf29-9a90ad842538",
+    "textures": 35,
+    "geometries": 185,
+    "staticObjects": 162,
+    "prunedObjects": 283,
+    "adaptiveScale": 1,
+    "artReady": true,
+    "artFailed": false,
+    "damping": false,
+    "pixelRatio": 1,
+    "interacting": true,
+    "bloom": false,
+    "maxDistance": 160
+  },
+  "state": {
+    "index": 0,
+    "chapter": 1,
+    "chapterId": "dizang-01",
+    "segmentCount": 139,
+    "sceneId": "heaven",
+    "speakerId": "narrator",
+    "follow": false,
+    "camera": [
+      37.0473309454279,
+      27.422024605201077,
+      56.030818673399935
+    ],
+    "calls": 228,
+    "triangles": 1092518,
+    "crowdCount": 16863,
+    "dragons": 9,
+    "portals": [
+      "elder",
+      "brahmin"
+    ],
+    "film": {
+      "open": false,
+      "time": 0,
+      "paused": true,
+      "ready": 0
+    },
+    "portalVideos": [
+      {
+        "id": "elder",
+        "time": 1.4796,
+        "paused": false,
+        "ready": 4
+      },
+      {
+        "id": "brahmin",
+        "time": 1.4779,
+        "paused": false,
+        "ready": 4
+      }
+    ],
+    "figures": [
+      {
+        "id": "shakyamuni",
+        "height": 22.4,
+        "rays": true,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.463992504310382
+      },
+      {
+        "id": "manjushri",
+        "height": 11.2,
+        "rays": false,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.7279710405461102
+      },
+      {
+        "id": "ksitigarbha",
+        "height": 11.2,
+        "rays": false,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.4138275484018634
+      },
+      {
+        "id": "guanyin",
+        "height": 11.2,
+        "rays": false,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.6667478637649248
+      },
+      {
+        "id": "samantabhadra",
+        "height": 11.2,
+        "rays": false,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.19792307210847815
+      },
+      {
+        "id": "maya",
+        "height": 6.4399999999999995,
+        "rays": false,
+        "halo": false,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.3666793655820721
+      },
+      {
+        "id": "maitreya",
+        "height": 11.2,
+        "rays": false,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.5492688019386261
+      },
+      {
+        "id": "akasagarbha",
+        "height": 11.2,
+        "rays": false,
+        "halo": true,
+        "layers": 1,
+        "depth": 0,
+        "devotional": false,
+        "facing": 0.23728184562009416
+      }
+    ],
+    "sceneBuildMs": 9.599999994039536,
+    "backgroundId": "17e3c569-bafb-4476-bf29-9a90ad842538",
+    "textures": 35,
+    "geometries": 185,
+    "staticObjects": 162,
+    "prunedObjects": 283,
+    "adaptiveScale": 1,
+    "artReady": true,
+    "artFailed": false,
+    "damping": false,
+    "pixelRatio": 1,
+    "interacting": false,
+    "bloom": true,
+    "maxDistance": 160
+  },
+  "zeroDrift": true,
+  "errors": [],
+  "adaptiveFallback": {
+    "simulatedLoad": true,
+    "scale": 0.85,
+    "bloom": false
+  }
+}

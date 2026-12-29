@@ -1,0 +1,62 @@
+[
+  {
+    "id": "event-ch08-assembly",
+    "sectionId": "ch08-assembly",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch08-question",
+    "sectionId": "ch08-question",
+    "radiance": 0.35
+  },
+  {
+    "id": "event-ch08-habit",
+    "sectionId": "ch08-habit",
+    "radiance": 0.35
+  },
+  {
+    "id": "event-ch08-parable",
+    "sectionId": "ch08-parable",
+    "radiance": 0.3
+  },
+  {
+    "id": "event-ch08-reminder",
+    "sectionId": "ch08-reminder",
+    "radiance": 0.35
+  },
+  {
+    "id": "event-ch08-edu",
+    "sectionId": "ch08-edu",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch08-praise",
+    "sectionId": "ch08-praise",
+    "radiance": 0.55
+  },
+  {
+    "id": "event-ch08-zhuming",
+    "sectionId": "ch08-zhuming",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch08-birth",
+    "sectionId": "ch08-birth",
+    "radiance": 0.4
+  },
+  {
+    "id": "event-ch08-death",
+    "sectionId": "ch08-death",
+    "radiance": 0.35
+  },
+  {
+    "id": "event-ch08-vow",
+    "sectionId": "ch08-vow",
+    "radiance": 0.6
+  },
+  {
+    "id": "event-ch08-revelation",
+    "sectionId": "ch08-revelation",
+    "radiance": 0.6
+  }
+]

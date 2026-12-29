@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-07",
+  "checks": [
+    "全景中十组实际交谈人群和十个气泡同时可见，无覆盖或互相重叠；共一百九十二位游众及阿弥陀佛",
+    "十组对白分别轮换说话人，始终采用预设台词",
+    "三袁姓名、事迹边界和传记链接；逐句前后切换及走近人物",
+    "十组均有完整对白、来源与名册；经文和后世传记分开显示",
+    "减少动态冻结人物移动与自动对白，手动阅读仍可用",
+    "手机十组会友目录、对白、走近与无横向溢出"
+  ],
+  "errors": [],
+  "desktop": {
+    "state": {
+      "scene": "sukhavati",
+      "visiting": true,
+      "walking": false,
+      "presentation": "space",
+      "artLoaded": true,
+      "skyLoaded": true,
+      "extent": 3000,
+      "life": {
+        "count": 193,
+        "walkers": 120,
+        "flying": 32,
+        "buddha": true,
+        "positions": [
+          {
+            "kind": "buddha",
+            "position": [
+              0,
+              360,
+              -1900
+            ]
+          },
+          {
+            "kind": "guide",
+            "position": [
+              -74.92800691180094,
+              3,
+              22.999136041471203
+            ]
+          },
+          {
+            "kind": "walker",
+            "position": [
+              77.09599410186871,
+              3,
+              -58.00221177205311
+            ]
+          },
+          {
+            "kind": "fly",
+            "position": [
+              94.40680893361287,
+              22.42088833784937,
+              -166.35984227084546
+            ]
+          }
+        ],
+        "time": 0.24000000000000002,
+        "conversing": 40,
+        "conversationGroups": 10,
+        "groups": [
+          {
+            "id": "yuan",
+            "speaker": "袁中道",
+            "line": "记梦中所见，宝池与楼阁相映。",
+            "turn": 0,
+            "position": [
+              -114,
+              15,
+              200
+            ]
+          },
+          {
+            "id": "huiyuan",
+            "speaker": "莲社净友",
+            "line": "莲池旁相聚，使人想起东林旧愿。",
+            "turn": 0,
+            "position": [
+              -57,
+              15,
+              200
+            ]
+          },
+          {
+            "id": "tanluan",
+            "speaker": "问道居士",
+            "line": "修学从哪里开始，才不空过？",
+            "turn": 0,
+            "position": [
+              0,
+              15,
+              200
+            ]
+          },
+          {
+            "id": "daochuo",
+            "speaker": "同行居士",
+            "line": "听法之后，怎样继续用功？",
+            "turn": 0,
+            "position": [
+              57,
+              15,
+              200
+            ]
+          },
+          {
+            "id": "shandao",
+            "speaker": "善导",
+            "line": "疑处可问，修学也要相续。",
+            "turn": 1,
+            "position": [
+              114,
+              15,
+              200
+            ]
+          },
+          {
+            "id": "yanshou",
+            "speaker": "永明延寿",
+            "line": "慈心与诸善，皆可回向净土。",
+            "turn": 1,
+            "position": [
+              -168,
+              15,
+              60
+            ]
+          },
+          {
+            "id": "zhuhong",
+            "speaker": "莲池袾宏",
+            "line": "观景也可返照经文所说。",
+            "turn": 1,
+            "position": [
+              -84,
+              15,
+              60
+            ]
+          },
+          {
+            "id": "lotus-friends",
+            "speaker": "莲池引路人",
+            "line": "经中也写到池底铺着金沙。",
+            "turn": 1,
+            "position": [
+              0,
+              15,
+              60
+            ]
+          },
+          {
+            "id": "grove-friends",
+            "speaker": "听风者",
+            "line": "观树与闻法，也能彼此相应。",
+            "turn": 2,
+            "position": [
+              84,
+              15,
+              60
+            ]
+          },
+          {
+            "id": "offering-friends",
+            "speaker": "乘莲游众",
+            "line": "归来相聚，也可交流闻法所得。",
+            "turn": 2,
+            "position": [
+              168,
+              15,
+              60
+            ]
+          }
+        ]
+      },
+      "city": {
+        "palaces": 608,
+        "trees": 3040,
+        "arcadeParts": 420,
+        "skyNetRows": 4
+      },
+      "groups": 9,
+      "scenes": 122,
+      "drawCalls": 454,
+      "triangles": 7109636,
+      "camera": [
+        0,
+        59.99999999999993,
+        400
+      ],
+      "errors": []
+    },
+    "pins": [
+      {
+        "id": "yuan",
+        "hidden": false,
+        "x": 68.81277465820312,
+        "y": 646.2208251953125,
+        "width": 190,
+        "height": 71.984375,
+        "covered": false
+      },
+      {
+        "id": "huiyuan",
+        "hidden": false,
+        "x": 386.9063720703125,
+        "y": 646.2208251953125,
+        "width": 190,
+        "height": 71.984375,
+        "covered": false
+      },
+      {
+        "id": "tanluan",
+        "hidden": false,
+        "x": 705,
+        "y": 646.2208251953125,
+        "width": 190,
+        "height": 71.984375,
+        "covered": false
+      },
+      {
+        "id": "daochuo",
+        "hidden": false,
+        "x": 1023.0936279296875,
+        "y": 646.2208251953125,
+        "width": 190,
+        "height": 71.984375,
+        "covered": false
+      },
+      {
+        "id": "shandao",
+        "hidden": false,
+        "x": 1341.187255859375,
+        "y": 647.4083251953125,
+        "width": 190,
+        "height": 70.796875,
+        "covered": false
+      },
+      {
+        "id": "yanshou",
+        "hidden": false,
+        "x": 152.00949096679688,
+        "y": 543.1721801757812,
+        "width": 190,
+        "height": 71.984375,
+        "covered": false
+      },
+      {
+        "id": "zhuhong",
+        "hidden": false,
+        "x": 428.5047607421875,
+        "y": 543.1721801757812,
+        "width": 190,
+        "height": 71.984375,
+        "covered": false
+      },
+      {
+        "id": "lotus-friends",
+        "hidden": false,
+        "x": 705,
+        "y": 543.1721801757812,
+        "width": 190,
+        "height": 71.984375,
+        "covered": false
+      },
+      {
+        "id": "grove-friends",
+        "hidden": false,
+        "x": 981.4952392578125,
+        "y": 543.1721801757812,
+        "width": 190,
+        "height": 71.984375,
+        "covered": false
+      },
+      {
+        "id": "offering-friends",
+        "hidden": false,
+        "x": 1257.990478515625,
+        "y": 543.1721801757812,
+        "width": 190,
+        "height": 71.984375,
+        "covered": false
+      }
+    ],
+    "timing": {
+      "medianMs": 16.699999999999818,
+      "p95Ms": 33.399999999999636,
+      "frames": 114
+    }
+  },
+  "phone": {
+    "state": {
+      "scene": "sukhavati",
+      "visiting": true,
+      "walking": false,
+      "presentation": "space",
+      "artLoaded": true,
+      "skyLoaded": true,
+      "extent": 3000,
+      "life": {
+        "count": 193,
+        "walkers": 120,
+        "flying": 32,
+        "buddha": true,
+        "positions": [
+          {
+            "kind": "buddha",
+            "position": [
+              0,
+              360,
+              -1900
+            ]
+          },
+          {
+            "kind": "guide",
+            "position": [
+              -74.8979297029304,
+              3,
+              22.998263106276053
+            ]
+          },
+          {
+            "kind": "walker",
+            "position": [
+              77.13610318647967,
+              3,
+              -58.004446602413495
+            ]
+          },
+          {
+            "kind": "fly",
+            "position": [
+              94.42264938624625,
+              22.48106428906015,
+              -166.274614078772
+            ]
+          }
+        ],
+        "time": 0.34029999998211874,
+        "conversing": 40,
+        "conversationGroups": 10,
+        "groups": [
+          {
+            "id": "yuan",
+            "speaker": "袁中道",
+            "line": "记梦中所见，宝池与楼阁相映。",
+            "turn": 0,
+            "position": [
+              -114,
+              15,
+              200
+            ]
+          },
+          {
+            "id": "huiyuan",
+            "speaker": "莲社净友",
+            "line": "莲池旁相聚，使人想起东林旧愿。",
+            "turn": 0,
+            "position": [
+              -57,
+              15,
+              200
+            ]
+          },
+          {
+            "id": "tanluan",
+            "speaker": "问道居士",
+            "line": "修学从哪里开始，才不空过？",
+            "turn": 0,
+            "position": [
+              0,
+              15,
+              200
+            ]
+          },
+          {
+            "id": "daochuo",
+            "speaker": "同行居士",
+            "line": "听法之后，怎样继续用功？",
+            "turn": 0,
+            "position": [
+              57,
+              15,
+              200
+            ]
+          },
+          {
+            "id": "shandao",
+            "speaker": "善导",
+            "line": "疑处可问，修学也要相续。",
+            "turn": 1,
+            "position": [
+              114,
+              15,
+              200
+            ]
+          },
+          {
+            "id": "yanshou",
+            "speaker": "永明延寿",
+            "line": "慈心与诸善，皆可回向净土。",
+            "turn": 1,
+            "position": [
+              -168,
+              15,
+              60
+            ]
+          },
+          {
+            "id": "zhuhong",
+            "speaker": "莲池袾宏",
+            "line": "观景也可返照经文所说。",
+            "turn": 1,
+            "position": [
+              -84,
+              15,
+              60
+            ]
+          },
+          {
+            "id": "lotus-friends",
+            "speaker": "莲池引路人",
+            "line": "经中也写到池底铺着金沙。",
+            "turn": 1,
+            "position": [
+              0,
+              15,
+              60
+            ]
+          },
+          {
+            "id": "grove-friends",
+            "speaker": "听风者",
+            "line": "观树与闻法，也能彼此相应。",
+            "turn": 2,
+            "position": [
+              84,
+              15,
+              60
+            ]
+          },
+          {
+            "id": "offering-friends",
+            "speaker": "乘莲游众",
+            "line": "归来相聚，也可交流闻法所得。",
+            "turn": 2,
+            "position": [
+              168,
+              15,
+              60
+            ]
+          }
+        ]
+      },
+      "city": {
+        "palaces": 608,
+        "trees": 3040,
+        "arcadeParts": 420,
+        "skyNetRows": 4
+      },
+      "groups": 9,
+      "scenes": 122,
+      "drawCalls": 489,
+      "triangles": 11722560,
+      "camera": [
+        0,
+        109.99999999999997,
+        499.99999999999955
+      ],
+      "errors": []
+    },
+    "timing": {
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.700000000000728,
+      "frames": 140
+    }
+  },
+  "status": "通过"
+}

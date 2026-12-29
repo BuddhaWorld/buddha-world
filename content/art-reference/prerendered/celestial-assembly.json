@@ -1,0 +1,1151 @@
+{
+  "version": 1,
+  "complete": true,
+  "count": 60,
+  "pages": [
+    {
+      "id": "celestial-atlas-0",
+      "file": "cast/celestial/assembly-01.webp",
+      "width": 2240,
+      "height": 1344,
+      "sha256": "581fee79a570d676e8ab816be2534cbd73ac824aa62bb78e16de82d422b47971"
+    },
+    {
+      "id": "celestial-atlas-1",
+      "file": "cast/celestial/assembly-02.webp",
+      "width": 2240,
+      "height": 1344,
+      "sha256": "5c7aae6cc45b87797b99097fa50565c7af0d9be7b79b83af3dd3863ff005201b"
+    },
+    {
+      "id": "celestial-atlas-2",
+      "file": "cast/celestial/assembly-03.webp",
+      "width": 2240,
+      "height": 1344,
+      "sha256": "6d83dacb6aebc0929ee3690b58e2c58618d1ffc76bbc4f4bbbb80d000d733c38"
+    },
+    {
+      "id": "celestial-atlas-3",
+      "file": "cast/celestial/assembly-04.webp",
+      "width": 2240,
+      "height": 1344,
+      "sha256": "3a4b5091fb06e717d50e23dca6d11685212e868b0c69812c9498378148aac71c"
+    },
+    {
+      "id": "celestial-atlas-4",
+      "file": "cast/celestial/assembly-05.webp",
+      "width": 2240,
+      "height": 1344,
+      "sha256": "39bba51458733bf86986cb7c450e4a57af55ed7696e7f46488db771d48195af8"
+    },
+    {
+      "id": "celestial-atlas-5",
+      "file": "cast/celestial/assembly-06.webp",
+      "width": 2240,
+      "height": 1344,
+      "sha256": "7063b0be15e88a18f0ad5c16d96f5dd8445a723c5cbf5aaa964de7994a562533"
+    }
+  ],
+  "cells": [
+    {
+      "id": "celestial-01",
+      "name": "忉利天·华冠供花",
+      "family": "天众",
+      "page": 0,
+      "cell": 0,
+      "uv": [
+        0.02142857142857143,
+        0.5074404761904762,
+        0.178125,
+        0.9925595238095238
+      ],
+      "aspect": 0.5383435582822086,
+      "file": "cast/celestial/celestial-01.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-01.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Male deva of the Trayastrimsa heaven, youthful East Asian face, splendid tall tiered gold crown set with rubies, peacock-blue and vermilion robe with broad gold lotus-brocade borders, layered jewel chains, white-and-gold shoulder ribbons, gilded sash with emerald pendant. Holds a golden dish of pink flowers."
+    },
+    {
+      "id": "celestial-02",
+      "name": "四天王天·白金宝甲",
+      "family": "天众",
+      "page": 0,
+      "cell": 1,
+      "uv": [
+        0.2080357142857143,
+        0.5074404761904762,
+        0.39151785714285714,
+        0.9925595238095238
+      ],
+      "aspect": 0.6303680981595092,
+      "file": "cast/celestial/celestial-02.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-02.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Broad-shouldered middle-aged male celestial guard, pearl-white and cobalt gilded lamellar ceremonial armor, winged gold helmet, crimson silk cloak, cloud-shaped shoulder guards, jeweled boots. Both hands rest on a sheathed sword held vertically, peaceful listening pose."
+    },
+    {
+      "id": "celestial-03",
+      "name": "四天王天·青璎宝卫",
+      "family": "天众",
+      "page": 0,
+      "cell": 2,
+      "uv": [
+        0.42410714285714285,
+        0.5074404761904762,
+        0.5754464285714286,
+        0.9925595238095238
+      ],
+      "aspect": 0.5199386503067485,
+      "file": "cast/celestial/celestial-03.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-03.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Slender female celestial guardian, emerald and rose-gold segmented armor over a flowing deep-green skirt, elaborate jade diadem and long black braids, pearl fringes, blue silk scarf looping over forearms, holding a ceremonial golden standard with a small jewel finial."
+    },
+    {
+      "id": "celestial-04",
+      "name": "忉利天·绛紫天女",
+      "family": "天众",
+      "page": 0,
+      "cell": 3,
+      "uv": [
+        0.6125,
+        0.5074404761904762,
+        0.7870535714285715,
+        0.9925595238095238
+      ],
+      "aspect": 0.5996932515337423,
+      "file": "cast/celestial/celestial-04.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-04.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Regal adult celestial woman, high lotus-shaped amethyst crown, opulent violet and coral court dress with dense golden peony embroidery and layered translucent silk sleeves, elaborate waist jewelry and pearl chains, carrying a small carved incense censer."
+    },
+    {
+      "id": "celestial-05",
+      "name": "须焰摩天·赤金日纹",
+      "family": "天众",
+      "page": 0,
+      "cell": 4,
+      "uv": [
+        0.8241071428571428,
+        0.5074404761904762,
+        0.9754464285714286,
+        0.9925595238095238
+      ],
+      "aspect": 0.5199386503067485,
+      "file": "cast/celestial/celestial-05.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-05.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Warm bronze-skinned male deva with curled black hair and soft smile, low sunburst gold crown, saffron and garnet heavily brocaded wrapped robes, jeweled shoulder collar and broad golden belt, palms joined respectfully."
+    },
+    {
+      "id": "celestial-06",
+      "name": "兜率陀天·莲青宝衣",
+      "family": "天众",
+      "page": 0,
+      "cell": 5,
+      "uv": [
+        0.004464285714285714,
+        0.007440476190476164,
+        0.19553571428571428,
+        0.45684523809523814
+      ],
+      "aspect": 0.7086092715231788,
+      "file": "cast/celestial/celestial-06.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-06.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Graceful feminine deva, turquoise and fuchsia multilayer skirt with ornate lotus goldwork, gem-encrusted domed crown, pearl shoulder chains, long rainbow silk stole, holding a bowl of white blossoms."
+    },
+    {
+      "id": "celestial-07",
+      "name": "化乐天·五色缨络",
+      "family": "天众",
+      "page": 0,
+      "cell": 6,
+      "uv": [
+        0.21607142857142858,
+        0.007440476190476164,
+        0.38392857142857145,
+        0.49255952380952384
+      ],
+      "aspect": 0.5766871165644172,
+      "file": "cast/celestial/celestial-07.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-07.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Young male celestial courtier, flamboyant five-color draped ceremonial silks dominated by lapis and ruby, asymmetrical gold embroidered cape, braided high hair with golden feather-shaped hair ornaments, tiered beaded pectoral, presents a golden fruit tray."
+    },
+    {
+      "id": "celestial-08",
+      "name": "他化自在天·紫曜天冠",
+      "family": "天众",
+      "page": 0,
+      "cell": 7,
+      "uv": [
+        0.42232142857142857,
+        0.007440476190476164,
+        0.5772321428571429,
+        0.49255952380952384
+      ],
+      "aspect": 0.5322085889570553,
+      "file": "cast/celestial/celestial-08.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-08.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Mature handsome male deva, deep aubergine velvet-like silk and gold damask long ceremonial robes, tall black-gold crown set with sapphires, emerald jewelry, broad pleated sleeves, holding a closed gold-ribbed fan."
+    },
+    {
+      "id": "celestial-09",
+      "name": "梵众天·绣金长帛",
+      "family": "天众",
+      "page": 0,
+      "cell": 8,
+      "uv": [
+        0.6236607142857142,
+        0.007440476190476164,
+        0.7758928571428572,
+        0.49255952380952384
+      ],
+      "aspect": 0.5230061349693251,
+      "file": "cast/celestial/celestial-09.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-09.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Tall serene feminine celestial attendant with darker warm brown skin, cream-gold silk richly woven with fine lotus vines, saturated carmine inner skirt, elaborate ruby neckpiece and golden waist belt, long elegant headdress with pearl cascades, carrying a small jeweled flask."
+    },
+    {
+      "id": "celestial-10",
+      "name": "梵辅天·碧玉佩绶",
+      "family": "天众",
+      "page": 0,
+      "cell": 9,
+      "uv": [
+        0.8196428571428571,
+        0.007440476190476164,
+        0.9799107142857143,
+        0.49255952380952384
+      ],
+      "aspect": 0.5506134969325154,
+      "file": "cast/celestial/celestial-10.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-10.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Mature male deva with a neatly groomed short beard, jade-green and burnished-gold heavy brocade, architectural stepped golden coronet, layered amber necklaces, wide red ornamental sash, hands respectfully folded at the chest."
+    },
+    {
+      "id": "celestial-11",
+      "name": "大梵天·宝冠侍众",
+      "family": "天众",
+      "page": 1,
+      "cell": 0,
+      "uv": [
+        0.03125,
+        0.5074404761904762,
+        0.16830357142857144,
+        0.9925595238095238
+      ],
+      "aspect": 0.4708588957055215,
+      "file": "cast/celestial/celestial-11.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-11.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Noble middle-aged anonymous celestial attendant, dark brown skin and wavy black hair, three-tiered gold jeweled crown, brilliant crimson and ivory-gold drapery with embroidered medallions, oversize circular gold earrings, carrying a golden ceremonial water vessel."
+    },
+    {
+      "id": "celestial-12",
+      "name": "少光天·银蓝珠衣",
+      "family": "天众",
+      "page": 1,
+      "cell": 1,
+      "uv": [
+        0.23080357142857144,
+        0.5074404761904762,
+        0.36875,
+        0.9925595238095238
+      ],
+      "aspect": 0.47392638036809814,
+      "file": "cast/celestial/celestial-12.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-12.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Youthful female deva with oval face, silver-gold star-shaped tiara studded with aquamarines, richly patterned sapphire and pearl-white silk robes, fine silver bead lattice over shoulders, light blue long streamers, holding a pale blue crystal offering."
+    },
+    {
+      "id": "celestial-13",
+      "name": "无量光天·琥珀金绣",
+      "family": "天众",
+      "page": 1,
+      "cell": 2,
+      "uv": [
+        0.42857142857142855,
+        0.5074404761904762,
+        0.5714285714285714,
+        0.9925595238095238
+      ],
+      "aspect": 0.49079754601226994,
+      "file": "cast/celestial/celestial-13.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-13.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Male deva with long flowing dark hair, amber radiant crown, luminous orange-gold and deep turquoise embroidered formal robes, concentric gold necklaces with large citrine pendants, maroon draped mantle, holding an unlit ornate golden lamp."
+    },
+    {
+      "id": "celestial-14",
+      "name": "光音天·瑶琴供养",
+      "family": "天众",
+      "page": 1,
+      "cell": 3,
+      "uv": [
+        0.6138392857142857,
+        0.5074404761904762,
+        0.7857142857142857,
+        0.9925595238095238
+      ],
+      "aspect": 0.5904907975460123,
+      "file": "cast/celestial/celestial-14.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-14.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Female deva with tall elaborate golden floral coiffure, iridescent emerald and lilac silk dress densely embroidered in gold, gemstone body chains and silver anklets, holding a small ornate string instrument close to the body with composed hands."
+    },
+    {
+      "id": "celestial-15",
+      "name": "遍净天·青莲织锦",
+      "family": "天众",
+      "page": 1,
+      "cell": 4,
+      "uv": [
+        0.8276785714285714,
+        0.5074404761904762,
+        0.9723214285714286,
+        0.9925595238095238
+      ],
+      "aspect": 0.49693251533742333,
+      "file": "cast/celestial/celestial-15.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-15.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Androgynous adult deva with a distinct long oval face, a crown of gold lotus petals and turquoise, luxuriant indigo and pale jade ceremonial silk with silver-gold woven lotus motifs, multiple long pearl garlands, hands crossed gently over heart."
+    },
+    {
+      "id": "celestial-16",
+      "name": "广果天·朱金宝幢",
+      "family": "天众",
+      "page": 1,
+      "cell": 5,
+      "uv": [
+        0.014732142857142857,
+        0.007440476190476164,
+        0.18482142857142858,
+        0.49255952380952384
+      ],
+      "aspect": 0.5843558282208589,
+      "file": "cast/celestial/celestial-16.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-16.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Stately feminine celestial attendant with a round face and warm brown skin, tall jeweled gold crown, scarlet and emerald floor-length ceremonial dress with dense golden seed-pod embroidery, golden armlets, small silk shoulder banners, holds a covered golden offering bowl."
+    },
+    {
+      "id": "celestial-17",
+      "name": "龙众·苍鳞珊瑚冠",
+      "family": "龙众",
+      "page": 1,
+      "cell": 6,
+      "uv": [
+        0.22767857142857142,
+        0.007440476190476164,
+        0.3723214285714286,
+        0.49255952380952384
+      ],
+      "aspect": 0.49693251533742333,
+      "file": "cast/celestial/celestial-17.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-17.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Male naga dragon noble with obvious paired antler-like dragon horns, jade-green scales along cheeks and hands, fine dark mustache and long hair, azure-and-gold wave-brocade robe, coral and pearl crown, golden scaled shoulder armor, holding a round pearl."
+    },
+    {
+      "id": "celestial-18",
+      "name": "龙众·红珊宝衣",
+      "family": "龙众",
+      "page": 1,
+      "cell": 7,
+      "uv": [
+        0.4160714285714286,
+        0.007440476190476164,
+        0.5839285714285715,
+        0.49255952380952384
+      ],
+      "aspect": 0.5766871165644172,
+      "file": "cast/celestial/celestial-18.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-18.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Female naga with graceful visible coral-like dragon horns and ruby-red scales on temples, pearl-adorned long black hair, vermilion and sea-green flowing ceremonial dress embroidered with golden waves, white shell jewelry, holding a coral branch."
+    },
+    {
+      "id": "celestial-19",
+      "name": "龙众·墨鳞龙裳",
+      "family": "龙众",
+      "page": 1,
+      "cell": 8,
+      "uv": [
+        0.6133928571428572,
+        0.007440476190476164,
+        0.7866071428571428,
+        0.49255952380952384
+      ],
+      "aspect": 0.5950920245398773,
+      "file": "cast/celestial/celestial-19.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-19.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Elderly male naga with long silver beard, black curved dragon horns, dark teal scaled skin on brow and hands, magnificent midnight-blue and gold dragon-scale coat over purple silk, dark jade crown and pearl tassels, holding an ornate closed scroll."
+    },
+    {
+      "id": "celestial-20",
+      "name": "龙众·白鳞月珠",
+      "family": "龙众",
+      "page": 1,
+      "cell": 9,
+      "uv": [
+        0.8348214285714286,
+        0.007440476190476164,
+        0.9647321428571428,
+        0.49255952380952384
+      ],
+      "aspect": 0.44631901840490795,
+      "file": "cast/celestial/celestial-20.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-20.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Young male naga with silver-white horns and pale opalescent facial scales, silver hair, lapis and white-gold brocade formal robe, shell-shaped golden shoulder plates, turquoise bead ropes, holds a conch shell with both hands."
+    },
+    {
+      "id": "celestial-21",
+      "name": "龙众·金鳞瑞服",
+      "family": "龙众",
+      "page": 2,
+      "cell": 0,
+      "uv": [
+        0.023660714285714285,
+        0.5074404761904762,
+        0.17589285714285716,
+        0.9925595238095238
+      ],
+      "aspect": 0.5230061349693251,
+      "file": "cast/celestial/celestial-21.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-21.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Female naga with golden horned forehead, golden scales on cheekbones and forearms, elaborate emerald-studded hair ornament, bright orange and peacock-blue robe with gold wave borders, multiple red coral necklaces, hands in respectful greeting."
+    },
+    {
+      "id": "celestial-22",
+      "name": "龙众·紫鳞宝带",
+      "family": "龙众",
+      "page": 2,
+      "cell": 1,
+      "uv": [
+        0.21830357142857143,
+        0.5074404761904762,
+        0.38169642857142855,
+        0.9925595238095238
+      ],
+      "aspect": 0.5613496932515337,
+      "file": "cast/celestial/celestial-22.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-22.webp",
+      "sourceParagraph": "pT13p0777c2705",
+      "appearance": "Strong mature male naga with plum-purple facial scales, two visible swept-back dragon horns, auburn beard, purple and emerald ceremonial armor and long gold-patterned silk panels, ornate pearl belt, carries a gold vessel shaped like a water drop."
+    },
+    {
+      "id": "celestial-23",
+      "name": "夜叉·青肤金甲",
+      "family": "夜叉",
+      "page": 2,
+      "cell": 2,
+      "uv": [
+        0.4147321428571429,
+        0.5074404761904762,
+        0.5852678571428571,
+        0.9925595238095238
+      ],
+      "aspect": 0.5858895705521472,
+      "file": "cast/celestial/celestial-23.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-23.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Peaceful sturdy male yaksha guardian with turquoise-blue skin, small tusks, broad nose, two curled horns, thick dark hair, massive gold cloud-shaped ceremonial armor over red and royal-blue silk robes, jeweled belt, palms joined with a kind smile."
+    },
+    {
+      "id": "celestial-24",
+      "name": "夜叉·朱肤宝卫",
+      "family": "夜叉",
+      "page": 2,
+      "cell": 3,
+      "uv": [
+        0.628125,
+        0.5074404761904762,
+        0.771875,
+        0.9925595238095238
+      ],
+      "aspect": 0.4938650306748466,
+      "file": "cast/celestial/celestial-24.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-24.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Tall female yaksha guardian with warm red skin, two small forehead horns and subtle lower tusks, imposing gold and emerald shoulder armor, magenta pleated silk skirt with gold geometric borders, pearl crown, holds a sheathed curved sword pointed down."
+    },
+    {
+      "id": "celestial-25",
+      "name": "夜叉·碧肤四臂",
+      "family": "夜叉",
+      "page": 2,
+      "cell": 4,
+      "uv": [
+        0.8089285714285714,
+        0.5074404761904762,
+        0.990625,
+        0.9925595238095238
+      ],
+      "aspect": 0.6242331288343558,
+      "file": "cast/celestial/celestial-25.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-25.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "One benevolent four-armed yaksha with emerald-green skin and short ivory tusks, golden crown and copper hair, indigo and vermilion brocade guardian costume, two central hands joined in prayer and outer hands holding a jewel and lotus, exactly four clearly separated arms."
+    },
+    {
+      "id": "celestial-26",
+      "name": "夜叉·靛肤狮铠",
+      "family": "夜叉",
+      "page": 2,
+      "cell": 5,
+      "uv": [
+        0.004464285714285714,
+        0.007440476190476164,
+        0.19553571428571428,
+        0.4866071428571429
+      ],
+      "aspect": 0.6645962732919255,
+      "file": "cast/celestial/celestial-26.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-26.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Broad stocky male yaksha with indigo skin, small gold-capped horns and expressive kind face, intricate gold lion shoulder armor, ochre and jade damask layered robe, amber necklaces and decorated boots, holds a golden ceremonial mace vertically resting beside one foot."
+    },
+    {
+      "id": "celestial-27",
+      "name": "乾闼婆·琵琶天乐",
+      "family": "乾闼婆",
+      "page": 2,
+      "cell": 6,
+      "uv": [
+        0.22678571428571428,
+        0.007440476190476164,
+        0.37276785714285715,
+        0.49255952380952384
+      ],
+      "aspect": 0.5015337423312883,
+      "file": "cast/celestial/celestial-27.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-27.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Slender female gandharva celestial musician with warm brown skin and long dark braids, tall jeweled floral crown, coral-pink and peacock-green silk costume, elaborate gold chest chains and translucent gold-edged scarves, holding a beautifully inlaid upright pear-shaped pipa."
+    },
+    {
+      "id": "celestial-28",
+      "name": "乾闼婆·箜篌香衣",
+      "family": "乾闼婆",
+      "page": 2,
+      "cell": 7,
+      "uv": [
+        0.41830357142857144,
+        0.007440476190476164,
+        0.5816964285714286,
+        0.49255952380952384
+      ],
+      "aspect": 0.5613496932515337,
+      "file": "cast/celestial/celestial-28.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-28.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Male gandharva celestial musician with wavy dark hair and delicate kind features, asymmetrical lapis and saffron silk costume with fine gold floral embroidery, flower-and-gem crown, pearl ropes, carrying a small curved golden harp."
+    },
+    {
+      "id": "celestial-29",
+      "name": "乾闼婆·横笛彩帛",
+      "family": "乾闼婆",
+      "page": 2,
+      "cell": 8,
+      "uv": [
+        0.6209821428571428,
+        0.007440476190476164,
+        0.7785714285714286,
+        0.49255952380952384
+      ],
+      "aspect": 0.5414110429447853,
+      "file": "cast/celestial/celestial-29.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-29.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Female gandharva with round face and black hair in a high bejeweled bun, emerald and purple patterned silk dress with long red-gold scarves, lavish gold bracelets and necklaces, holds a slender decorated bamboo flute horizontally at chest level, mouth relaxed smiling."
+    },
+    {
+      "id": "celestial-30",
+      "name": "阿修罗·四臂绛甲",
+      "family": "阿修罗",
+      "page": 2,
+      "cell": 9,
+      "uv": [
+        0.8209821428571429,
+        0.007440476190476164,
+        0.9790178571428572,
+        0.49255952380952384
+      ],
+      "aspect": 0.5429447852760736,
+      "file": "cast/celestial/celestial-30.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-30.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "One powerful yet peaceful four-armed male asura with copper-brown skin, tall crimson-gold crown, gold and burgundy ceremonial armor over turquoise silk trousers and embroidered long panels; central two hands joined, outer hands holding a closed fan and jewel, exactly four arms."
+    },
+    {
+      "id": "celestial-31",
+      "name": "阿修罗·碧甲宝冠",
+      "family": "阿修罗",
+      "page": 3,
+      "cell": 0,
+      "uv": [
+        0.016517857142857143,
+        0.5074404761904762,
+        0.18303571428571427,
+        0.9925595238095238
+      ],
+      "aspect": 0.5720858895705522,
+      "file": "cast/celestial/celestial-31.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-31.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Strong feminine asura noble with dark blue-green skin and two subtle curved horns, splendid gold emerald-studded battle crown, green-gold engraved cuirass and heavy crimson silk drapery, fine pearl arm chains, holds a lowered decorative shield without aggression."
+    },
+    {
+      "id": "celestial-32",
+      "name": "阿修罗·玄金重铠",
+      "family": "阿修罗",
+      "page": 3,
+      "cell": 1,
+      "uv": [
+        0.21517857142857144,
+        0.5074404761904762,
+        0.3848214285714286,
+        0.9925595238095238
+      ],
+      "aspect": 0.5828220858895705,
+      "file": "cast/celestial/celestial-32.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-32.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Very tall broad male asura with slate-violet skin and black mane-like hair, intricate black-and-gold ornamental armor with coral insets, purple and orange brocade mantle, jeweled pointed crown, large hoop earrings, a closed golden ceremonial staff held calmly."
+    },
+    {
+      "id": "celestial-33",
+      "name": "迦楼罗·金羽宝翼",
+      "family": "迦楼罗",
+      "page": 3,
+      "cell": 2,
+      "uv": [
+        0.40848214285714285,
+        0.5074404761904762,
+        0.5910714285714286,
+        0.9925595238095238
+      ],
+      "aspect": 0.6273006134969326,
+      "file": "cast/celestial/celestial-33.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-33.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Garuda bird-headed noble with a refined golden eagle face and curved beak, kind alert eyes, large golden-feathered wings folded visibly behind shoulders, muscular humanoid body, ruby and lapis gold-embroidered ceremonial robes, bejeweled crown and golden bird feet, hands joined."
+    },
+    {
+      "id": "celestial-34",
+      "name": "迦楼罗·赤羽珠甲",
+      "family": "迦楼罗",
+      "page": 3,
+      "cell": 3,
+      "uv": [
+        0.6321428571428571,
+        0.5074404761904762,
+        0.7678571428571429,
+        0.9925595238095238
+      ],
+      "aspect": 0.4662576687116564,
+      "file": "cast/celestial/celestial-34.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-34.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Feminine garuda with clearly avian red-gold face and small curved beak, ornate crest of vermilion feathers, folded crimson and bronze feather wings, teal and gold armored bodice over rich purple embroidered skirt, jeweled talons visible, holding a golden bowl."
+    },
+    {
+      "id": "celestial-35",
+      "name": "迦楼罗·碧羽金绶",
+      "family": "迦楼罗",
+      "page": 3,
+      "cell": 4,
+      "uv": [
+        0.8223214285714285,
+        0.5074404761904762,
+        0.9772321428571429,
+        0.9925595238095238
+      ],
+      "aspect": 0.5322085889570553,
+      "file": "cast/celestial/celestial-35.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-35.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Silver-beaked garuda male with sapphire and teal bird plumage, folded blue-green feather wings framing body, elaborate gold feather crown, brilliant yellow silk stole and indigo brocade robe with gold borders, emerald necklace, taloned feet, holding an incense vessel."
+    },
+    {
+      "id": "celestial-36",
+      "name": "紧那罗·独角琴侍",
+      "family": "紧那罗",
+      "page": 3,
+      "cell": 5,
+      "uv": [
+        0.02142857142857143,
+        0.007440476190476164,
+        0.178125,
+        0.49255952380952384
+      ],
+      "aspect": 0.5383435582822086,
+      "file": "cast/celestial/celestial-36.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-36.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Graceful human-faced male kinnara musician with ONE clearly visible short pearl-colored horn at the center of forehead, long black hair, ornate low gold diadem around horn, emerald and carmine brocade robes, gold jeweled collar, carrying an ornate long-necked lute."
+    },
+    {
+      "id": "celestial-37",
+      "name": "紧那罗·独角花铃",
+      "family": "紧那罗",
+      "page": 3,
+      "cell": 6,
+      "uv": [
+        0.21116071428571428,
+        0.007440476190476164,
+        0.38839285714285715,
+        0.49255952380952384
+      ],
+      "aspect": 0.6088957055214724,
+      "file": "cast/celestial/celestial-37.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-37.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Human-faced female kinnara with ONE curved golden forehead horn, high side-braided hair with ruby floral ornaments, turquoise and peach-pink silk ceremonial dress woven with golden vines, pearl chest chains, holding a pair of small ornamental golden bells."
+    },
+    {
+      "id": "celestial-38",
+      "name": "紧那罗·独角银箫",
+      "family": "紧那罗",
+      "page": 3,
+      "cell": 7,
+      "uv": [
+        0.4294642857142857,
+        0.007440476190476164,
+        0.5700892857142857,
+        0.49255952380952384
+      ],
+      "aspect": 0.4831288343558282,
+      "file": "cast/celestial/celestial-38.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-38.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Mature androgynous kinnara with ONE short jade-green forehead horn, soft round smiling face, silver-black hair, purple and ivory richly gold-embroidered robes with elaborate pleated sleeves, sapphire crown framing horn, holding a silver flute diagonally."
+    },
+    {
+      "id": "celestial-39",
+      "name": "摩睺罗伽·青蟒金裙",
+      "family": "摩睺罗伽",
+      "page": 3,
+      "cell": 8,
+      "uv": [
+        0.6214285714285714,
+        0.007440476190476164,
+        0.778125,
+        0.49255952380952384
+      ],
+      "aspect": 0.5383435582822086,
+      "file": "cast/celestial/celestial-39.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-39.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "One mahoraga great serpent spirit: graceful humanoid female upper body with green scaled temples and unmistakable single coiled emerald snake tail instead of legs. Rich gold and coral embroidered wrapped silk, ornate jeweled crown, pearl collar, bangles, palms joined. Full tail and crown visible."
+    },
+    {
+      "id": "celestial-40",
+      "name": "摩睺罗伽·乌鳞宝袍",
+      "family": "摩睺罗伽",
+      "page": 3,
+      "cell": 9,
+      "uv": [
+        0.8196428571428571,
+        0.007440476190476164,
+        0.9803571428571428,
+        0.49255952380952384
+      ],
+      "aspect": 0.5521472392638037,
+      "file": "cast/celestial/celestial-40.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-40.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "Male mahoraga serpent noble with dark blue scales, humanlike gentle face, golden snake-shaped crown, lavish saffron and purple brocade robe on upper body, unmistakable thick black-and-gold coiled snake tail below waist, gold ornamental bands around tail, holding a jade jewel."
+    },
+    {
+      "id": "celestial-41",
+      "name": "摩睺罗伽·白蟒璎珞",
+      "family": "摩睺罗伽",
+      "page": 4,
+      "cell": 0,
+      "uv": [
+        0.004464285714285714,
+        0.5074404761904762,
+        0.19553571428571428,
+        0.9880952380952381
+      ],
+      "aspect": 0.6625386996904025,
+      "file": "cast/celestial/celestial-41.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-41.webp",
+      "sourceParagraph": "pT13p0778a2105",
+      "appearance": "One feminine mahoraga with pearl-white snake scales on neck and cheeks, bright blue almond eyes, elaborate gold ruby headpiece, red and emerald draped ceremonial silks, layered bead garlands, one clearly coiled white serpent tail instead of legs, holds a small floral offering."
+    },
+    {
+      "id": "celestial-42",
+      "name": "海神·珊瑚潮衣",
+      "family": "自然神众",
+      "page": 4,
+      "cell": 1,
+      "uv": [
+        0.21830357142857143,
+        0.5074404761904762,
+        0.38169642857142855,
+        0.9925595238095238
+      ],
+      "aspect": 0.5613496932515337,
+      "file": "cast/celestial/celestial-42.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-42.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "Ocean deity, regal blue-skinned woman with coral-branch gold crown, magnificent deep teal layered robe densely embroidered with foaming golden waves, pearl nets and seashell collar, holds a large white conch, broad sea-blue sleeves."
+    },
+    {
+      "id": "celestial-43",
+      "name": "江神·碧流金绣",
+      "family": "自然神众",
+      "page": 4,
+      "cell": 2,
+      "uv": [
+        0.415625,
+        0.5074404761904762,
+        0.5839285714285715,
+        0.9925595238095238
+      ],
+      "aspect": 0.5782208588957055,
+      "file": "cast/celestial/celestial-43.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-43.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "River deity, middle-aged male with jade-tinted skin and long black beard, tall gold crown shaped like flowing reeds, turquoise and crimson embroidered robes with silver water-current patterns, jade belt pendants, holds a narrow golden river-shaped scepter."
+    },
+    {
+      "id": "celestial-44",
+      "name": "河神·银浪珠佩",
+      "family": "自然神众",
+      "page": 4,
+      "cell": 3,
+      "uv": [
+        0.6160714285714286,
+        0.5074404761904762,
+        0.7834821428571429,
+        0.9925595238095238
+      ],
+      "aspect": 0.5751533742331288,
+      "file": "cast/celestial/celestial-44.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-44.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "River goddess with pale blue skin, black hair threaded with silver pearls, crescent-shaped gold crown with aquamarines, cobalt and pearl-gold layered silk garment with wave edging, shell bracelets, holds a blue crystal vase."
+    },
+    {
+      "id": "celestial-45",
+      "name": "树神·宝叶披衣",
+      "family": "自然神众",
+      "page": 4,
+      "cell": 4,
+      "uv": [
+        0.8200892857142857,
+        0.5074404761904762,
+        0.9794642857142857,
+        0.9925595238095238
+      ],
+      "aspect": 0.5475460122699386,
+      "file": "cast/celestial/celestial-45.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-45.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "Tree spirit with human face and visible bark-like bronze textures on temples and forearms, living branch-shaped golden crown with emerald leaves, green and burgundy robes densely embroidered with golden leaves, long vines of pearl jewelry, holds a leafy golden branch."
+    },
+    {
+      "id": "celestial-46",
+      "name": "山神·层峦宝甲",
+      "family": "自然神众",
+      "page": 4,
+      "cell": 5,
+      "uv": [
+        0.011607142857142858,
+        0.007440476190476164,
+        0.18794642857142857,
+        0.49255952380952384
+      ],
+      "aspect": 0.6058282208588958,
+      "file": "cast/celestial/celestial-46.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-46.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "Mountain guardian, stocky elder male with stone-gray skin and silver beard, tall gold crown shaped like overlapping peaks, dark green and amber-gold heavy embroidered robes with geometric rock motifs, crystal shoulder guards, holds a faceted mountain-shaped jewel."
+    },
+    {
+      "id": "celestial-47",
+      "name": "地神·琥珀地锦",
+      "family": "自然神众",
+      "page": 4,
+      "cell": 6,
+      "uv": [
+        0.2125,
+        0.007440476190476164,
+        0.38705357142857144,
+        0.49255952380952384
+      ],
+      "aspect": 0.5996932515337423,
+      "file": "cast/celestial/celestial-47.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-47.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "Earth goddess, serene mature woman with warm ochre skin, lotus-and-grain gold crown, rich terracotta and jade formal silk dress woven with golden earth medallions, large amber necklaces and broad engraved gold belt, holds a shallow golden bowl of gems."
+    },
+    {
+      "id": "celestial-48",
+      "name": "川泽神·芦翠银纹",
+      "family": "自然神众",
+      "page": 4,
+      "cell": 7,
+      "uv": [
+        0.42232142857142857,
+        0.007440476190476164,
+        0.5772321428571429,
+        0.49255952380952384
+      ],
+      "aspect": 0.5322085889570553,
+      "file": "cast/celestial/celestial-48.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-48.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "Wetland deity with subtly green-blue skin, crown of golden reeds and pearl drops, layered emerald and silver-blue silk robes embroidered with water lilies, coral sash and jade chest ornament, holding a lotus pod and long reeds."
+    },
+    {
+      "id": "celestial-49",
+      "name": "苗稼神·嘉禾金绶",
+      "family": "自然神众",
+      "page": 4,
+      "cell": 8,
+      "uv": [
+        0.6102678571428571,
+        0.007440476190476164,
+        0.7892857142857143,
+        0.49255952380952384
+      ],
+      "aspect": 0.6150306748466258,
+      "file": "cast/celestial/celestial-49.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-49.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "Harvest deity, smiling adult woman with golden-brown skin, elaborate gold rice-ear crown with rubies, luxuriant golden yellow and deep emerald embroidered dress with red silk sash, grain-shaped gold necklaces, carries a bundle of ripe rice in both arms."
+    },
+    {
+      "id": "celestial-50",
+      "name": "昼神·日轮华冠",
+      "family": "自然神众",
+      "page": 4,
+      "cell": 9,
+      "uv": [
+        0.8258928571428571,
+        0.007440476190476164,
+        0.9741071428571428,
+        0.49255952380952384
+      ],
+      "aspect": 0.50920245398773,
+      "file": "cast/celestial/celestial-50.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-50.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "Day spirit, tall male with luminous warm bronze complexion and black hair, gold sun-ray-shaped crown but no halo, brilliant scarlet and orange brocade robes richly embroidered with golden radiating motifs, turquoise neck jewels, holds an ornate gold sun-shaped emblem."
+    },
+    {
+      "id": "celestial-51",
+      "name": "夜神·星罗珠衣",
+      "family": "自然神众",
+      "page": 5,
+      "cell": 0,
+      "uv": [
+        0.025,
+        0.5074404761904762,
+        0.17455357142857142,
+        0.9925595238095238
+      ],
+      "aspect": 0.5138036809815951,
+      "file": "cast/celestial/celestial-51.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-51.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "Night spirit, beautiful adult woman with deep indigo complexion and silvery hair, crescent crown of gold and pearls, rich midnight blue and violet silk dress embroidered with tiny golden stars, long pearl chains and gold bracelets, holding a covered gold lantern."
+    },
+    {
+      "id": "celestial-52",
+      "name": "空神·云绫天帛",
+      "family": "自然神众",
+      "page": 5,
+      "cell": 1,
+      "uv": [
+        0.21428571428571427,
+        0.5074404761904762,
+        0.38571428571428573,
+        0.9925595238095238
+      ],
+      "aspect": 0.588957055214724,
+      "file": "cast/celestial/celestial-52.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-52.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "Sky spirit, androgynous person with pale blue complexion and long flowing black hair, airy ornate cloud-shaped gold diadem, flowing cobalt and rose-gold layered silks with cloud embroidery, long pale turquoise scarves, layered gemstone shoulder chains, holds a crystal orb."
+    },
+    {
+      "id": "celestial-53",
+      "name": "天神·虹锦宝服",
+      "family": "自然神众",
+      "page": 5,
+      "cell": 2,
+      "uv": [
+        0.4080357142857143,
+        0.5074404761904762,
+        0.5915178571428571,
+        0.9925595238095238
+      ],
+      "aspect": 0.6303680981595092,
+      "file": "cast/celestial/celestial-53.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-53.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "Sky deity, regal male with warm brown complexion, elaborate five-point gold jeweled crown, rich emerald and vermilion celestial court robes with iridescent gold brocade, oversized pearl and ruby chest ornaments, gentle open-handed greeting."
+    },
+    {
+      "id": "celestial-54",
+      "name": "饮食神·宝盘供果",
+      "family": "自然神众",
+      "page": 5,
+      "cell": 3,
+      "uv": [
+        0.6133928571428572,
+        0.5074404761904762,
+        0.7866071428571428,
+        0.9925595238095238
+      ],
+      "aspect": 0.5950920245398773,
+      "file": "cast/celestial/celestial-54.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-54.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "Nourishment deity, cheerful plump woman with softly smiling face, gold crown with pearl fruit-shaped pendants, magnificent magenta and gold embroidered dress, teal cape and brocade waist panels, layered amber jewelry, carries a golden platter with colorful fruit."
+    },
+    {
+      "id": "celestial-55",
+      "name": "草木神·百卉璎珞",
+      "family": "自然神众",
+      "page": 5,
+      "cell": 4,
+      "uv": [
+        0.8169642857142857,
+        0.5074404761904762,
+        0.9830357142857142,
+        0.9925595238095238
+      ],
+      "aspect": 0.5705521472392638,
+      "file": "cast/celestial/celestial-55.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-55.webp",
+      "sourceParagraph": "pT13p0778a0616",
+      "appearance": "Flora spirit, youthful adult with soft green complexion and leaf-shaped ears, elaborate crown of gold flowers, jade leaves and coral blossoms, flowing deep green and pink gold-embroidered silk robes, pearl garlands and gold vine armlets, holds a bouquet of sacred flowers."
+    },
+    {
+      "id": "celestial-56",
+      "name": "慈心鬼王眷属·赤金护衣",
+      "family": "鬼神众",
+      "page": 5,
+      "cell": 5,
+      "uv": [
+        0.022767857142857142,
+        0.007440476190476164,
+        0.1767857142857143,
+        0.49255952380952384
+      ],
+      "aspect": 0.5291411042944786,
+      "file": "cast/celestial/celestial-56.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-56.webp",
+      "sourceParagraph": "pT13p0778a0916",
+      "appearance": "Anonymous benevolent ghost court attendant with pale turquoise skin, subtle ivory tusks and curled side horns, elaborate red-gold lotus crown, luxurious red and ivory brocade long robes, engraved gold shoulder collar, palms gently joined, kindly smiling face."
+    },
+    {
+      "id": "celestial-57",
+      "name": "福利鬼王眷属·宝藏璎珞",
+      "family": "鬼神众",
+      "page": 5,
+      "cell": 6,
+      "uv": [
+        0.2125,
+        0.007440476190476164,
+        0.38705357142857144,
+        0.49255952380952384
+      ],
+      "aspect": 0.5996932515337423,
+      "file": "cast/celestial/celestial-57.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-57.webp",
+      "sourceParagraph": "pT13p0778a0916",
+      "appearance": "Stocky smiling ghost noble with golden-ochre skin, tiny tusks and broad face, rich purple and emerald embroidered robes, tall gem-filled gold crown, heavy jewel necklaces and carved belt, carries a lidded golden treasure bowl."
+    },
+    {
+      "id": "celestial-58",
+      "name": "大爱敬鬼王眷属·绀青礼衣",
+      "family": "鬼神众",
+      "page": 5,
+      "cell": 7,
+      "uv": [
+        0.41651785714285716,
+        0.007440476190476164,
+        0.5834821428571428,
+        0.49255952380952384
+      ],
+      "aspect": 0.5736196319018405,
+      "file": "cast/celestial/celestial-58.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-58.webp",
+      "sourceParagraph": "pT13p0778a0916",
+      "appearance": "Tall feminine ghost court attendant with light violet skin, two tiny gold-tipped horns, magnificent azure and coral formal robes with gold arabesque borders, high golden crown and pearl strands, respectfully holding a folded crimson brocade offering."
+    },
+    {
+      "id": "celestial-59",
+      "name": "摄毒鬼王眷属·碧玉金甲",
+      "family": "鬼神众",
+      "page": 5,
+      "cell": 8,
+      "uv": [
+        0.6111607142857143,
+        0.007440476190476164,
+        0.7883928571428571,
+        0.49255952380952384
+      ],
+      "aspect": 0.6088957055214724,
+      "file": "cast/celestial/celestial-59.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-59.webp",
+      "sourceParagraph": "pT13p0778a0916",
+      "appearance": "Peaceful male ghost guardian with jade-green skin and two short black horns, distinct small ivory tusks, emerald and black-gold ceremonial armor over purple patterned silk, jade protective ornaments, carries a sealed ornate medicinal flask, kind natural smile."
+    },
+    {
+      "id": "celestial-60",
+      "name": "恶目鬼王眷属·三目宝卫",
+      "family": "鬼神众",
+      "page": 5,
+      "cell": 9,
+      "uv": [
+        0.8191964285714286,
+        0.007440476190476164,
+        0.9803571428571428,
+        0.49255952380952384
+      ],
+      "aspect": 0.553680981595092,
+      "file": "cast/celestial/celestial-60.png",
+      "thumbnail": "cast/celestial/thumbs/celestial-60.webp",
+      "sourceParagraph": "pT13p0778a0916",
+      "appearance": "Anonymous three-eyed ghost guardian with copper-red skin, one clear small third eye on forehead, broad dignified face and mild smile, elaborate gold crown above third eye, dark indigo and ruby ornamental armor with gold brocade lower robes, hands clasped calmly."
+    }
+  ],
+  "sources": [
+    {
+      "paragraph": "pT13p0777c2705",
+      "text": "出如是等不可說不可說音已，娑婆世界及他方國土，有無量億天龍鬼神，亦集到忉利天宮。所謂四天王天、忉利天、須焰摩天、兜率陀天、化樂天、他化自在天、梵眾天、梵輔天、大梵天、少光天、無量光天、光音天、少淨天、無量淨天、遍淨天、福生天、福愛天、廣果天、無想天、無煩天、無熱天、善見天、善現天、色究竟天、摩醯首羅天，乃至非想非非想處天，一切天眾、龍眾、鬼神等眾，悉來集會。"
+    },
+    {
+      "paragraph": "pT13p0778a2105",
+      "text": "文殊師利白佛言：「世尊！我已過去久修善根，證無礙智，聞佛所言，即當信受。小果聲聞、天龍八部，及未來世諸眾生等，雖聞如來誠實之語，必懷疑惑，設使頂受，未免興謗。唯願世尊，廣說地藏菩薩摩訶薩因地作何行、立何願，而能成就不思議事？」"
+    },
+    {
+      "paragraph": "pT13p0778a0616",
+      "text": "復有他方國土，及娑婆世界海神、江神、河神、樹神、山神、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+    },
+    {
+      "paragraph": "pT13p0778a0916",
+      "text": "復有他方國土，及娑婆世界諸大鬼王——所謂惡目鬼王、噉血鬼王、噉精氣鬼王、噉胎卵鬼王、行病鬼王、攝毒鬼王、慈心鬼王、福利鬼王、大愛敬鬼王，如是等鬼王，皆來集會。"
+    }
+  ],
+  "reference": "https://www.baus-ebs.org/sutra/jan-read/002/09.htm",
+  "artistic": "依据本经诸天、龙众、鬼神、十四类自然神众及天龙八部名目设计；八部形貌参考佛教造像传统。六十位均为匿名会众，冠服、容貌、配色、持物和具体数量为艺术设定，不是经文规定。独立二维透明立绘，无真实侧背面或骨骼。"
+}

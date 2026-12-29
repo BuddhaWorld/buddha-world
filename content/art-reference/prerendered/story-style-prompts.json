@@ -1,0 +1,135 @@
+[
+  {
+    "id": "elder",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 長者子, the youthful male in green and ivory embroidered robes, black topknot and small gold hair tie. Change the pose to KNEELING respectfully on BOTH KNEES, toes/feet tucked beneath, sitting lightly back on heels, robe pooled naturally at both knees. Hands together in prayer at chest, gently smiling and gazing slightly upward. This is a young man, not an elderly man. Camera front with very slight three-quarter view; show full knees and lower hem, no throne or lotus.",
+    "refs": [
+      "./content/art-reference/story-style/elder.png",
+      "./apps/web/public/cast/prerendered/guanyin.png"
+    ]
+  },
+  {
+    "id": "brahmin",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 婆羅門女. Preserve her long black hair partly tied back with small flowers, warm face and gold earrings, violet blouse and ivory sari with ornate lavender and gold borders. Hands pressed together at chest, gently looking upward, standing naturally with both feet planted on one level. Preserve her design, use main-scene realism and detailed ivory/gold cloth.",
+    "refs": [
+      "./content/art-reference/story-style/brahmin.png",
+      "./apps/web/public/cast/prerendered/guanyin.png"
+    ]
+  },
+  {
+    "id": "guangmu",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 光目女. Preserve her very long black braid over shoulder, red-and-gold dress, blue-and-gold shawl, little hair flowers, carrying a bowl of fruit with two correctly formed hands. Both feet grounded, calm face slightly looking upward, compassionate smile. The bowl contains fruit, no new props.",
+    "refs": [
+      "./content/art-reference/story-style/guangmu.png",
+      "./apps/web/public/cast/prerendered/guanyin.png"
+    ]
+  },
+  {
+    "id": "yuedili",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 悅帝利, a mature older woman with gray streaked black hair neatly swept back, kind face and slight smile, maroon-purple sari with gold floral motifs, dark green and gold shawl, gold earrings. Preserve her age and fuller face/body; hands lightly clasped at waist with correct fingers, stand with both feet on one level.",
+    "refs": [
+      "./content/art-reference/story-style/yuedili.png",
+      "./apps/web/public/cast/prerendered/guanyin.png"
+    ]
+  },
+  {
+    "id": "shakyamuni-hands-v2",
+    "prompt": "Use case: precise-object-edit. The attached COMPLETE TRANSPARENT BUDDHA is the edit target. The left hand resting in the lap (viewer-right) currently reads as only 3 long fingers and a thumb. Make a very small local correction to that LAP HAND ONLY: show FOUR distinct gently curved fingers plus ONE thumb. Turn the palm just slightly more upward toward the camera so that the four fingertips are individually visible, softly staggered like a fan: index, middle, ring, little finger. The little finger must be a separate shorter fourth finger along the bottom edge, connected to its own knuckle, not a crease or duplication. The thumb is clearly separated above the four fingers. Exactly five digits, realistic tendons, knuckles and nails; natural relaxed palm-up meditation gesture. Keep the exact approved face, compassionate smile, eyes, hair, raised teaching hand, robe, lotus, lighting, proportions and square full-body framing unchanged. In particular DO NOT change the already corrected raised right hand. Output complete original figure, transparent alpha background retained, no scenery, no annotations, no text. No face change.",
+    "refs": [
+      "[本机目录]/.codex/generated_images/01a25d76-7e41-7d03-99e0-7691f654d295/exec-6221f459-b47c-4ffc-822f-f44df15e1376.png"
+    ]
+  },
+  {
+    "id": "arhat",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 光目故事中的罗汉, elderly bald monk with wise lined face, peaceful closed eyes, ears of ordinary monk length, subtle benevolent smile. Preserve rust-ochre asymmetrical monastic robe, crossed-leg meditation seated on ground, two calm hands in lap. No crown, no Buddha hair curls, no lotus or halo. Full folded robe base and knees visible.",
+    "refs": [
+      "./content/art-reference/story-style/arhat.png",
+      "./apps/web/public/cast/prerendered/guanyin.png"
+    ]
+  },
+  {
+    "id": "brahmin-seated",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 婆羅門女, SAME original young woman, violet blouse, ivory sari with lavender and fine gold border, long wavy dark hair with orange small flower hair clip, gold earrings and fine necklaces. Keep exact seated cross-legged pose with hands resting in lap, on her small plain woven mat. Natural slight smile and eyes gently closed. Full mat and cloth border visible, entire silhouette on transparent background. Preserve her distinct original face; do not turn her into Guanyin.",
+    "refs": [
+      "./content/art-reference/story-style/brahmin-seated.png",
+      "./apps/web/public/cast/prerendered/guanyin.png"
+    ]
+  },
+  {
+    "id": "assembly-visitors",
+    "prompt": "Use case: game-asset sprite atlas. Use attached image ONLY for photorealistic material/rendering STYLE: natural realistic faces, beautifully detailed woven cloth, soft diffuse light, calm kind expressions. Create a single wide transparent PNG sprite atlas of EXACTLY EIGHT DIFFERENT anonymous ordinary Buddhist assembly attendees in a precise 4 COLUMN by 2 ROW regular grid. One whole standing person centered in each equal rectangular cell. Equal scale, feet aligned at 96% of each cell height, top of head at 8%, each figure inside its own cell with clear transparent margins; no overlap across cells. Four men and four women of varied adult ages, including an elderly gray-haired man and woman, one ordinary shaved monk and one shaved nun. Modest muted colored robes: sage gray, dusty blue, beige, taupe, clay, lilac, olive, brown. Clothing with restrained fine golden hems, not royal. Some hands together, some held calmly at waist. All gently smiling, respectful listening, all five digits when visible. Each face clearly distinct. NOT Buddha or bodhisattva identities, NOT any main-scene hero: NO crowns, NO tall hair buns, NO elongated earlobes, NO forehead jewels, NO lotus bases, NO halos, NO staffs, NO swords, NO vases or fruit bowls. No copy of attached woman's identity or white royal clothing. Realistic quiet supporting extras, not statues, cartoons or puppets. Transparent background without scenery or contact shadow, no text, no grid lines, no frame. This is a production sprite atlas, preserve strict 4x2 cell layout.",
+    "refs": [
+      "./apps/web/public/cast/prerendered/guanyin.png"
+    ]
+  },
+  {
+    "id": "lion-buddha",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 师子奋迅具足万行如来. Preserve the standing red/warm maroon brocade outer robe and ivory gold under robe, black curled hair and small ushnisha, long ears, distinct mature gentle face. Raised right hand teaching mudra (thumb and index touching, three other fingers); left palm open naturally at waist. Whole body and both feet grounded at same level, NO lotus pedestal and no halo. Match main-scene Shakyamuni's fine realism, not his white outfit or his face exactly.",
+    "refs": [
+      "./content/art-reference/story-style/lion-buddha.png",
+      "./apps/web/public/cast/prerendered/shakyamuni.png"
+    ]
+  },
+  {
+    "id": "flower-buddha",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 觉华定自在王如来. Preserve original slender standing figure with black curled hair, serene slightly smiling face, ivory/white embroidered robe with soft pink panels and gold edging, holding one pink lotus upright at chest with both hands gently around its stem. No crown or new prop, no pedestal, no halo. Natural correctly formed fingers. Full body with toes visible under hem at common ground level.",
+    "refs": [
+      "./content/art-reference/story-style/flower-buddha.png",
+      "./apps/web/public/cast/prerendered/shakyamuni.png"
+    ]
+  },
+  {
+    "id": "buddha-4",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 清净莲华目如来. Preserve original cross-legged seated Buddha, black curl hair, gentle round face and compassionate smile, pink/rose robe with gold outlines and large subtle lotus brocade, ivory underrobe, hands resting in lap, whole pale pink lotus pedestal. Same physically realistic fine silk and skin style as the approved main scene Shakyamuni but different pink wardrobe, original face and hands in lap. All five digits per hand correctly formed.",
+    "refs": [
+      "./content/art-reference/story-style/buddha-4.png",
+      "./apps/web/public/cast/prerendered/shakyamuni.png"
+    ]
+  },
+  {
+    "id": "king-sarvajna",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 发愿早成佛的国王. Young clean-shaven male king. Preserve blue-teal robe embroidered with gold foliage over ivory gold clothes, small gold jeweled crown, curled dark hair, necklace and belt, gentle hand extended palm-up, other hand resting on belt. Same royal design and distinct youthful face as image 1, same photorealistic shading and clarity as image 2. Both sandals grounded, full feet visible.",
+    "refs": [
+      "./content/art-reference/story-style/king-sarvajna.png",
+      "./apps/web/public/cast/prerendered/guanyin.png"
+    ]
+  },
+  {
+    "id": "vow-king",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 发愿国王. Preserve the mature male king's black beard, dark long hair, small red-jeweled gold crown, warm maroon embroidered robe over ivory/gold clothing, gold belt and jewelry, right hand respectfully over chest and left arm resting naturally by side. His eyes look slightly upward; kind dignified smile. Do not change him into the young clean-shaven other king. Full feet and sandals visible on one common ground plane.",
+    "refs": [
+      "./content/art-reference/story-style/vow-king.png",
+      "./apps/web/public/cast/prerendered/guanyin.png"
+    ]
+  },
+  {
+    "id": "wudu",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 无毒鬼王. Preserve original upright dignified young male guardian design: long dark teal-black hair half tied with ornate golden small crown, slate-teal and ivory long robes, finely detailed gold guardian armor and shoulder pieces with small lion ornaments. Hands together in respectful prayer at chest. His face stays distinct: strong elegant male brows, composed friendly subtle smile, NOT terrifying, NO fangs, NO demon horns, not a woman, not Guanyin. Whole boots on same ground level. Same convincing skin, eyes, hair and brocade as approved main assembly characters.",
+    "refs": [
+      "./content/art-reference/story-style/wudu.png",
+      "./apps/web/public/cast/prerendered/guanyin.png"
+    ]
+  },
+  {
+    "id": "guangmu-child",
+    "prompt": "Use case: style-transfer. Image 1 is the specific character design to preserve. Image 2 is the APPROVED MAIN-SCENE ART STYLE ONLY, do not copy its identity, crown, face or props. Convert image 1 into the same exquisitely detailed cinematic photorealistic sacred-character rendering as image 2: natural beautiful compassionate facial features with a subtle warm smile, clear eyes/lips, soft ivory skin shading, lifelike proportions, finely woven brocade, controlled gold embroidery, soft diffuse light. Preserve the original character's distinct face, age, hair, clothing palette and identity. NOT cartoon, anime, illustration brush strokes, plastic toy or stone statue. Full body with entire feet/hem and hair inside frame, generous transparent margin. Genuine alpha background with no scenery, no halo, no ground, no cast shadow, no text, no borders. Anatomically correct hands with exactly five digits each and natural joints. Single character only. Character: 婢子（光目母转生）, an infant safely lying in the same oval woven basket. Preserve original baby face, short black hair, ivory swaddling blanket with simple gold floral pattern and gold hem, tiny visible hand. Gentle relaxed expression, slightly smiling, realistic baby proportions, no adult face, no new jewelry. The entire basket rests on its own flat base at bottom, full basket and blanket visible, no extra objects. Create transparent cutout with no floor or background.",
+    "refs": [
+      "./content/art-reference/story-style/guangmu-child.png",
+      "./apps/web/public/cast/prerendered/guanyin.png"
+    ]
+  },
+  {
+    "id": "yuedili-alpha",
+    "prompt": "Use case: background-removal. REMOVE ALL BACKGROUND from this approved character, including every brown/gray/colored glow. Keep only the exact woman, every strand of hair, complete sari, hands, ornaments and both sandals unchanged. This is a pure alpha cutout job: don't change her face, smile, colors, clothing, pose or scale. Produce a full-body transparent PNG with genuine clear alpha outside the woman and between limbs. No background gradient, no floor, no shadow, no added halo, no redesign. All garment edges and both sandals must stay inside image with a narrow transparent margin.",
+    "refs": [
+      "[本机目录]/.codex/generated_images/01a25d76-7e41-7d03-99e0-7691f654d295/exec-01058eb8-f25d-402c-8491-37d3c23092ab.png"
+    ]
+  },
+  {
+    "id": "shakyamuni-hands-v3",
+    "refs": [
+      "[本机目录]/.codex/generated_images/01a25d76-7e41-7d03-99e0-7691f654d295/exec-7e5af44b-96bb-40f4-94c8-0e4c409ca406.png",
+      "./work/style-refresh/review/lap-hand-v2.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Image 1 is the COMPLETE transparent full-body character to edit; image 2 is a magnified crop of its defective lap hand, for localization only. Fix ONLY this left lap hand; it currently shows only THREE elongated fingers. Change its pose very slightly so the palm faces more upward AND toward the viewer, and clearly display FOUR elongated fingers side by side, with FOUR separate fingertip silhouettes and FOUR corresponding fingernails. Spread the four fingertips gently apart so they cannot hide each other: index finger, longest middle finger, ring finger, shortest little finger, plus the ONE bent thumb above the palm. Thus FIVE digits total on this hand, counted as four long fingers plus thumb, NOT three plus thumb. Correct underlying knuckles and palm, short natural nails, realistic skin, soft compassionate meditation gesture, wrist remains attached under same sleeve. It is acceptable to widen this palm a little and make the little finger visible below the ring finger. Do not preserve the existing incorrect silhouette. Keep the body, face, eyes, beautiful subtle smile, hair, raised hand, robes, lotus, light, and every other region of image 1 unchanged. Output the WHOLE original square full-body Buddha cutout, not a hand crop. Preserve genuine transparent background. No text or annotations."
+  }
+]

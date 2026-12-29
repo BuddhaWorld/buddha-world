@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "mode": "内置图像生成",
+  "scenes": [
+    {
+      "id": "sukhavati-sages-v1",
+      "transparent": true,
+      "prompt": "Use case: historical-scene. Asset: transparent character sprite atlas for a Chinese Buddhist Pure Land exploration game. A precise 3-column by 2-row grid of SIX different full-body, beautifully colored painterly human figures, one figure centered in each equal cell, consistent scale, feet and head fully visible, ample transparent margins separating cells, no text or grid lines. Top row: three individual late-Ming Chinese scholar-devotees, artistic interpretations of the Gong'an Yuan brothers rather than authentic portraits. Left elder scholar in muted indigo loose long robe and simple black scholar cap, short grey beard, holding closed book at waist; middle mature scholar with neat black moustache and short beard, ivory and warm ochre robe, simple black cap, one hand gently open in conversation; right younger middle-aged scholar in blue-green long robe and black cap, small moustache, holding a folded manuscript and listening. Bottom row: left elderly Chinese Buddhist monk with shaved head, expressive kind lined face, gold-ochre robe with deep russet kasaya, holding prayer beads and gesturing gently; middle mature Chinese Buddhist monk in saffron and muted emerald-edged robe, shaved head, palms together listening; right another mature monk in deep red and warm cream robe, shaved head, holding a sutra scroll and open hand in explanation. All are standing on their own feet, relaxed and dignified, slight three-quarter conversational poses, face details legible, natural skin separated from fabric colors, fine textile folds, soft neutral frontal daylight matching a sunlit gold Pure Land. Painted living people, not statues, not low-poly models. Background genuinely transparent alpha. No scenery, pedestals, halos, floating particles, labels, borders, modern items, exaggerated costume jewelry, or cast shadows outside the silhouettes. Consistent elegant devotional illustration style. Exact uniform grid layout is essential for runtime UV sampling.",
+      "output": "apps/web/public/atlas-people/sukhavati-sages-v1.png",
+      "original": "[本机目录]/.codex/generated_images/01a24f08-3dca-7a12-9739-4b454e7580c2/exec-84d9e7ae-2a01-482e-a146-435b817a7066.png",
+      "artistic": "历史人物形貌为艺术设计，非真实肖像；三袁同席为情境编排。"
+    }
+  ]
+}

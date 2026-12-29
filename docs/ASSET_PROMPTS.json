@@ -1,0 +1,26 @@
+{
+  "mode": "内置图像生成工具",
+  "references": [
+    {"file": "content/art-reference/佛陀形象参考.png", "role": "用户指定的人物外观参考"},
+    {"file": "content/art-reference/天宫场景参考.png", "role": "用户提供的天宫环境参考"}
+  ],
+  "assets": [
+    {
+      "file": "archive/character-studies/public/models/human/face-anime.png",
+      "input": "work/human-reference/Map-COL.jpg；content/art-reference/佛陀形象参考.png",
+      "prompt": "Image 1 is the EDIT TARGET: a square UV-unwrapped skin color texture for a three-dimensional human head. Image 2 is ONLY the style and identity reference: use its gentle living Buddhist character face, without copying the whole scene. Deliver ONLY an edited square UV texture, NOT a portrait or illustration scene. Preserve the exact pixel positions, UV distortion, canvas proportions, ear/eyelid/nose/mouth/eyebrow locations, neck and head silhouette of image 1 so it can be mapped directly to the same 3D mesh. Repaint its skin as a beautifully hand-painted anime character in the same style as image 2: youthful smooth warm peach/golden skin, graceful curved dark brows, calm closed eyes with fine dark upper eyelash lines, gentle small smiling rosy lips, clean-shaven cheeks with subtle soft blush. Remove all stubble, scalp hair, red eye markers and moles. Retain very subtle facial shading but do not bake strong directional light or shadows. Living colored skin, absolutely no stone, metal, clay, plastic or statue appearance. Keep the whole scalp skin colored because three-dimensional black hair is added separately. Do not move any UV features. No text, no border, no flowers, no halo, no clothes. The result must have the same original flat distorted UV layout as image 1, with skin painted throughout the image."
+    },
+    {
+      "file": "archive/character-studies/public/models/human/silk.png",
+      "input": "无图片输入",
+      "prompt": "A square physically realistic seamless tileable fabric material photograph for a three-dimensional Buddhist robe. Flat perfectly overhead 1:1 texture swatch filling the image edge to edge, rich warm saffron / golden ochre natural silk with microscopic visible interwoven fibers and understated antique gold thread woven floral-lotus jacquard. Dense tiny thread grain, delicate organic repeating pattern, realistic cloth color variation. Pattern subtle, weave readable, flat unlit base color for physically based rendering. No actual folds, no draped cloth, no shadows, no scene, no humans, no border, no text, no lighting gradient, no specular baked highlights. Photorealistic natural silk texture, not gold metal, not an illustration. Truly seamless matching opposite edges."
+    },
+    {
+      "file": "apps/web/public/textures/celestial-cloud.png",
+      "transparent_background": true,
+      "input": "无图片输入",
+      "prompt": "A single wide horizontally stretched cloud bank as a transparent-background game environment sprite, approximately 3:1 landscape composition. Luxurious layers of softly billowing white cumulus clouds, delicate warm ivory and pale gold sunlit edges, a little pale lavender and cool blue shaded underside to show rounded volume, heavenly serene anime fantasy illustration quality, soft natural painterly detail, NOT abstract blurry fog. Entire cloud is visible with soft feathered transparent edges, fills most width, middle gently rounded and irregular, clean genuinely transparent empty surroundings. No sky, no ground, no horizon line, no buildings, no people, no halos, no text, no border. This will be placed as a distant cloud layer inside a three dimensional golden celestial palace."
+    }
+  ],
+  "unused": "用户提供动漫参考前生成的写实皮肤纹理未接入项目；旧泥塑扫描已退出当前运行时。"
+}

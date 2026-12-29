@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-12",
+  "intro": "感谢让这场法会得以呈现的表演艺术家、声音创作者、佛典整理者与工具开发者。每一段声音、每一幅画面，都有值得记住的来处。",
+  "disclosure": "本项目经文对白为人工智能合成。致谢原作艺术家的声线与表演参考，不表示各位老师为本项目录音、参与制作、授权或背书。原剧参考对白不作为项目音频分发。",
+  "voiceSources": [
+    {
+      "id": "buddha-reference",
+      "title": "如来参考声线",
+      "voiceArtist": "王玉立",
+      "performer": "朱龙广",
+      "description": "感谢王玉立老师塑造的沉稳声线，以及朱龙广老师的如来表演。参考央视电视剧官方发布的八六版《西游记》第四集《困囚五行山》。",
+      "roles": [
+        "shakyamuni",
+        "lion-buddha",
+        "flower-buddha",
+        "buddha-4"
+      ],
+      "links": [
+        {
+          "title": "原剧参考 · 第四集",
+          "url": "https://www.youtube.com/watch?v=85pih3fyrqI"
+        },
+        {
+          "title": "配音署名资料",
+          "url": "https://www.sohu.com/a/279505270_802923"
+        }
+      ]
+    },
+    {
+      "id": "guanyin-reference",
+      "title": "观音参考声线",
+      "voiceArtist": "张筠英",
+      "performer": "左大玢",
+      "description": "感谢张筠英老师的观音配音，以及左大玢老师慈和庄重的观音表演。参考央视电视剧官方发布的第六集《祸起观音院》。",
+      "roles": [
+        "guanyin"
+      ],
+      "links": [
+        {
+          "title": "原剧参考 · 第六集",
+          "url": "https://www.youtube.com/watch?v=NvCZHcNRf4w"
+        },
+        {
+          "title": "张筠英老师自述配音经历",
+          "url": "https://k.sina.com.cn/article_1617264814_606580ae02001d1te.html"
+        },
+        {
+          "title": "左大玢老师讲述戏剧人生",
+          "url": "https://jwc.hnu.edu.cn/info/1235/10125.htm"
+        }
+      ]
+    },
+    {
+      "id": "tang-reference",
+      "title": "唐三藏参考声线",
+      "voiceArtist": "张云明",
+      "performer": "汪粤",
+      "description": "感谢张云明老师的唐三藏配音。经文旁白参考第六集《祸起观音院》，该集唐三藏由汪粤老师扮演；也感谢八六版《西游记》全体演职人员。",
+      "roles": [
+        "narrator"
+      ],
+      "links": [
+        {
+          "title": "原剧参考 · 第六集",
+          "url": "https://www.youtube.com/watch?v=NvCZHcNRf4w"
+        },
+        {
+          "title": "张云明老师介绍",
+          "url": "https://piaofang.maoyan.com/i/celebrity/597574/intro"
+        }
+      ]
+    }
+  ],
+  "presetThanks": "感谢 MiniMax 预设音色制作团队。以下列出每个人物实际采用的预设名称；项目记录未提供这些预设背后的真人姓名，不将它们署名为某位演员。",
+  "voiceRoles": [
+    {
+      "id": "shakyamuni",
+      "name": "释迦牟尼佛",
+      "source": "buddha-reference",
+      "preset": null,
+      "style": "八六版如来参考声线，庄重慈和"
+    },
+    {
+      "id": "narrator",
+      "name": "经文旁白",
+      "source": "tang-reference",
+      "preset": null,
+      "style": "八六版唐三藏参考声线，平和清晰叙述"
+    },
+    {
+      "id": "guanyin",
+      "name": "观世音菩萨",
+      "source": "guanyin-reference",
+      "preset": null,
+      "style": "八六版观音参考声线，慈和庄重"
+    },
+    {
+      "id": "lion-buddha",
+      "name": "师子奋迅具足万行如来",
+      "source": "buddha-reference",
+      "preset": null,
+      "style": "八六版如来参考声线，庄重慈和"
+    },
+    {
+      "id": "flower-buddha",
+      "name": "觉华定自在王如来",
+      "source": "buddha-reference",
+      "preset": null,
+      "style": "八六版如来参考声线，庄重慈和"
+    },
+    {
+      "id": "buddha-4",
+      "name": "清净莲华目如来",
+      "source": "buddha-reference",
+      "preset": null,
+      "style": "八六版如来参考声线，庄重慈和"
+    },
+    {
+      "id": "ksitigarbha",
+      "name": "地藏菩萨",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Gentleman",
+      "style": "沉稳温润的男声，悲愿与慈悲"
+    },
+    {
+      "id": "manjushri",
+      "name": "文殊师利菩萨",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Gentle_Youth",
+      "style": "清朗平稳的男声"
+    },
+    {
+      "id": "samantabhadra",
+      "name": "普贤菩萨",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Lyrical_Voice",
+      "style": "温厚庄重的男声"
+    },
+    {
+      "id": "akasagarbha",
+      "name": "虚空藏菩萨",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Radio_Host",
+      "style": "清晰沉静的男声"
+    },
+    {
+      "id": "dingzizai",
+      "name": "定自在王菩萨",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Male_Announcer",
+      "style": "端正沉着的男声"
+    },
+    {
+      "id": "puguang",
+      "name": "普广菩萨",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Gentleman",
+      "style": "端正温厚的男声"
+    },
+    {
+      "id": "brahmin",
+      "name": "婆罗门女",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Warm_Bestie",
+      "style": "清澈柔和的成年女声，救母哀求处保留悲伤与克制抽泣"
+    },
+    {
+      "id": "guangmu",
+      "name": "光目女",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Wise_Women",
+      "style": "悲悯坚定的女声"
+    },
+    {
+      "id": "maya",
+      "name": "摩耶夫人",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Wise_Women",
+      "style": "慈和庄重的成熟女声"
+    },
+    {
+      "id": "guangmu-child",
+      "name": "婢子（光目母转生）",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Warm_Girl",
+      "style": "柔弱稚嫩而悲伤的女声"
+    },
+    {
+      "id": "elder",
+      "name": "长者子",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Gentle_Youth",
+      "style": "年轻而郑重的男声"
+    },
+    {
+      "id": "daibian",
+      "name": "大辩长者",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Reliable_Executive",
+      "style": "温厚沉稳的长者男声"
+    },
+    {
+      "id": "arhat",
+      "name": "光目故事中的罗汉",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Radio_Host",
+      "style": "平和清晰的男声"
+    },
+    {
+      "id": "wudu",
+      "name": "无毒鬼王",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Reliable_Executive",
+      "style": "低沉端正、从容解释的鬼王男声"
+    },
+    {
+      "id": "edu",
+      "name": "恶毒鬼王",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Male_Announcer",
+      "style": "低沉有力的鬼王男声"
+    },
+    {
+      "id": "zhuming",
+      "name": "主命鬼王",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Radio_Host",
+      "style": "厚重肃穆的鬼王男声"
+    },
+    {
+      "id": "yama",
+      "name": "阎罗天子",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Male_Announcer",
+      "style": "威严平稳的男声"
+    },
+    {
+      "id": "dhritarashtra",
+      "name": "持国天王",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_Reliable_Executive",
+      "style": "庄重有力的天王男声"
+    },
+    {
+      "id": "jianlao",
+      "name": "坚牢地神",
+      "source": "minimax-preset",
+      "preset": "Chinese (Mandarin)_News_Anchor",
+      "style": "端庄坚定的地神女声"
+    }
+  ],
+  "otherVoices": [
+    {
+      "title": "迎请与作者原声",
+      "description": "感谢项目作者提供声音并授权制作自己的合成音色，用于三段迎请。作者原声领诵《开经偈》与合成伴诵的本机合声另行保留；真人录音与合成迎请分别标识。"
+    },
+    {
+      "title": "仪轨领诵与伴诵",
+      "description": "七段仪轨合成领诵采用 MiniMax 的 Gentleman，伴诵采用 Wise_Women；邀请同诵采用 Gentleman。单独的《开经偈》伴诵同样采用 Wise_Women。"
+    },
+    {
+      "title": "来会大众与微妙音声",
+      "description": "开场人群氛围由 ElevenLabs Sound Effects V3 经 fal.ai 生成。十六种微妙音声及持续基底为本项目用程序合成并混音的艺术声景，不是寺院实录或真人梵唱。"
+    }
+  ],
+  "tools": [
+    {
+      "id": "codex",
+      "name": "OpenAI Codex",
+      "status": "current",
+      "usage": "程序协作、内容整理、读音规则维护、测试与制作记录。",
+      "url": "https://openai.com/codex/",
+      "evidence": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "id": "image-gen",
+      "name": "OpenAI 图像生成",
+      "status": "current",
+      "usage": "佛菩萨与故事人物绘像、华服会众、云海与情境图的生成和修订。调用记录记为 image_gen，未记录具体模型版本。",
+      "url": "https://developers.openai.com/api/docs/guides/image-generation",
+      "evidence": [
+        "docs/PRERENDERED_ASSEMBLY.json",
+        "docs/STATUS.md"
+      ]
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax · speech-2.8-hd / Voice Clone",
+      "status": "current",
+      "usage": "经文与仪轨语音合成，影视角色参考音色和作者授权音色的建立；其他人物采用服务预设音色。",
+      "url": "https://www.minimaxi.com/",
+      "evidence": [
+        "scripts/generate-buddha-voice.mjs",
+        "scripts/generate-ceremony-voice.mjs",
+        "scripts/voice-roles.mjs"
+      ]
+    },
+    {
+      "id": "fal",
+      "name": "fal.ai",
+      "status": "current",
+      "usage": "入场人群音效的生成平台；也用于早期人物三维模型试制。",
+      "url": "https://fal.ai/",
+      "evidence": [
+        "docs/ARRIVAL_CROWD.md",
+        "docs/VIDEO_CHARACTER_MODELS.json"
+      ]
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs Sound Effects V3",
+      "status": "current",
+      "usage": "生成开场熙攘的人群环境音，再由项目处理为渐弱退出的循环声景。",
+      "url": "https://fal.ai/models/elevenlabs/sound-effects/v3",
+      "evidence": [
+        "docs/ARRIVAL_CROWD.md"
+      ]
+    },
+    {
+      "id": "whisper",
+      "name": "OpenAI Whisper / faster-whisper",
+      "status": "assist",
+      "usage": "辅助参考片段转写、配音抽查与佛菩萨名号时间对齐；识别结果不代替注音底本和人工审听。",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "evidence": [
+        "docs/ACKNOWLEDGEMENTS.md"
+      ]
+    },
+    {
+      "id": "hunyuan21",
+      "name": "腾讯混元 Hunyuan3D 2.1",
+      "status": "archive",
+      "usage": "早期佛像形状生成试验，已归档；当前法会人物使用二维绘像。",
+      "url": "https://huggingface.co/spaces/tencent/Hunyuan3D-2.1",
+      "evidence": [
+        "packages/shared-assets/registry.json"
+      ]
+    },
+    {
+      "id": "hunyuan31",
+      "name": "腾讯混元 Hunyuan3D 3.1",
+      "status": "archive",
+      "usage": "经 fal.ai 进行人物三维模型试制，结果已归档，未作为当前法会人物使用。",
+      "url": "https://fal.ai/models/fal-ai/hunyuan-3d/v3.1/pro/image-to-3d",
+      "evidence": [
+        "docs/VIDEO_CHARACTER_MODELS.json"
+      ]
+    },
+    {
+      "id": "rodin",
+      "name": "Hyper3D Rodin 2.5",
+      "status": "archive",
+      "usage": "经 fal.ai 进行人物三维模型试制，结果已归档，未作为当前法会人物使用。",
+      "url": "https://fal.ai/models/fal-ai/hyper3d/rodin/v2.5",
+      "evidence": [
+        "docs/VIDEO_CHARACTER_MODELS.json"
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "title": "经文底本 · 佛教电子佛典基金会",
+      "description": "感谢 CBETA 对佛典的整理与校订。《地藏菩萨本愿经》采用项目保存的《大正藏》第十三册第四一二号快照；简体转换独立于原文，许可随底本保留。",
+      "links": [
+        {
+          "title": "查阅全经底本",
+          "url": "https://cbetaonline.dila.edu.tw/zh/T0412"
+        }
+      ]
+    },
+    {
+      "title": "读音参考 · 佛弟子网与仁慧草堂",
+      "description": "感谢《地藏经》注音资料的整理与公开。注音用于修正合成输入，页面经文不因同音替换而改写。",
+      "links": [
+        {
+          "title": "查阅注音资料",
+          "url": "https://fodizi.net/fojing/23/7169.html"
+        }
+      ]
+    },
+    {
+      "title": "材质与天空 · Rob Tuytel",
+      "description": "bark_brown_02，按 CC0 1.0 使用。用于场景材质或天空，属于艺术表达。",
+      "links": [
+        {
+          "title": "素材来源",
+          "url": "https://polyhaven.com/a/bark_brown_02"
+        },
+        {
+          "title": "许可说明",
+          "url": "https://polyhaven.com/license"
+        }
+      ]
+    },
+    {
+      "title": "材质与天空 · Rob Tuytel",
+      "description": "sandstone_blocks_05，按 CC0 1.0 使用。用于场景材质或天空，属于艺术表达。",
+      "links": [
+        {
+          "title": "素材来源",
+          "url": "https://polyhaven.com/a/sandstone_blocks_05"
+        },
+        {
+          "title": "许可说明",
+          "url": "https://polyhaven.com/license"
+        }
+      ]
+    },
+    {
+      "title": "材质与天空 · Rob Tuytel",
+      "description": "aerial_grass_rock，按 CC0 1.0 使用。用于场景材质或天空，属于艺术表达。",
+      "links": [
+        {
+          "title": "素材来源",
+          "url": "https://polyhaven.com/a/aerial_grass_rock"
+        },
+        {
+          "title": "许可说明",
+          "url": "https://polyhaven.com/license"
+        }
+      ]
+    },
+    {
+      "title": "材质与天空 · Amal Kumar",
+      "description": "rocky_terrain_02，按 CC0 1.0 使用。用于场景材质或天空，属于艺术表达。",
+      "links": [
+        {
+          "title": "素材来源",
+          "url": "https://polyhaven.com/a/rocky_terrain_02"
+        },
+        {
+          "title": "许可说明",
+          "url": "https://polyhaven.com/license"
+        }
+      ]
+    },
+    {
+      "title": "材质与天空 · Dimitrios Savva",
+      "description": "stone_floor，按 CC0 1.0 使用。用于场景材质或天空，属于艺术表达。",
+      "links": [
+        {
+          "title": "素材来源",
+          "url": "https://polyhaven.com/a/stone_floor"
+        },
+        {
+          "title": "许可说明",
+          "url": "https://polyhaven.com/license"
+        }
+      ]
+    },
+    {
+      "title": "材质与天空 · Jarod Guest、Sergej Majboroda",
+      "description": "hilly_terrain_01_puresky，按 CC0 1.0 使用。用于场景材质或天空，属于艺术表达。",
+      "links": [
+        {
+          "title": "素材来源",
+          "url": "https://polyhaven.com/a/hilly_terrain_01_puresky"
+        },
+        {
+          "title": "许可说明",
+          "url": "https://polyhaven.com/license"
+        }
+      ]
+    },
+    {
+      "title": "开源制作工具",
+      "description": "感谢 Three.js、OpenCC-JS、Vite、TypeScript、FFmpeg、Python、NumPy、SciPy 与 Blender 社区，分别支持场景渲染、简体转换、构建、声音处理与本地美术制作。",
+      "links": [
+        {
+          "title": "Three.js",
+          "url": "https://threejs.org/"
+        },
+        {
+          "title": "OpenCC-JS",
+          "url": "https://github.com/nk2028/opencc-js"
+        },
+        {
+          "title": "FFmpeg",
+          "url": "https://ffmpeg.org/"
+        },
+        {
+          "title": "Blender",
+          "url": "https://www.blender.org/"
+        }
+      ]
+    }
+  ]
+}

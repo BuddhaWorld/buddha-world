@@ -1,0 +1,68 @@
+{
+  "status": "通过",
+  "checks": [
+    "南赡部洲专属地形、近景模型、材质和天空加载；视点高度正确；中文界面",
+    "环绕产生真实视差；台面漫游与四十二级石阶高度衔接",
+    "画卷与三维切换、刷新恢复、三类其他场景与重复入境无残留天空",
+    "手机专属取景、无横向溢出、触屏行走"
+  ],
+  "desktop": {
+    "state": {
+      "scene": "jambudvipa",
+      "visiting": true,
+      "walking": false,
+      "presentation": "space",
+      "artLoaded": true,
+      "skyLoaded": true,
+      "extent": 2400,
+      "groups": 9,
+      "scenes": 122,
+      "drawCalls": 52,
+      "triangles": 1161020,
+      "camera": [
+        0,
+        118,
+        218
+      ],
+      "errors": []
+    },
+    "timing": {
+      "frames": 117,
+      "seconds": 2.518700000017881,
+      "medianMs": 16.69999999999891,
+      "p95Ms": 50
+    }
+  },
+  "phone": {
+    "state": {
+      "scene": "jambudvipa",
+      "visiting": true,
+      "walking": false,
+      "presentation": "space",
+      "artLoaded": true,
+      "skyLoaded": true,
+      "extent": 2400,
+      "groups": 9,
+      "scenes": 122,
+      "drawCalls": 39,
+      "triangles": 1152444,
+      "camera": [
+        8,
+        127.00000000000003,
+        370
+      ],
+      "errors": []
+    },
+    "timing": {
+      "frames": 151,
+      "seconds": 2.5022999999880793,
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.700000000000728
+    }
+  },
+  "errors": [],
+  "warnings": [],
+  "failures": [],
+  "environment": "本机谷歌浏览器无界面运行；桌面 1600×1000、手机模拟 390×844；帧间隔仅为这次采样，不代表所有设备。",
+  "scope": "南赡部洲三维环境改造；未宣称与概念图达到同等美术质量。"
+}

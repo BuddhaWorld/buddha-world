@@ -1,0 +1,750 @@
+{
+  "checks": [
+    "八十九屏逐句推进，原文与白话准确对应",
+    "五十三幅图全部加载，地藏菩萨消息框与场景一致",
+    "讲述结束自动返回法会，并复用同一天宫背景",
+    "刷新恢复及回退准确",
+    "手机场景、消息框和下一句可用，无横向溢出",
+    "十二次切品复用同一天宫，避免重复建立巨构"
+  ],
+  "screens": [
+    {
+      "number": 1,
+      "sceneId": "ch05-heaven",
+      "buildMs": 7.800000011920929,
+      "textures": 31,
+      "geometries": 175
+    },
+    {
+      "number": 2,
+      "sceneId": "ch05-heaven",
+      "buildMs": 7.800000011920929,
+      "textures": 31,
+      "geometries": 175
+    },
+    {
+      "number": 3,
+      "sceneId": "ch05-heaven",
+      "buildMs": 7.800000011920929,
+      "textures": 31,
+      "geometries": 175
+    },
+    {
+      "number": 4,
+      "sceneId": "ch05-heaven",
+      "buildMs": 7.800000011920929,
+      "textures": 31,
+      "geometries": 175
+    },
+    {
+      "number": 5,
+      "sceneId": "ch05-heaven",
+      "buildMs": 7.800000011920929,
+      "textures": 31,
+      "geometries": 175
+    },
+    {
+      "number": 6,
+      "sceneId": "ch05-heaven",
+      "buildMs": 7.800000011920929,
+      "textures": 31,
+      "geometries": 175
+    },
+    {
+      "number": 7,
+      "sceneId": "ch05-hell-46",
+      "artwork": "hells/hell-46.png",
+      "buildMs": 4,
+      "textures": 32,
+      "geometries": 140
+    },
+    {
+      "number": 8,
+      "sceneId": "ch05-hell-01",
+      "artwork": "hells/hell-01.png",
+      "buildMs": 3.199999988079071,
+      "textures": 33,
+      "geometries": 140
+    },
+    {
+      "number": 9,
+      "sceneId": "ch05-hell-02",
+      "artwork": "hells/hell-02.png",
+      "buildMs": 2.9000000059604645,
+      "textures": 34,
+      "geometries": 140
+    },
+    {
+      "number": 10,
+      "sceneId": "ch05-hell-03",
+      "artwork": "hells/hell-03.png",
+      "buildMs": 2.800000011920929,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 11,
+      "sceneId": "ch05-hell-04",
+      "artwork": "hells/hell-04.png",
+      "buildMs": 2.7999999821186066,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 12,
+      "sceneId": "ch05-hell-05",
+      "artwork": "hells/hell-05.png",
+      "buildMs": 2.300000011920929,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 13,
+      "sceneId": "ch05-hell-06",
+      "artwork": "hells/hell-06.png",
+      "buildMs": 2.4000000059604645,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 14,
+      "sceneId": "ch05-hell-07",
+      "artwork": "hells/hell-07.png",
+      "buildMs": 2.0999999940395355,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 15,
+      "sceneId": "ch05-hell-08",
+      "artwork": "hells/hell-08.png",
+      "buildMs": 1.800000011920929,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 16,
+      "sceneId": "ch05-hell-09",
+      "artwork": "hells/hell-09.png",
+      "buildMs": 2.199999988079071,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 17,
+      "sceneId": "ch05-hell-10",
+      "artwork": "hells/hell-10.png",
+      "buildMs": 1.7999999821186066,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 18,
+      "sceneId": "ch05-hell-11",
+      "artwork": "hells/hell-11.png",
+      "buildMs": 2.100000023841858,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 19,
+      "sceneId": "ch05-hell-12",
+      "artwork": "hells/hell-12.png",
+      "buildMs": 2.2000000178813934,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 20,
+      "sceneId": "ch05-hell-13",
+      "artwork": "hells/hell-13.png",
+      "buildMs": 2,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 21,
+      "sceneId": "ch05-hell-14",
+      "artwork": "hells/hell-14.png",
+      "buildMs": 1.800000011920929,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 22,
+      "sceneId": "ch05-hell-15",
+      "artwork": "hells/hell-15.png",
+      "buildMs": 2,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 23,
+      "sceneId": "ch05-hell-16",
+      "artwork": "hells/hell-16.png",
+      "buildMs": 1.7999999821186066,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 24,
+      "sceneId": "ch05-hell-17",
+      "artwork": "hells/hell-17.png",
+      "buildMs": 2.4000000059604645,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 25,
+      "sceneId": "ch05-hell-18",
+      "artwork": "hells/hell-18.png",
+      "buildMs": 1.699999988079071,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 26,
+      "sceneId": "ch05-hell-19",
+      "artwork": "hells/hell-19.png",
+      "buildMs": 1.800000011920929,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 27,
+      "sceneId": "ch05-hell-20",
+      "artwork": "hells/hell-20.png",
+      "buildMs": 1.699999988079071,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 28,
+      "sceneId": "ch05-hell-21",
+      "artwork": "hells/hell-21.png",
+      "buildMs": 2.2000000178813934,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 29,
+      "sceneId": "ch05-hell-22",
+      "artwork": "hells/hell-22.png",
+      "buildMs": 1.9000000059604645,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 30,
+      "sceneId": "ch05-hell-23",
+      "artwork": "hells/hell-23.png",
+      "buildMs": 2.4000000059604645,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 31,
+      "sceneId": "ch05-hell-24",
+      "artwork": "hells/hell-24.png",
+      "buildMs": 2.2999999821186066,
+      "textures": 36,
+      "geometries": 140
+    },
+    {
+      "number": 32,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4.899999976158142,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 33,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4.899999976158142,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 34,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4.899999976158142,
+      "textures": 35,
+      "geometries": 175
+    },
+    {
+      "number": 35,
+      "sceneId": "ch05-hell-25",
+      "artwork": "hells/hell-25.png",
+      "buildMs": 2.7000000178813934,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 36,
+      "sceneId": "ch05-hell-26",
+      "artwork": "hells/hell-26.png",
+      "buildMs": 2.199999988079071,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 37,
+      "sceneId": "ch05-hell-27",
+      "artwork": "hells/hell-27.png",
+      "buildMs": 2.300000011920929,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 38,
+      "sceneId": "ch05-hell-28",
+      "artwork": "hells/hell-28.png",
+      "buildMs": 2.199999988079071,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 39,
+      "sceneId": "ch05-hell-29",
+      "artwork": "hells/hell-29.png",
+      "buildMs": 2.199999988079071,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 40,
+      "sceneId": "ch05-hell-30",
+      "artwork": "hells/hell-30.png",
+      "buildMs": 1.7999999821186066,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 41,
+      "sceneId": "ch05-hell-31",
+      "artwork": "hells/hell-31.png",
+      "buildMs": 1.800000011920929,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 42,
+      "sceneId": "ch05-hell-32",
+      "artwork": "hells/hell-32.png",
+      "buildMs": 1.800000011920929,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 43,
+      "sceneId": "ch05-hell-33",
+      "artwork": "hells/hell-33.png",
+      "buildMs": 1.7999999821186066,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 44,
+      "sceneId": "ch05-hell-34",
+      "artwork": "hells/hell-34.png",
+      "buildMs": 1.800000011920929,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 45,
+      "sceneId": "ch05-hell-35",
+      "artwork": "hells/hell-35.png",
+      "buildMs": 2.0999999940395355,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 46,
+      "sceneId": "ch05-hell-36",
+      "artwork": "hells/hell-36.png",
+      "buildMs": 2.2999999821186066,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 47,
+      "sceneId": "ch05-hell-37",
+      "artwork": "hells/hell-37.png",
+      "buildMs": 1.9000000059604645,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 48,
+      "sceneId": "ch05-hell-38",
+      "artwork": "hells/hell-38.png",
+      "buildMs": 1.699999988079071,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 49,
+      "sceneId": "ch05-hell-39",
+      "artwork": "hells/hell-39.png",
+      "buildMs": 1.5999999940395355,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 50,
+      "sceneId": "ch05-hell-40",
+      "artwork": "hells/hell-40.png",
+      "buildMs": 1.9000000059604645,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 51,
+      "sceneId": "ch05-hell-41",
+      "artwork": "hells/hell-41.png",
+      "buildMs": 1.5,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 52,
+      "sceneId": "ch05-hell-19",
+      "artwork": "hells/hell-19.png",
+      "buildMs": 2.0999999940395355,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 53,
+      "sceneId": "ch05-hell-42",
+      "artwork": "hells/hell-42.png",
+      "buildMs": 2,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 54,
+      "sceneId": "ch05-hell-43",
+      "artwork": "hells/hell-43.png",
+      "buildMs": 1.9000000059604645,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 55,
+      "sceneId": "ch05-hell-44",
+      "artwork": "hells/hell-44.png",
+      "buildMs": 1.899999976158142,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 56,
+      "sceneId": "ch05-hell-45",
+      "artwork": "hells/hell-45.png",
+      "buildMs": 1.699999988079071,
+      "textures": 36,
+      "geometries": 140
+    },
+    {
+      "number": 57,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 58,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 59,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 60,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 61,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 62,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 63,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 64,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 65,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 66,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 67,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 68,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 69,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 70,
+      "sceneId": "ch05-heaven",
+      "buildMs": 4,
+      "textures": 35,
+      "geometries": 175
+    },
+    {
+      "number": 71,
+      "sceneId": "ch05-hell-17",
+      "artwork": "hells/hell-17.png",
+      "buildMs": 2.300000011920929,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 72,
+      "sceneId": "ch05-hell-47",
+      "artwork": "hells/hell-47.png",
+      "buildMs": 1.7000000178813934,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 73,
+      "sceneId": "ch05-hell-48",
+      "artwork": "hells/hell-48.png",
+      "buildMs": 1.699999988079071,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 74,
+      "sceneId": "ch05-hell-15",
+      "artwork": "hells/hell-15.png",
+      "buildMs": 1.699999988079071,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 75,
+      "sceneId": "ch05-hell-16",
+      "artwork": "hells/hell-16.png",
+      "buildMs": 1.699999988079071,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 76,
+      "sceneId": "ch05-hell-49",
+      "artwork": "hells/hell-49.png",
+      "buildMs": 2,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 77,
+      "sceneId": "ch05-hell-27",
+      "artwork": "hells/hell-27.png",
+      "buildMs": 2.0999999940395355,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 78,
+      "sceneId": "ch05-hell-50",
+      "artwork": "hells/hell-50.png",
+      "buildMs": 1.9000000059604645,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 79,
+      "sceneId": "ch05-hell-07",
+      "artwork": "hells/hell-07.png",
+      "buildMs": 1.9000000059604645,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 80,
+      "sceneId": "ch05-hell-51",
+      "artwork": "hells/hell-51.png",
+      "buildMs": 1.5999999940395355,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 81,
+      "sceneId": "ch05-hell-41",
+      "artwork": "hells/hell-41.png",
+      "buildMs": 3.0999999940395355,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 82,
+      "sceneId": "ch05-hell-52",
+      "artwork": "hells/hell-52.png",
+      "buildMs": 2.199999988079071,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 83,
+      "sceneId": "ch05-hell-30",
+      "artwork": "hells/hell-30.png",
+      "buildMs": 2.5,
+      "textures": 35,
+      "geometries": 140
+    },
+    {
+      "number": 84,
+      "sceneId": "ch05-hell-53",
+      "artwork": "hells/hell-53.png",
+      "buildMs": 2.300000011920929,
+      "textures": 36,
+      "geometries": 140
+    },
+    {
+      "number": 85,
+      "sceneId": "ch05-heaven",
+      "buildMs": 5.300000011920929,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 86,
+      "sceneId": "ch05-heaven",
+      "buildMs": 5.300000011920929,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 87,
+      "sceneId": "ch05-heaven",
+      "buildMs": 5.300000011920929,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 88,
+      "sceneId": "ch05-heaven",
+      "buildMs": 5.300000011920929,
+      "textures": 36,
+      "geometries": 175
+    },
+    {
+      "number": 89,
+      "sceneId": "ch05-heaven",
+      "buildMs": 5.300000011920929,
+      "textures": 36,
+      "geometries": 175
+    }
+  ],
+  "errors": [],
+  "failed": [],
+  "chapterSwitch": [
+    {
+      "chapter": 1,
+      "buildMs": 9.600000023841858
+    },
+    {
+      "chapter": 2,
+      "buildMs": 6
+    },
+    {
+      "chapter": 3,
+      "buildMs": 4
+    },
+    {
+      "chapter": 6,
+      "buildMs": 6.199999988079071
+    },
+    {
+      "chapter": 7,
+      "buildMs": 4.0999999940395355
+    },
+    {
+      "chapter": 8,
+      "buildMs": 4.4000000059604645
+    },
+    {
+      "chapter": 9,
+      "buildMs": 4.199999988079071
+    },
+    {
+      "chapter": 10,
+      "buildMs": 3.5999999940395355
+    },
+    {
+      "chapter": 11,
+      "buildMs": 3.9000000059604645
+    },
+    {
+      "chapter": 12,
+      "buildMs": 4
+    },
+    {
+      "chapter": 13,
+      "buildMs": 4.399999976158142
+    },
+    {
+      "chapter": 5,
+      "buildMs": 4.9000000059604645
+    }
+  ],
+  "maxTextures": 36,
+  "status": "通过"
+}

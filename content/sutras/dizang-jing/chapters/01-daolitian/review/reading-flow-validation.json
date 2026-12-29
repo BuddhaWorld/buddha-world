@@ -1,0 +1,187 @@
+{
+  "checks": [
+    "旧繁体偏好迁移为简体，经文逐字转换，只有释迦牟尼佛放射光束",
+    "桌面、截图同尺寸、手机和横屏布局，标题固定顶部且操作区不溢出",
+    "相应经句直接进入长者与婆罗门女三维场景，保持逐字原文并直接继续",
+    "故事读毕按经文自动返回法会"
+  ],
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 900,
+      "header": {
+        "x": 36,
+        "y": 28,
+        "right": 1404,
+        "bottom": 102
+      },
+      "reading": {
+        "x": 260,
+        "y": 679.921875,
+        "right": 1180,
+        "bottom": 872
+      },
+      "next": {
+        "x": 1054.3125,
+        "y": 813,
+        "right": 1154,
+        "bottom": 857
+      },
+      "tools": {
+        "x": 924,
+        "y": 43,
+        "right": 1404,
+        "bottom": 87
+      },
+      "context": {
+        "x": 36,
+        "y": 113,
+        "right": 225.09375,
+        "bottom": 133
+      },
+      "overflow": false
+    },
+    {
+      "width": 825,
+      "height": 798,
+      "header": {
+        "x": 24,
+        "y": 24,
+        "right": 801,
+        "bottom": 98
+      },
+      "reading": {
+        "x": 186,
+        "y": 581.921875,
+        "right": 801,
+        "bottom": 774
+      },
+      "next": {
+        "x": 675.3125,
+        "y": 715,
+        "right": 775,
+        "bottom": 759
+      },
+      "tools": {
+        "x": 361,
+        "y": 39,
+        "right": 801,
+        "bottom": 83
+      },
+      "context": {
+        "x": 24,
+        "y": 113,
+        "right": 213.09375,
+        "bottom": 133
+      },
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "header": {
+        "x": 12,
+        "y": 16,
+        "right": 378,
+        "bottom": 73
+      },
+      "reading": {
+        "x": 12,
+        "y": 626.25,
+        "right": 378,
+        "bottom": 828
+      },
+      "next": {
+        "x": 285,
+        "y": 771,
+        "right": 361,
+        "bottom": 815
+      },
+      "tools": {
+        "x": 196,
+        "y": 16,
+        "right": 378,
+        "bottom": 52
+      },
+      "context": {
+        "x": 14,
+        "y": 77,
+        "right": 165.65625,
+        "bottom": 94
+      },
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "header": {
+        "x": 12,
+        "y": 16,
+        "right": 308,
+        "bottom": 73
+      },
+      "reading": {
+        "x": 12,
+        "y": 422.25,
+        "right": 308,
+        "bottom": 624
+      },
+      "next": {
+        "x": 215,
+        "y": 567,
+        "right": 291,
+        "bottom": 611
+      },
+      "tools": {
+        "x": 126,
+        "y": 80,
+        "right": 308,
+        "bottom": 116
+      },
+      "context": {
+        "x": 14,
+        "y": 124,
+        "right": 165.65625,
+        "bottom": 141
+      },
+      "overflow": false
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "header": {
+        "x": 24,
+        "y": 14,
+        "right": 820,
+        "bottom": 65
+      },
+      "reading": {
+        "x": 186,
+        "y": 215,
+        "right": 820,
+        "bottom": 378
+      },
+      "next": {
+        "x": 703,
+        "y": 331,
+        "right": 799,
+        "bottom": 367
+      },
+      "tools": {
+        "x": 380,
+        "y": 17.5,
+        "right": 820,
+        "bottom": 61.5
+      },
+      "context": {
+        "x": 24,
+        "y": 78,
+        "right": 213.09375,
+        "bottom": 98
+      },
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "status": "通过"
+}

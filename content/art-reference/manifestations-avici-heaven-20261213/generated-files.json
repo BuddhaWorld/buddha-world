@@ -1,0 +1,77 @@
+[
+  {
+    "key": "parents-cause",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-e0445043-722e-4953-9c69-998777d2297a.png",
+    "target": "apps/web/public/hells/karma-parents-cause.png"
+  },
+  {
+    "key": "parents-hell",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-86691cce-8e7f-4981-8dcd-6b4d574beee3.png",
+    "target": "apps/web/public/hells/karma-parents-hell.png"
+  },
+  {
+    "key": "sacred-cause",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-106acf03-ebb7-4944-acee-fc440ffd3746.png",
+    "target": "apps/web/public/hells/karma-sacred-cause.png"
+  },
+  {
+    "key": "sacred-hell",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-d1fad866-1521-41a8-985d-fdb44091965b.png",
+    "target": "apps/web/public/hells/karma-sacred-hell.png"
+  },
+  {
+    "key": "monastery-cause",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-1ac31a07-321c-4841-bfa7-7f8aa2d5f20a.png",
+    "target": "apps/web/public/hells/karma-monastery-cause.png"
+  },
+  {
+    "key": "monastery-hell",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-861ecfc8-336d-48bf-a48d-016acd5a7f6b.png",
+    "target": "apps/web/public/hells/karma-monastery-hell.png"
+  },
+  {
+    "key": "false-monks-cause",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-377f6f2f-a46a-48ed-bf66-3222fe3824aa.png",
+    "target": "apps/web/public/hells/karma-false-monks-cause.png"
+  },
+  {
+    "key": "false-monks-hell",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-dcb4b02a-8169-464e-92e6-d8cb56911fc9.png",
+    "target": "apps/web/public/hells/karma-false-monks-hell.png"
+  },
+  {
+    "key": "theft-cause",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-72cfc842-383a-45d3-bdbf-e57b42099dcb.png",
+    "target": "apps/web/public/hells/karma-theft-cause.png"
+  },
+  {
+    "key": "theft-hell",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-680dca69-784a-430e-b359-9c19f10deea4.png",
+    "target": "apps/web/public/hells/karma-theft-hell.png"
+  },
+  {
+    "key": "jewel-floor",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-41d65895-bfbe-4cb3-b535-bc577aaefbce.png",
+    "target": "apps/web/public/atlas-materials/jewel-floor.png"
+  },
+  {
+    "key": "heaven-blossom-tree",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-ffcd3b1e-f90c-4c96-a959-0bc96a1c84aa.png",
+    "target": "apps/web/public/atlas-materials/heaven-blossom-tree.png"
+  },
+  {
+    "key": "heaven-facade",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-6b09ac2c-ff44-4df5-9c71-9b3749a36edd.png",
+    "target": "apps/web/public/atlas-materials/heaven-facade.png"
+  },
+  {
+    "key": "heaven-roof",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-b7ca9fbb-fb4f-4932-8b65-22ed151bd2e0.png",
+    "target": "apps/web/public/atlas-materials/heaven-roof.png"
+  },
+  {
+    "key": "heaven-cloud-sky",
+    "path": "[本机目录]/.codex/generated_images/01a267fd-82dd-7802-9306-d642322e9e04/exec-cab9fc67-db24-4811-a654-d9120687674e.png",
+    "target": "apps/web/public/atlas-materials/heaven-cloud-sky.png"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "event-ch09-request",
+    "sectionId": "ch09-request",
+    "radiance": 0.35
+  },
+  {
+    "id": "event-ch09-boundless",
+    "sectionId": "ch09-boundless",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch09-treasure-nature",
+    "sectionId": "ch09-treasure-nature",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch09-lotus-victory",
+    "sectionId": "ch09-lotus-victory",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch09-lion-roar",
+    "sectionId": "ch09-lion-roar",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch09-krakucchanda",
+    "sectionId": "ch09-krakucchanda",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch09-vipassi",
+    "sectionId": "ch09-vipassi",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch09-treasure-victory",
+    "sectionId": "ch09-treasure-victory",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch09-treasure-appearance",
+    "sectionId": "ch09-treasure-appearance",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch09-robe-banner",
+    "sectionId": "ch09-robe-banner",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch09-mountain-king",
+    "sectionId": "ch09-mountain-king",
+    "radiance": 0.45
+  },
+  {
+    "id": "event-ch09-many-names",
+    "sectionId": "ch09-many-names",
+    "radiance": 0.5
+  },
+  {
+    "id": "event-ch09-conclusion",
+    "sectionId": "ch09-conclusion",
+    "radiance": 0.45
+  }
+]

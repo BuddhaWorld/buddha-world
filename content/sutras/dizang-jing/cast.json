@@ -1,0 +1,4272 @@
+{
+  "version": 1,
+  "sourceHash": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520",
+  "sources": [
+    {
+      "id": "sutra",
+      "title": "《地藏菩萨本愿经》十三品",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0412",
+      "note": "经文身份、名号及相互关系的依据；采用项目已保存底本。"
+    },
+    {
+      "id": "manjushri",
+      "title": "奈良国立博物馆 · 文殊菩萨像",
+      "url": "https://emuseum.nich.go.jp/detail?content_base_id=100090&content_part_id=0&content_pict_id=0&langId=zh",
+      "note": "骑狮、五髻、智慧剑、莲上经卷。"
+    },
+    {
+      "id": "shakyamuni",
+      "title": "大都会艺术博物馆 · 释迦三尊图",
+      "url": "https://www.metmuseum.org/art/collection/search/74813",
+      "note": "参考彩绘人物的面容与衣料；本项目站姿、持莲与配色另依用户参考图。"
+    },
+    {
+      "id": "ksitigarbha",
+      "title": "大都会艺术博物馆 · 地藏菩萨绘像",
+      "url": "https://www.metmuseum.org/art/collection/search/39883",
+      "note": "僧形、剃发、袈裟、锡杖与宝珠。"
+    },
+    {
+      "id": "samantabhadra",
+      "title": "奈良国立博物馆 · 普贤菩萨像",
+      "url": "https://www.narahaku.go.jp/collection/1009-0.html",
+      "note": "白象、合掌；六牙白象亦见《法华经·普贤菩萨劝发品》。"
+    },
+    {
+      "id": "guanyin",
+      "title": "奈良国立博物馆 · 白衣观音像",
+      "url": "https://www.narahaku.go.jp/english/collection/942-0.html",
+      "note": "选用白衣观音绘像传统；净瓶与杨柳为本项目采用的常见图像元素。"
+    },
+    {
+      "id": "akasagarbha",
+      "title": "国立博物馆藏 · 虚空藏菩萨像",
+      "url": "https://emuseum.nich.go.jp/detail?content_base_id=100097&content_part_id=000&content_pict_id=0&langId=ja&webView=",
+      "note": "宝冠、莲上三宝珠、与愿手势；衣色作艺术调整。"
+    },
+    {
+      "id": "maitreya",
+      "title": "奈良国立博物馆 · 弥勒菩萨像",
+      "url": "https://www.narahaku.go.jp/collection/1464-0.html",
+      "note": "采用宝冠菩萨形与塔冠传统，不采用布袋和尚形。"
+    },
+    {
+      "id": "lotus",
+      "title": "《妙法莲华经》卷七",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T0262_007",
+      "note": "无尽意供奉璎珞、天龙八部及普贤六牙白象的文本参照。"
+    },
+    {
+      "id": "caishou",
+      "title": "法鼓文理学院佛学辞典 · 财首菩萨",
+      "url": "https://glossaries.dila.edu.tw/search?commit=Search&locale=zh-TW&term=%E8%B2%A1%E9%A6%96%E8%8F%A9%E8%96%A9&utf8=%E2%9C%93",
+      "note": "名号及其他经论提及；不将财首误作持钱币的民间财神。"
+    },
+    {
+      "id": "kings",
+      "title": "国史馆台湾文献馆 · 四大天王",
+      "url": "https://www.th.gov.tw/Epaper_Content/237/8145/",
+      "note": "采用常见汉传持物：琵琶、宝剑、龙、宝伞；文中亦说明不同传统有异。"
+    },
+    {
+      "id": "yama",
+      "title": "奈良国立博物馆 · 十王图",
+      "url": "https://www.narahaku.go.jp/english/collection/1006-0.html",
+      "note": "阎罗采用冠服审官形的绘画传统。"
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "忉利天宫神通品第一"
+    },
+    {
+      "number": 2,
+      "title": "分身集会品第二"
+    },
+    {
+      "number": 3,
+      "title": "观众生业缘品第三"
+    },
+    {
+      "number": 4,
+      "title": "阎浮众生业感品第四"
+    },
+    {
+      "number": 5,
+      "title": "地狱名号品第五"
+    },
+    {
+      "number": 6,
+      "title": "如来赞叹品第六"
+    },
+    {
+      "number": 7,
+      "title": "利益存亡品第七"
+    },
+    {
+      "number": 8,
+      "title": "阎罗王众赞叹品第八"
+    },
+    {
+      "number": 9,
+      "title": "称佛名号品第九"
+    },
+    {
+      "number": 10,
+      "title": "校量布施功德缘品第十"
+    },
+    {
+      "number": 11,
+      "title": "地神护法品第十一"
+    },
+    {
+      "number": 12,
+      "title": "见闻利益品第十二"
+    },
+    {
+      "number": 13,
+      "title": "嘱累人天品第十三"
+    }
+  ],
+  "heavens": [
+    "四天王天",
+    "忉利天",
+    "须焰摩天",
+    "兜率陀天",
+    "化乐天",
+    "他化自在天",
+    "梵众天",
+    "梵辅天",
+    "大梵天",
+    "少光天",
+    "无量光天",
+    "光音天",
+    "少净天",
+    "无量净天",
+    "遍净天",
+    "福生天",
+    "福爱天",
+    "广果天",
+    "无想天",
+    "无烦天",
+    "无热天",
+    "善见天",
+    "善现天",
+    "色究竟天",
+    "摩醯首罗天",
+    "非想非非想处天"
+  ],
+  "entries": [
+    {
+      "id": "shakyamuni",
+      "name": "释迦牟尼佛",
+      "category": "诸佛",
+      "aliases": [
+        "释迦牟尼"
+      ],
+      "chapters": [
+        1,
+        13
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0777c1205",
+          "excerpt": "薩摩訶薩，皆來集會。讚歎釋迦牟尼佛，能於五濁惡世，現不可思議大智慧神通之力，調伏剛彊眾生，知苦樂法，各遣侍者，問訊世尊。是時，如來含笑"
+        },
+        {
+          "chapter": 13,
+          "paragraph": "pT13p0789c2408",
+          "excerpt": "，及大菩薩、天龍八部，聞釋迦牟尼佛，稱揚讚歎地藏菩薩，大威神力，不可思議，歎未曾有。是時忉利天，雨無量香華，天衣珠瓔，供養釋迦牟尼佛，"
+        }
+      ],
+      "appearance": "黑色螺发、温和低眉、黄袍绿缘、胸前粉莲。",
+      "identity": "本经说法者；站姿与持莲沿用用户提供的参考形象。",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "shakyamuni"
+      ],
+      "art": {
+        "atlas": "principal",
+        "cell": 0,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/principal.png"
+      }
+    },
+    {
+      "id": "manjushri",
+      "name": "文殊师利菩萨",
+      "category": "菩萨",
+      "aliases": [
+        "文殊"
+      ],
+      "chapters": [
+        1,
+        11
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a1313",
+          "excerpt": "爾時，釋迦牟尼佛告文殊師利法王子菩薩摩訶薩：「汝觀是一切諸佛菩薩，及天龍鬼神，此世界，他世界，此國土，他國土，如是今來集會"
+        },
+        {
+          "chapter": 11,
+          "paragraph": "pT13p0787a1601",
+          "excerpt": "，於閻浮提，有大因緣。如文殊、普賢、觀音、彌勒，亦化百千身形，度於六道，其願尚有畢竟。是地藏菩薩，教化六道一切眾生，所發誓願劫數"
+        }
+      ],
+      "appearance": "青狮、智慧剑、莲上经卷，少年般清朗面容。",
+      "identity": "",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "manjushri"
+      ],
+      "art": {
+        "atlas": "principal",
+        "cell": 1,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/principal.png"
+      }
+    },
+    {
+      "id": "ksitigarbha",
+      "name": "地藏菩萨",
+      "category": "菩萨",
+      "aliases": [
+        "地藏"
+      ],
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a1812",
+          "excerpt": "眼觀故，猶不盡數。此皆是地藏菩薩久遠劫來，已度、當度、未度，已成就、當成就、未成就。」"
+        },
+        {
+          "chapter": 2,
+          "paragraph": "pT13p0779b0101",
+          "excerpt": "祇世界，所有地獄處，分身地藏菩薩，俱來集在忉利天宮。以如來神力故，各以方面，與諸得解脫從業道出者，亦各有千萬億那由他數，共持香華，來"
+        },
+        {
+          "chapter": 3,
+          "paragraph": "pT13p0779c1501",
+          "excerpt": "母摩耶夫人，恭敬合掌，問地藏菩薩言：「聖者！閻浮眾生，造業差別，所受報應，其事云何？」"
+        },
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0780b1701",
+          "excerpt": "爾時，地藏菩薩摩訶薩白佛言：「世尊！我承佛如來威神力故，遍百千萬億世界，分是身形，救拔一切業報眾生。若非如來大慈力"
+        },
+        {
+          "chapter": 5,
+          "paragraph": "pT13p0781c2701",
+          "excerpt": "爾時，普賢菩薩摩訶薩白地藏菩薩言：「仁者！願為天龍四眾，及未來現在一切眾生，說娑婆世界及閻浮提罪苦眾生，所受報處地獄名號，及惡報等"
+        },
+        {
+          "chapter": 6,
+          "paragraph": "pT13p0782b2101",
+          "excerpt": "人等：「聽吾今日稱揚讚歎地藏菩薩摩訶薩，於十方世界，現大不可思議威神慈悲之力，救護一切罪苦之事。吾滅度後，汝等諸菩薩大士，及天龍鬼神"
+        },
+        {
+          "chapter": 7,
+          "paragraph": "pT13p0783c2801",
+          "excerpt": "爾時，地藏菩薩摩訶薩白佛言：「世尊！我觀是閻浮眾生，舉心動念，無非是罪。脫獲善利，多退初心；若遇惡緣，念念增益。是"
+        },
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "與閻羅天子，承佛威神，及地藏菩薩摩訶薩力，俱詣忉利，在一面立。"
+        },
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0785c2301",
+          "excerpt": "爾時，地藏菩薩摩訶薩白佛言：「世尊！我今為未來眾生，演利益事，於生死中，得大利益。唯願世尊，聽我說之。」"
+        },
+        {
+          "chapter": 10,
+          "paragraph": "pT13p0786b1201",
+          "excerpt": "爾時，地藏菩薩摩訶薩承佛威神，從座而起，胡跪合掌，白佛言：「世尊！我觀業道眾生，校量布施，有輕有重：有一生受福，有"
+        },
+        {
+          "chapter": 11,
+          "paragraph": "pT13p0787a1601",
+          "excerpt": "議神通智慧，廣度眾生。是地藏菩薩摩訶薩，於諸菩薩，誓願深重。世尊！是地藏菩薩，於閻浮提，有大因緣。如文殊、普賢、觀音、彌勒，亦化百千"
+        },
+        {
+          "chapter": 12,
+          "paragraph": "pT13p0787b2201",
+          "excerpt": "吾今日於忉利天宮稱揚讚歎地藏菩薩於人天中利益等事、不思議事、超聖因事、證十地事、畢竟不退阿耨多羅三藐三菩提事。」"
+        },
+        {
+          "chapter": 13,
+          "paragraph": "pT13p0789a2501",
+          "excerpt": "爾時，世尊舉金色臂，又摩地藏菩薩摩訶薩頂，而作是言：「地藏！地藏！汝之神力，不可思議；汝之慈悲，不可思議；汝之智慧，不可思議；汝之辯"
+        }
+      ],
+      "appearance": "剃发僧形、红金袈裟、锡杖、明珠。",
+      "identity": "长者子、婆罗门女、光目女及先度众生而后成佛的国王，均为经中揭示的往昔身份。",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "ksitigarbha"
+      ],
+      "art": {
+        "atlas": "principal",
+        "cell": 2,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/principal.png"
+      }
+    },
+    {
+      "id": "guanyin",
+      "name": "观世音菩萨",
+      "category": "菩萨",
+      "aliases": [
+        "观音"
+      ],
+      "chapters": [
+        11,
+        12
+      ],
+      "passages": [
+        {
+          "chapter": 11,
+          "paragraph": "pT13p0787a1601",
+          "excerpt": "有大因緣。如文殊、普賢、觀音、彌勒，亦化百千身形，度於六道，其願尚有畢竟。是地藏菩薩，教化六道一切眾生，所發誓願劫數，如千百億恒"
+        },
+        {
+          "chapter": 12,
+          "paragraph": "pT13p0787c1705",
+          "excerpt": "佛告觀世音菩薩：「汝於娑婆世界，有大因緣。若天若龍、若男若女、若神若鬼，乃至六道罪苦眾生，聞汝名者、見汝形者、戀慕"
+        }
+      ],
+      "appearance": "白衣覆首，杨柳与净瓶，慈和面容。",
+      "identity": "",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "guanyin"
+      ],
+      "art": {
+        "atlas": "principal",
+        "cell": 3,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/principal.png"
+      }
+    },
+    {
+      "id": "samantabhadra",
+      "name": "普贤菩萨",
+      "category": "菩萨",
+      "aliases": [
+        "普贤"
+      ],
+      "chapters": [
+        5,
+        11
+      ],
+      "passages": [
+        {
+          "chapter": 5,
+          "paragraph": "pT13p0781c2701",
+          "excerpt": "爾時，普賢菩薩摩訶薩白地藏菩薩言：「仁者！願為天龍四眾，及未來現在一切眾生，說娑婆世界及閻浮提罪苦眾生，所受報處地"
+        },
+        {
+          "chapter": 11,
+          "paragraph": "pT13p0787a1601",
+          "excerpt": "浮提，有大因緣。如文殊、普賢、觀音、彌勒，亦化百千身形，度於六道，其願尚有畢竟。是地藏菩薩，教化六道一切眾生，所發誓願劫數，如千"
+        }
+      ],
+      "appearance": "白象承托，淡紫衣饰，合掌。",
+      "identity": "",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "samantabhadra",
+        "lotus"
+      ],
+      "art": {
+        "atlas": "principal",
+        "cell": 4,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/principal.png"
+      }
+    },
+    {
+      "id": "maitreya",
+      "name": "弥勒菩萨",
+      "category": "菩萨",
+      "aliases": [
+        "弥勒",
+        "阿逸多"
+      ],
+      "chapters": [
+        2,
+        4,
+        11
+      ],
+      "passages": [
+        {
+          "chapter": 2,
+          "paragraph": "pT13p0779b1015",
+          "excerpt": "殷勤付囑。令娑婆世界，至彌勒出世已來眾生，悉使解脫，永離諸苦，遇佛授記。」"
+        },
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0780b1701",
+          "excerpt": "變化。我今又蒙佛付囑，至阿逸多成佛已來，六道眾生，遣令度脫。唯然，世尊！願不有慮。」"
+        },
+        {
+          "chapter": 11,
+          "paragraph": "pT13p0787a1601",
+          "excerpt": "緣。如文殊、普賢、觀音、彌勒，亦化百千身形，度於六道，其願尚有畢竟。是地藏菩薩，教化六道一切眾生，所發誓願劫數，如千百億恒河沙。"
+        }
+      ],
+      "appearance": "宝冠顶饰小塔，金绿衣饰，菩萨装束。",
+      "identity": "",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "maitreya"
+      ],
+      "art": {
+        "atlas": "principal",
+        "cell": 5,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/principal.png"
+      }
+    },
+    {
+      "id": "akasagarbha",
+      "name": "虚空藏菩萨",
+      "category": "菩萨",
+      "aliases": [
+        "虚空藏"
+      ],
+      "chapters": [
+        13
+      ],
+      "passages": [
+        {
+          "chapter": 13,
+          "paragraph": "pT13p0789b2703",
+          "excerpt": "是語時，會中有一菩薩，名虛空藏，白佛言：「世尊！我自至忉利，聞於如來讚歎地藏菩薩威神勢力，不可思議。未來世中，若有善男子、善女人，"
+        }
+      ],
+      "appearance": "蓝紫衣饰，宝冠，莲上三宝珠，垂手与愿。",
+      "identity": "",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "akasagarbha"
+      ],
+      "art": {
+        "atlas": "principal",
+        "cell": 6,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/principal.png"
+      }
+    },
+    {
+      "id": "maya",
+      "name": "摩耶夫人",
+      "category": "经中人物",
+      "aliases": [
+        "佛母"
+      ],
+      "chapters": [
+        3
+      ],
+      "passages": [
+        {
+          "chapter": 3,
+          "paragraph": "pT13p0779c1501",
+          "excerpt": "爾時，佛母摩耶夫人，恭敬合掌，問地藏菩薩言：「聖者！閻浮眾生，造業差別，所受報應，其事云何？」"
+        }
+      ],
+      "appearance": "成熟端雅面容，玫红纱衣、王冠与面纱，合掌。",
+      "identity": "释迦牟尼佛之母，第三品向地藏菩萨请问。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "principal",
+        "cell": 7,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/principal.png"
+      }
+    },
+    {
+      "id": "caishou",
+      "name": "财首菩萨",
+      "category": "菩萨",
+      "aliases": [
+        "财首"
+      ],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0779a2616",
+          "excerpt": "利：「時鬼王無毒者，當今財首菩薩是。婆羅門女者，即地藏菩薩是。」"
+        }
+      ],
+      "appearance": "青金长衣、低冠，庄重合掌。",
+      "identity": "无毒鬼王为其往昔身份。",
+      "evidence": "艺术设定",
+      "note": "财首的名号与往昔关系有典籍记载；本图面容、冠饰、衣色及合掌姿态为项目艺术设定，并无据可考的唯一固定像。",
+      "references": [
+        "sutra",
+        "caishou"
+      ],
+      "art": {
+        "atlas": "support",
+        "cell": 0,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/support.png"
+      }
+    },
+    {
+      "id": "dingzizai",
+      "name": "定自在王菩萨",
+      "category": "菩萨",
+      "aliases": [
+        "定自在王菩萨"
+      ],
+      "chapters": [
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0780c0209",
+          "excerpt": "爾時，世尊告定自在王菩薩：「諦聽！諦聽！善思念之，吾當為汝，分別解說。乃往過去，無量阿僧祇那由他不可說劫，爾時有佛，號一切智"
+        }
+      ],
+      "appearance": "紫白衣饰、三叶高冠、禅坐。",
+      "identity": "与觉华定自在王如来是不同名号，不混同。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "support",
+        "cell": 1,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/support.png"
+      }
+    },
+    {
+      "id": "wujinyi",
+      "name": "无尽意菩萨",
+      "category": "菩萨",
+      "aliases": [
+        "无尽意"
+      ],
+      "chapters": [
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0781a2807",
+          "excerpt": "「爾時羅漢福度光目者，即無盡意菩薩是。光目母者，即解脫菩薩是。光目女者，即地藏菩薩是。過去久遠劫中，如是慈愍發恒河沙願，廣度眾生。"
+        }
+      ],
+      "appearance": "青白衣饰，双手奉珠璎珞。",
+      "identity": "光目女故事中的罗汉，为无尽意菩萨往昔身份；奉璎珞取自《法华经》。",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "lotus"
+      ],
+      "art": {
+        "atlas": "support",
+        "cell": 2,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/support.png"
+      }
+    },
+    {
+      "id": "jietuo",
+      "name": "解脱菩萨",
+      "category": "菩萨",
+      "aliases": [
+        "解脱菩萨"
+      ],
+      "chapters": [
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0781a2807",
+          "excerpt": "盡意菩薩是。光目母者，即解脫菩薩是。光目女者，即地藏菩薩是。過去久遠劫中，如是慈愍發恒河沙願，廣度眾生。"
+        }
+      ],
+      "appearance": "莲冠、玫瑰与乳白衣饰、举手安慰。",
+      "identity": "光目女母亲为其往昔身份；本经不规定菩萨性别或完整容貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "support",
+        "cell": 3,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/support.png"
+      }
+    },
+    {
+      "id": "puguang",
+      "name": "普广菩萨",
+      "category": "菩萨",
+      "aliases": [
+        "普广"
+      ],
+      "chapters": [
+        6
+      ],
+      "passages": [
+        {
+          "chapter": 6,
+          "paragraph": "pT13p0782b2809",
+          "excerpt": "語已，會中有一菩薩，名曰普廣，合掌恭敬，而白佛言：「今見世尊讚歎地藏菩薩，有如是不可思議大威神德。唯願世尊為未來世末法眾生，宣說"
+        }
+      ],
+      "appearance": "扇形宝冠、橙红长衣，双手展开。",
+      "identity": "第六品请问利益众生之事。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "support",
+        "cell": 4,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/support.png"
+      }
+    },
+    {
+      "id": "jianlao",
+      "name": "坚牢地神",
+      "category": "护法诸神",
+      "aliases": [
+        "坚牢"
+      ],
+      "chapters": [
+        11
+      ],
+      "passages": [
+        {
+          "chapter": 11,
+          "paragraph": "pT13p0787a1601",
+          "excerpt": "爾時，堅牢地神白佛言：「世尊！我從昔來，瞻視頂禮無量菩薩摩訶薩，皆是大不可思議神通智慧，廣度眾生。是地藏菩薩摩訶薩"
+        }
+      ],
+      "appearance": "褐绿衣裙，花冠，捧谷穗与器皿。",
+      "identity": "第十一品主讲护法；此女性造型和持物是艺术设定。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "support",
+        "cell": 5,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/support.png"
+      }
+    },
+    {
+      "id": "shakra",
+      "name": "帝释",
+      "category": "护法诸神",
+      "aliases": [
+        "帝释"
+      ],
+      "chapters": [
+        8,
+        10
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0785a2714",
+          "excerpt": "擁護善男女等，吾亦告梵王帝釋，令衛護汝。」"
+        },
+        {
+          "chapter": 10,
+          "paragraph": "pT13p0786b2815",
+          "excerpt": "施。是國王等，當得三劫為帝釋身，受勝妙樂。若能以此布施福利，迴向法界，是大國王等，於十劫中，常為大梵天王。"
+        }
+      ],
+      "appearance": "蓝白王服、金冠、小金刚杵。",
+      "identity": "经中与梵王并称；本项目选用天帝冠服形。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "support",
+        "cell": 6,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/support.png"
+      }
+    },
+    {
+      "id": "brahma",
+      "name": "梵王",
+      "category": "护法诸神",
+      "aliases": [
+        "梵王",
+        "大梵天王"
+      ],
+      "chapters": [
+        2,
+        8,
+        9,
+        10
+      ],
+      "passages": [
+        {
+          "chapter": 2,
+          "paragraph": "pT13p0779b1015",
+          "excerpt": "皆度脫。或現天帝身，或現梵王身，或現轉輪王身，或現居士身，或現國王身，或現宰輔身，或現官屬身，或現比丘、比丘尼、優婆塞、優婆夷身"
+        },
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0785a2714",
+          "excerpt": "如是擁護善男女等，吾亦告梵王帝釋，令衛護汝。」"
+        },
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a1002",
+          "excerpt": "是人於賢劫千佛會中，為大梵王，得授上記。"
+        },
+        {
+          "chapter": 10,
+          "paragraph": "pT13p0786b2815",
+          "excerpt": "大國王等，於十劫中，常為大梵天王。"
+        }
+      ],
+      "appearance": "红白王服，数面展开，手持莲花。",
+      "identity": "四面造型取传统梵天意象，本经未规定此相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "support",
+        "cell": 7,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/support.png"
+      }
+    },
+    {
+      "id": "brahmin",
+      "name": "婆罗门女",
+      "category": "经中人物",
+      "aliases": [
+        "婆罗门女"
+      ],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778b1810",
+          "excerpt": "阿僧祇劫。像法之中，有一婆羅門女，宿福深厚，眾所欽敬；行住坐臥，諸天衛護。其母信邪，常輕三寶。是時聖女，廣說方便，勸誘其母，令生正見"
+        }
+      ],
+      "appearance": "素白紫缘纱衣，年轻女子，虔诚合掌。",
+      "identity": "地藏菩萨往昔身份；寻母故事在第一品。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "story",
+        "cell": 0,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/story.png"
+      }
+    },
+    {
+      "id": "elder",
+      "name": "长者子",
+      "category": "经中人物",
+      "aliases": [
+        "长者子"
+      ],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778b0716",
+          "excerpt": "不可說不可說劫前，身為大長者子。時世有佛，號曰師子奮迅具足萬行如來。時長者子，見佛相好，千福莊嚴，因問彼佛：『作何行願，而得此相？"
+        }
+      ],
+      "appearance": "年轻男子，乳白绿色衣饰，举手请问。",
+      "identity": "地藏菩萨往昔身份；本经称长者之子，故不画成白须老人。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "story",
+        "cell": 1,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/story.png"
+      }
+    },
+    {
+      "id": "guangmu",
+      "name": "光目女",
+      "category": "经中人物",
+      "aliases": [
+        "光目"
+      ],
+      "chapters": [
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0780c1214",
+          "excerpt": "』羅漢愍之，為入定觀，見光目女母墮在惡趣，受極大苦。羅漢問光目言：『汝母在生，作何行業？今在惡趣，受極大苦。』光目答言：『我母所習"
+        }
+      ],
+      "appearance": "朱红蓝衣、长辫，手捧供食。",
+      "identity": "地藏菩萨往昔身份；故事见第四品。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "story",
+        "cell": 2,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/story.png"
+      }
+    },
+    {
+      "id": "daibian",
+      "name": "大辩长者",
+      "category": "经中人物",
+      "aliases": [
+        "大辩"
+      ],
+      "chapters": [
+        7
+      ],
+      "passages": [
+        {
+          "chapter": 7,
+          "paragraph": "pT13p0784a2815",
+          "excerpt": "語時，會中有一長者，名曰大辯。是長者久證無生，化度十方，現長者身，合掌恭敬，問地藏菩薩言：「大士！是南閻浮提眾生，命終之後，小大"
+        }
+      ],
+      "appearance": "白须老人，沙褐长衣，平和请问。",
+      "identity": "第七品向地藏菩萨请问亡者所得利益。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "story",
+        "cell": 3,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/story.png"
+      }
+    },
+    {
+      "id": "yuedili",
+      "name": "悦帝利",
+      "category": "经中人物",
+      "aliases": [
+        "悦帝利"
+      ],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778c2311",
+          "excerpt": "門種。父號尸羅善現，母號悅帝利。』無毒合掌，啟菩薩曰：『願聖者却返本處，無至憂憶悲戀。悅帝利罪女，生天以來，經今三日。云承孝順之子"
+        }
+      ],
+      "appearance": "成熟妇人，暗绿与酒红纱衣。",
+      "identity": "婆罗门女之母。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "story",
+        "cell": 4,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/story.png"
+      }
+    },
+    {
+      "id": "shilashanxian",
+      "name": "尸罗善现",
+      "category": "经中人物",
+      "aliases": [
+        "尸罗善现"
+      ],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778c2311",
+          "excerpt": "父我母，俱婆羅門種。父號尸羅善現，母號悅帝利。』無毒合掌，啟菩薩曰：『願聖者却返本處，無至憂憶悲戀。悅帝利罪女，生天以來，經今三日。"
+        }
+      ],
+      "appearance": "灰黑须发，乳白赭黄长衣。",
+      "identity": "婆罗门女之父。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "story",
+        "cell": 5,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/story.png"
+      }
+    },
+    {
+      "id": "arhat",
+      "name": "光目故事中的罗汉",
+      "category": "经中人物",
+      "aliases": [
+        "有一罗汉"
+      ],
+      "chapters": [
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0780c1214",
+          "excerpt": "佛壽命四十劫。像法之中，有一羅漢，福度眾生。因次教化，遇一女人，字曰光目，設食供養。羅漢問之：『欲願何等？』光目答言：『我以母亡之日"
+        }
+      ],
+      "appearance": "年长剃发僧人，褐黄袈裟，禅坐。",
+      "identity": "经文后揭示为无尽意菩萨往昔身份。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "story",
+        "cell": 6,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/story.png"
+      }
+    },
+    {
+      "id": "vow-king",
+      "name": "发愿国王",
+      "category": "经中人物",
+      "aliases": [
+        "一王发愿"
+      ],
+      "chapters": [
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0780c0209",
+          "excerpt": "惡。二王議計，廣設方便。一王發願，早成佛道，當度是輩，令使無餘。一王發願，若不先度罪苦，令是安樂，得至菩提，我終未願成佛。」"
+        }
+      ],
+      "appearance": "有须国王，酒红金纹王服，举手发愿。",
+      "identity": "第四品两王故事中，先度罪苦众生而后成佛者为地藏往昔。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "story",
+        "cell": 7,
+        "columns": 4,
+        "rows": 2,
+        "file": "cast/story.png"
+      }
+    },
+    {
+      "id": "lion-buddha",
+      "name": "师子奋迅具足万行如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778b0716",
+          "excerpt": "大長者子。時世有佛，號曰師子奮迅具足萬行如來。時長者子，見佛相好，千福莊嚴，因問彼佛：『作何行願，而得此相？』時師子奮迅具足萬行如來告長者子：『"
+        }
+      ],
+      "appearance": "绛红金袈裟，宽和面容，举掌说法。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-1",
+        "cell": 0,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-1.png"
+      }
+    },
+    {
+      "id": "flower-buddha",
+      "name": "觉华定自在王如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778b1810",
+          "excerpt": "阿僧祇劫，時世有佛，號曰覺華定自在王如來。彼佛壽命，四百千萬億阿僧祇劫。像法之中，有一婆羅門女，宿福深厚，眾所欽敬；行住坐臥，諸天衛護。其母"
+        }
+      ],
+      "appearance": "象牙白与玫瑰金衣，持莲，柔和面容。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-1",
+        "cell": 1,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-1.png"
+      }
+    },
+    {
+      "id": "buddha-3",
+      "name": "一切智成就如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0780c0209",
+          "excerpt": "他不可說劫，爾時有佛，號一切智成就如來——應供、正遍知、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊，其佛壽命六萬劫。未出家時"
+        }
+      ],
+      "appearance": "琥珀绿缘衣，禅坐，双手说法。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-1",
+        "cell": 2,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-1.png"
+      }
+    },
+    {
+      "id": "buddha-4",
+      "name": "清净莲华目如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0780c1214",
+          "excerpt": "量阿僧祇劫，有佛出世，名清淨蓮華目如來，其佛壽命四十劫。像法之中，有一羅漢，福度眾生。因次教化，遇一女人，字曰光目，設食供養。羅漢問之：『"
+        }
+      ],
+      "appearance": "粉白长衣，莲目，禅坐。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-1",
+        "cell": 3,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-1.png"
+      }
+    },
+    {
+      "id": "buddha-5",
+      "name": "无相如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0785c1502",
+          "excerpt": "百七十劫，當得成佛，號曰無相如來。劫名安樂，世界名淨住。其佛壽命，不可計劫。地藏！是大鬼王，其事如是，不可思議，所度天人，亦不可限量"
+        }
+      ],
+      "appearance": "白金衣饰，成熟面容，双手舒展。",
+      "identity": "主命鬼王未来受记之佛号；不是当前法会中的另一位说话者。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-1",
+        "cell": 4,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-1.png"
+      }
+    },
+    {
+      "id": "buddha-6",
+      "name": "无边身如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0785c2901",
+          "excerpt": "量阿僧祇劫，有佛出世，號無邊身如來。若有男子女人，聞是佛名，暫生恭敬，即得超越四十劫生死重罪。何況塑畫形像、供養讚歎？其人獲福，無量無"
+        }
+      ],
+      "appearance": "高挑身姿，蓝缘黄袍，举掌安慰。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-1",
+        "cell": 5,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-1.png"
+      }
+    },
+    {
+      "id": "buddha-7",
+      "name": "宝性如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a0406",
+          "excerpt": "去恒河沙劫，有佛出世，號寶性如來。若有男子女人，聞是佛名，一彈指頃，發心歸依，是人於無上道，永不退轉。又於過去，有佛出世，號波頭摩勝"
+        }
+      ],
+      "appearance": "酒红金衣，圆润面容，掌中宝光。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-1",
+        "cell": 6,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-1.png"
+      }
+    },
+    {
+      "id": "buddha-8",
+      "name": "波头摩胜如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a0406",
+          "excerpt": "。又於過去，有佛出世，號波頭摩勝如來。若有男子女人，聞是佛名，歷於耳根，是人當得千返生於六欲天中，何況志心稱念？"
+        }
+      ],
+      "appearance": "珊瑚色莲纹袈裟，持粉莲。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-1",
+        "cell": 7,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-1.png"
+      }
+    },
+    {
+      "id": "buddha-9",
+      "name": "师子吼如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a1002",
+          "excerpt": "說阿僧祇劫，有佛出世，號師子吼如來。若有男子女人，聞是佛名，一念歸依，是人得遇無量諸佛，摩頂授記。又於過去，有佛出世，號拘留孫佛。若有"
+        }
+      ],
+      "appearance": "赭红衣饰，方正面容，端坐说法。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-1",
+        "cell": 8,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-1.png"
+      }
+    },
+    {
+      "id": "buddha-10",
+      "name": "拘留孙佛",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a1002",
+          "excerpt": "。又於過去，有佛出世，號拘留孫佛。若有男子女人，聞是佛名，志心瞻禮，或復讚歎，是人於賢劫千佛會中，為大梵王，得授上記。"
+        }
+      ],
+      "appearance": "土红赭袍，持钵，立姿。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-1",
+        "cell": 9,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-1.png"
+      }
+    },
+    {
+      "id": "buddha-11",
+      "name": "毗婆尸佛",
+      "category": "诸佛",
+      "aliases": [
+        "毗婆尸",
+        "毘婆尸"
+      ],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a1602",
+          "excerpt": "「又於過去，有佛出世，號毘婆尸。若有男子女人，聞是佛名，永不墮惡道，常生人天，受勝妙樂。"
+        }
+      ],
+      "appearance": "灰黑螺发，黄褐衣饰，禅坐。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-1",
+        "cell": 10,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-1.png"
+      }
+    },
+    {
+      "id": "buddha-12",
+      "name": "宝胜如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a1805",
+          "excerpt": "數恒河沙劫，有佛出世，號寶勝如來。若有男子女人，聞是佛名，畢竟不墮惡道，常在天上，受勝妙樂。"
+        }
+      ],
+      "appearance": "绿缘金袍，宽厚面容，举掌。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-1",
+        "cell": 11,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-1.png"
+      }
+    },
+    {
+      "id": "buddha-13",
+      "name": "宝相如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a2101",
+          "excerpt": "「又於過去，有佛出世，號寶相如來。若有男子女人，聞是佛名，生恭敬心，是人不久，得阿羅漢果。"
+        }
+      ],
+      "appearance": "紫金衣饰，椭圆面容，触地手势。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-2",
+        "cell": 0,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-2.png"
+      }
+    },
+    {
+      "id": "buddha-14",
+      "name": "袈裟幢如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a2305",
+          "excerpt": "量阿僧祇劫，有佛出世，號袈裟幢如來。若有男子女人，聞是佛名者，超一百大劫生死之罪。"
+        }
+      ],
+      "appearance": "绛红田相袈裟，双手持衣。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-2",
+        "cell": 1,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-2.png"
+      }
+    },
+    {
+      "id": "buddha-15",
+      "name": "大通山王如来",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a2512",
+          "excerpt": "「又於過去，有佛出世，號大通山王如來。若有男子女人，聞是佛名者，是人得遇恒河沙佛，廣為說法，必成菩提。又於過去，有淨月佛、山王佛、智勝佛"
+        }
+      ],
+      "appearance": "蓝金衣饰，宽肩，端坐说法。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-2",
+        "cell": 2,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-2.png"
+      }
+    },
+    {
+      "id": "buddha-16",
+      "name": "净月佛",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a2512",
+          "excerpt": "，必成菩提。又於過去，有淨月佛、山王佛、智勝佛、淨名王佛、智成就佛、無上佛、妙聲佛、滿月佛、月面佛，有如是等不可說佛。"
+        }
+      ],
+      "appearance": "月白银蓝衣，合掌站立。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-2",
+        "cell": 3,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-2.png"
+      }
+    },
+    {
+      "id": "buddha-17",
+      "name": "山王佛",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a2512",
+          "excerpt": "提。又於過去，有淨月佛、山王佛、智勝佛、淨名王佛、智成就佛、無上佛、妙聲佛、滿月佛、月面佛，有如是等不可說佛。"
+        }
+      ],
+      "appearance": "赭绿衣饰，方正面容，垂手。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-2",
+        "cell": 4,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-2.png"
+      }
+    },
+    {
+      "id": "buddha-18",
+      "name": "智胜佛",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a2512",
+          "excerpt": "過去，有淨月佛、山王佛、智勝佛、淨名王佛、智成就佛、無上佛、妙聲佛、滿月佛、月面佛，有如是等不可說佛。"
+        }
+      ],
+      "appearance": "青玉缘乳白衣，清瘦面容，说法手势。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-2",
+        "cell": 5,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-2.png"
+      }
+    },
+    {
+      "id": "buddha-19",
+      "name": "净名王佛",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a2512",
+          "excerpt": "淨月佛、山王佛、智勝佛、淨名王佛、智成就佛、無上佛、妙聲佛、滿月佛、月面佛，有如是等不可說佛。"
+        }
+      ],
+      "appearance": "紫金衣饰，圆润面容，双掌向上。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-2",
+        "cell": 6,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-2.png"
+      }
+    },
+    {
+      "id": "buddha-20",
+      "name": "智成就佛",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a2512",
+          "excerpt": "王佛、智勝佛、淨名王佛、智成就佛、無上佛、妙聲佛、滿月佛、月面佛，有如是等不可說佛。"
+        }
+      ],
+      "appearance": "赤褐青玉衣，年长面容，举手说法。",
+      "identity": "与第四品的一切智成就如来分别登记，不因名号近似而合并。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-2",
+        "cell": 7,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-2.png"
+      }
+    },
+    {
+      "id": "buddha-21",
+      "name": "无上佛",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a2512",
+          "excerpt": "佛、淨名王佛、智成就佛、無上佛、妙聲佛、滿月佛、月面佛，有如是等不可說佛。"
+        }
+      ],
+      "appearance": "金红衣饰，端坐触地。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-2",
+        "cell": 8,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-2.png"
+      }
+    },
+    {
+      "id": "buddha-22",
+      "name": "妙声佛",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a2512",
+          "excerpt": "王佛、智成就佛、無上佛、妙聲佛、滿月佛、月面佛，有如是等不可說佛。"
+        }
+      ],
+      "appearance": "浅桃青缘衣，平和面容，举掌。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-2",
+        "cell": 9,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-2.png"
+      }
+    },
+    {
+      "id": "buddha-23",
+      "name": "满月佛",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a2512",
+          "excerpt": "成就佛、無上佛、妙聲佛、滿月佛、月面佛，有如是等不可說佛。"
+        }
+      ],
+      "appearance": "珍珠白黄袍，圆满面容，禅坐。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-2",
+        "cell": 10,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-2.png"
+      }
+    },
+    {
+      "id": "buddha-24",
+      "name": "月面佛",
+      "category": "诸佛",
+      "aliases": [],
+      "chapters": [
+        9
+      ],
+      "passages": [
+        {
+          "chapter": 9,
+          "paragraph": "pT13p0786a2512",
+          "excerpt": "無上佛、妙聲佛、滿月佛、月面佛，有如是等不可說佛。"
+        }
+      ],
+      "appearance": "淡蓝银白衣，修长面容，垂手与愿。",
+      "identity": "经中具名，未给出区别于其他佛的完整面容与衣饰；以不同面容、袈裟与手势作艺术区分。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "buddhas-2",
+        "cell": 11,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/buddhas-2.png"
+      }
+    },
+    {
+      "id": "wudu",
+      "name": "无毒鬼王",
+      "category": "鬼王",
+      "aliases": [
+        "无毒"
+      ],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778c2311",
+          "excerpt": "「有一鬼王，名曰無毒，稽首來迎，白聖女曰：『善哉！菩薩何緣來此？』時婆羅門女問鬼王曰：『此是何處？』無毒答曰：『此是大鐵"
+        }
+      ],
+      "appearance": "玉青甲衣、合掌迎接、温和成熟面容。",
+      "identity": "第一品迎接婆罗门女；佛陀揭示其为财首菩萨往昔身份。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-1",
+        "cell": 0,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-1.png"
+      }
+    },
+    {
+      "id": "ghost-1",
+      "name": "恶目鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0916",
+          "excerpt": "娑婆世界諸大鬼王——所謂惡目鬼王、噉血鬼王、噉精氣鬼王、噉胎卵鬼王、行病鬼王、攝毒鬼王、慈心鬼王、福利鬼王、大愛敬鬼王，如是等鬼王，"
+        }
+      ],
+      "appearance": "长眉铜红面容，眼纹冠饰。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-1",
+        "cell": 1,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-1.png"
+      }
+    },
+    {
+      "id": "ghost-2",
+      "name": "噉血鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0916",
+          "excerpt": "大鬼王——所謂惡目鬼王、噉血鬼王、噉精氣鬼王、噉胎卵鬼王、行病鬼王、攝毒鬼王、慈心鬼王、福利鬼王、大愛敬鬼王，如是等鬼王，皆來集會。"
+        }
+      ],
+      "appearance": "深红面容、蓝衣、空钵。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-1",
+        "cell": 2,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-1.png"
+      }
+    },
+    {
+      "id": "ghost-3",
+      "name": "噉精气鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0916",
+          "excerpt": "所謂惡目鬼王、噉血鬼王、噉精氣鬼王、噉胎卵鬼王、行病鬼王、攝毒鬼王、慈心鬼王、福利鬼王、大愛敬鬼王，如是等鬼王，皆來集會。"
+        }
+      ],
+      "appearance": "灰蓝面容、紫衣、光珠。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-1",
+        "cell": 3,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-1.png"
+      }
+    },
+    {
+      "id": "ghost-4",
+      "name": "噉胎卵鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0916",
+          "excerpt": "、噉血鬼王、噉精氣鬼王、噉胎卵鬼王、行病鬼王、攝毒鬼王、慈心鬼王、福利鬼王、大愛敬鬼王，如是等鬼王，皆來集會。"
+        }
+      ],
+      "appearance": "棕金面容、绿衣、贝形盾。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-1",
+        "cell": 4,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-1.png"
+      }
+    },
+    {
+      "id": "ghost-5",
+      "name": "行病鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0916",
+          "excerpt": "噉精氣鬼王、噉胎卵鬼王、行病鬼王、攝毒鬼王、慈心鬼王、福利鬼王、大愛敬鬼王，如是等鬼王，皆來集會。"
+        }
+      ],
+      "appearance": "紫色衣饰、铃杖。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-1",
+        "cell": 5,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-1.png"
+      }
+    },
+    {
+      "id": "ghost-6",
+      "name": "摄毒鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0916",
+          "excerpt": "、噉胎卵鬼王、行病鬼王、攝毒鬼王、慈心鬼王、福利鬼王、大愛敬鬼王，如是等鬼王，皆來集會。"
+        }
+      ],
+      "appearance": "青绿甲衣、蛇杖、封口壶。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-1",
+        "cell": 6,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-1.png"
+      }
+    },
+    {
+      "id": "ghost-7",
+      "name": "慈心鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0916",
+          "excerpt": "王、行病鬼王、攝毒鬼王、慈心鬼王、福利鬼王、大愛敬鬼王，如是等鬼王，皆來集會。"
+        }
+      ],
+      "appearance": "柔和面容、粉绿衣饰、合掌。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-1",
+        "cell": 7,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-1.png"
+      }
+    },
+    {
+      "id": "ghost-8",
+      "name": "福利鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0916",
+          "excerpt": "王、攝毒鬼王、慈心鬼王、福利鬼王、大愛敬鬼王，如是等鬼王，皆來集會。"
+        }
+      ],
+      "appearance": "白金衣饰、花盘、微笑。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-1",
+        "cell": 8,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-1.png"
+      }
+    },
+    {
+      "id": "ghost-9",
+      "name": "大爱敬鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0916",
+          "excerpt": "王、慈心鬼王、福利鬼王、大愛敬鬼王，如是等鬼王，皆來集會。"
+        }
+      ],
+      "appearance": "朱白礼服、低首合掌。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-1",
+        "cell": 9,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-1.png"
+      }
+    },
+    {
+      "id": "edu",
+      "name": "恶毒鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "俱詣忉利，來到佛所。所謂惡毒鬼王、多惡鬼王、大諍鬼王、白虎鬼王、血虎鬼王、赤虎鬼王、散殃鬼王、飛身鬼王、電光鬼王、狼牙鬼王、千眼鬼王"
+        }
+      ],
+      "appearance": "绿面短角、黑金甲、护持手势。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-1",
+        "cell": 10,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-1.png"
+      }
+    },
+    {
+      "id": "ghost-11",
+      "name": "多恶鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "來到佛所。所謂惡毒鬼王、多惡鬼王、大諍鬼王、白虎鬼王、血虎鬼王、赤虎鬼王、散殃鬼王、飛身鬼王、電光鬼王、狼牙鬼王、千眼鬼王、噉獸鬼王"
+        }
+      ],
+      "appearance": "蓝灰面容、绛红甲、抱臂。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-1",
+        "cell": 11,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-1.png"
+      }
+    },
+    {
+      "id": "ghost-12",
+      "name": "大诤鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "所謂惡毒鬼王、多惡鬼王、大諍鬼王、白虎鬼王、血虎鬼王、赤虎鬼王、散殃鬼王、飛身鬼王、電光鬼王、狼牙鬼王、千眼鬼王、噉獸鬼王、負石鬼王"
+        }
+      ],
+      "appearance": "宽口面容、红银甲。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-2",
+        "cell": 0,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-2.png"
+      }
+    },
+    {
+      "id": "ghost-13",
+      "name": "白虎鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、多惡鬼王、大諍鬼王、白虎鬼王、血虎鬼王、赤虎鬼王、散殃鬼王、飛身鬼王、電光鬼王、狼牙鬼王、千眼鬼王、噉獸鬼王、負石鬼王、主耗鬼王"
+        }
+      ],
+      "appearance": "白虎首、蓝金衣甲。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-2",
+        "cell": 1,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-2.png"
+      }
+    },
+    {
+      "id": "ghost-14",
+      "name": "血虎鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、大諍鬼王、白虎鬼王、血虎鬼王、赤虎鬼王、散殃鬼王、飛身鬼王、電光鬼王、狼牙鬼王、千眼鬼王、噉獸鬼王、負石鬼王、主耗鬼王、主禍鬼王"
+        }
+      ],
+      "appearance": "暗红虎首、白金甲。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-2",
+        "cell": 2,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-2.png"
+      }
+    },
+    {
+      "id": "ghost-15",
+      "name": "赤虎鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、白虎鬼王、血虎鬼王、赤虎鬼王、散殃鬼王、飛身鬼王、電光鬼王、狼牙鬼王、千眼鬼王、噉獸鬼王、負石鬼王、主耗鬼王、主禍鬼王、主食鬼王"
+        }
+      ],
+      "appearance": "赤虎首、青绿衣甲。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-2",
+        "cell": 3,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-2.png"
+      }
+    },
+    {
+      "id": "ghost-16",
+      "name": "散殃鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、血虎鬼王、赤虎鬼王、散殃鬼王、飛身鬼王、電光鬼王、狼牙鬼王、千眼鬼王、噉獸鬼王、負石鬼王、主耗鬼王、主禍鬼王、主食鬼王、主財鬼王"
+        }
+      ],
+      "appearance": "紫黑衣袍、铃饰。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-2",
+        "cell": 4,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-2.png"
+      }
+    },
+    {
+      "id": "ghost-17",
+      "name": "飞身鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、赤虎鬼王、散殃鬼王、飛身鬼王、電光鬼王、狼牙鬼王、千眼鬼王、噉獸鬼王、負石鬼王、主耗鬼王、主禍鬼王、主食鬼王、主財鬼王、主畜鬼王"
+        }
+      ],
+      "appearance": "飞翼、蓝飘带、银甲。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-2",
+        "cell": 5,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-2.png"
+      }
+    },
+    {
+      "id": "ghost-18",
+      "name": "电光鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、散殃鬼王、飛身鬼王、電光鬼王、狼牙鬼王、千眼鬼王、噉獸鬼王、負石鬼王、主耗鬼王、主禍鬼王、主食鬼王、主財鬼王、主畜鬼王、主禽鬼王"
+        }
+      ],
+      "appearance": "紫金甲、闪电形持物。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-2",
+        "cell": 6,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-2.png"
+      }
+    },
+    {
+      "id": "ghost-19",
+      "name": "狼牙鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、飛身鬼王、電光鬼王、狼牙鬼王、千眼鬼王、噉獸鬼王、負石鬼王、主耗鬼王、主禍鬼王、主食鬼王、主財鬼王、主畜鬼王、主禽鬼王、主獸鬼王"
+        }
+      ],
+      "appearance": "狼牙面容、锈金甲。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-2",
+        "cell": 7,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-2.png"
+      }
+    },
+    {
+      "id": "ghost-20",
+      "name": "千眼鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、電光鬼王、狼牙鬼王、千眼鬼王、噉獸鬼王、負石鬼王、主耗鬼王、主禍鬼王、主食鬼王、主財鬼王、主畜鬼王、主禽鬼王、主獸鬼王、主魅鬼王"
+        }
+      ],
+      "appearance": "衣冠遍饰眼纹。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-2",
+        "cell": 8,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-2.png"
+      }
+    },
+    {
+      "id": "ghost-21",
+      "name": "噉兽鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、狼牙鬼王、千眼鬼王、噉獸鬼王、負石鬼王、主耗鬼王、主禍鬼王、主食鬼王、主財鬼王、主畜鬼王、主禽鬼王、主獸鬼王、主魅鬼王、主產鬼王"
+        }
+      ],
+      "appearance": "兽面肩饰、赭袍。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-2",
+        "cell": 9,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-2.png"
+      }
+    },
+    {
+      "id": "ghost-22",
+      "name": "负石鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、千眼鬼王、噉獸鬼王、負石鬼王、主耗鬼王、主禍鬼王、主食鬼王、主財鬼王、主畜鬼王、主禽鬼王、主獸鬼王、主魅鬼王、主產鬼王、主命鬼王"
+        }
+      ],
+      "appearance": "深色面容、负石、绿巾。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-2",
+        "cell": 10,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-2.png"
+      }
+    },
+    {
+      "id": "ghost-23",
+      "name": "主耗鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、噉獸鬼王、負石鬼王、主耗鬼王、主禍鬼王、主食鬼王、主財鬼王、主畜鬼王、主禽鬼王、主獸鬼王、主魅鬼王、主產鬼王、主命鬼王、主疾鬼王"
+        }
+      ],
+      "appearance": "清瘦面容、褐色衣饰、空钵。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-2",
+        "cell": 11,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-2.png"
+      }
+    },
+    {
+      "id": "ghost-24",
+      "name": "主祸鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、負石鬼王、主耗鬼王、主禍鬼王、主食鬼王、主財鬼王、主畜鬼王、主禽鬼王、主獸鬼王、主魅鬼王、主產鬼王、主命鬼王、主疾鬼王、主險鬼王"
+        }
+      ],
+      "appearance": "风云冠、红褐面容、灰金披风。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-3",
+        "cell": 0,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-3.png"
+      }
+    },
+    {
+      "id": "ghost-25",
+      "name": "主食鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、主耗鬼王、主禍鬼王、主食鬼王、主財鬼王、主畜鬼王、主禽鬼王、主獸鬼王、主魅鬼王、主產鬼王、主命鬼王、主疾鬼王、主險鬼王、三目鬼王"
+        }
+      ],
+      "appearance": "橙袍、谷粮碗。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-3",
+        "cell": 1,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-3.png"
+      }
+    },
+    {
+      "id": "ghost-26",
+      "name": "主财鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、主禍鬼王、主食鬼王、主財鬼王、主畜鬼王、主禽鬼王、主獸鬼王、主魅鬼王、主產鬼王、主命鬼王、主疾鬼王、主險鬼王、三目鬼王、四目鬼王"
+        }
+      ],
+      "appearance": "蓝绿衣、宝匣、钥匙。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-3",
+        "cell": 2,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-3.png"
+      }
+    },
+    {
+      "id": "ghost-27",
+      "name": "主畜鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、主食鬼王、主財鬼王、主畜鬼王、主禽鬼王、主獸鬼王、主魅鬼王、主產鬼王、主命鬼王、主疾鬼王、主險鬼王、三目鬼王、四目鬼王、五目鬼王"
+        }
+      ],
+      "appearance": "绿袍、牛相随。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-3",
+        "cell": 3,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-3.png"
+      }
+    },
+    {
+      "id": "ghost-28",
+      "name": "主禽鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、主財鬼王、主畜鬼王、主禽鬼王、主獸鬼王、主魅鬼王、主產鬼王、主命鬼王、主疾鬼王、主險鬼王、三目鬼王、四目鬼王、五目鬼王、祁利失王"
+        }
+      ],
+      "appearance": "羽披、白鸟停掌。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-3",
+        "cell": 4,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-3.png"
+      }
+    },
+    {
+      "id": "ghost-29",
+      "name": "主兽鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、主畜鬼王、主禽鬼王、主獸鬼王、主魅鬼王、主產鬼王、主命鬼王、主疾鬼王、主險鬼王、三目鬼王、四目鬼王、五目鬼王、祁利失王、大祁利失"
+        }
+      ],
+      "appearance": "棕金甲、鹿相随。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-3",
+        "cell": 5,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-3.png"
+      }
+    },
+    {
+      "id": "ghost-30",
+      "name": "主魅鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、主禽鬼王、主獸鬼王、主魅鬼王、主產鬼王、主命鬼王、主疾鬼王、主險鬼王、三目鬼王、四目鬼王、五目鬼王、祁利失王、大祁利失王、祁利叉"
+        }
+      ],
+      "appearance": "银面具、紫色长衣。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-3",
+        "cell": 6,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-3.png"
+      }
+    },
+    {
+      "id": "ghost-31",
+      "name": "主产鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、主獸鬼王、主魅鬼王、主產鬼王、主命鬼王、主疾鬼王、主險鬼王、三目鬼王、四目鬼王、五目鬼王、祁利失王、大祁利失王、祁利叉王、大祁利"
+        }
+      ],
+      "appearance": "成熟女性、红白衣饰、护持花盖。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-3",
+        "cell": 7,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-3.png"
+      }
+    },
+    {
+      "id": "zhuming",
+      "name": "主命鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、主魅鬼王、主產鬼王、主命鬼王、主疾鬼王、主險鬼王、三目鬼王、四目鬼王、五目鬼王、祁利失王、大祁利失王、祁利叉王、大祁利叉王、阿那"
+        }
+      ],
+      "appearance": "白发髻、青白礼服、生命光珠。",
+      "identity": "第八品护持生死中的众生，未来受记为无相如来。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-3",
+        "cell": 8,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-3.png"
+      }
+    },
+    {
+      "id": "ghost-33",
+      "name": "主疾鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、主產鬼王、主命鬼王、主疾鬼王、主險鬼王、三目鬼王、四目鬼王、五目鬼王、祁利失王、大祁利失王、祁利叉王、大祁利叉王、阿那吒王、大阿"
+        }
+      ],
+      "appearance": "青紫衣饰、药草、药钵。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-3",
+        "cell": 9,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-3.png"
+      }
+    },
+    {
+      "id": "ghost-34",
+      "name": "主险鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、主命鬼王、主疾鬼王、主險鬼王、三目鬼王、四目鬼王、五目鬼王、祁利失王、大祁利失王、祁利叉王、大祁利叉王、阿那吒王、大阿那吒王。如"
+        }
+      ],
+      "appearance": "山杖、铜甲、沉稳面容。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-3",
+        "cell": 10,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-3.png"
+      }
+    },
+    {
+      "id": "ghost-35",
+      "name": "三目鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、主疾鬼王、主險鬼王、三目鬼王、四目鬼王、五目鬼王、祁利失王、大祁利失王、祁利叉王、大祁利叉王、阿那吒王、大阿那吒王。如是等大鬼王"
+        }
+      ],
+      "appearance": "三眼、赤甲。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-3",
+        "cell": 11,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-3.png"
+      }
+    },
+    {
+      "id": "ghost-36",
+      "name": "四目鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、主險鬼王、三目鬼王、四目鬼王、五目鬼王、祁利失王、大祁利失王、祁利叉王、大祁利叉王、阿那吒王、大阿那吒王。如是等大鬼王，各各與百"
+        }
+      ],
+      "appearance": "四眼、青银衣。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-4",
+        "cell": 0,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-4.png"
+      }
+    },
+    {
+      "id": "ghost-37",
+      "name": "五目鬼王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、三目鬼王、四目鬼王、五目鬼王、祁利失王、大祁利失王、祁利叉王、大祁利叉王、阿那吒王、大阿那吒王。如是等大鬼王，各各與百千諸小鬼王"
+        }
+      ],
+      "appearance": "五眼、紫金衣。",
+      "identity": "",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-4",
+        "cell": 1,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-4.png"
+      }
+    },
+    {
+      "id": "ghost-38",
+      "name": "祁利失王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、四目鬼王、五目鬼王、祁利失王、大祁利失王、祁利叉王、大祁利叉王、阿那吒王、大阿那吒王。如是等大鬼王，各各與百千諸小鬼王，盡居閻浮"
+        }
+      ],
+      "appearance": "螺冠、珊瑚灰衣、礼板。",
+      "identity": "仅按经文名号设计独立形象，不擅自等同于其他神话角色。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-4",
+        "cell": 2,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-4.png"
+      }
+    },
+    {
+      "id": "ghost-39",
+      "name": "大祁利失王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "王、五目鬼王、祁利失王、大祁利失王、祁利叉王、大祁利叉王、阿那吒王、大阿那吒王。如是等大鬼王，各各與百千諸小鬼王，盡居閻浮提，各有所執"
+        }
+      ],
+      "appearance": "高螺冠、蓝金衣、长杖。",
+      "identity": "仅按经文名号设计独立形象，不擅自等同于其他神话角色。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-4",
+        "cell": 3,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-4.png"
+      }
+    },
+    {
+      "id": "ghost-40",
+      "name": "祁利叉王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "、祁利失王、大祁利失王、祁利叉王、大祁利叉王、阿那吒王、大阿那吒王。如是等大鬼王，各各與百千諸小鬼王，盡居閻浮提，各有所執，各有所主"
+        }
+      ],
+      "appearance": "象牙冠、青红甲、月形盾。",
+      "identity": "仅按经文名号设计独立形象，不擅自等同于其他神话角色。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-4",
+        "cell": 4,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-4.png"
+      }
+    },
+    {
+      "id": "ghost-41",
+      "name": "大祁利叉王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "、大祁利失王、祁利叉王、大祁利叉王、阿那吒王、大阿那吒王。如是等大鬼王，各各與百千諸小鬼王，盡居閻浮提，各有所執，各有所主。是諸鬼王，"
+        }
+      ],
+      "appearance": "高象牙冠、红青礼服、长枪。",
+      "identity": "仅按经文名号设计独立形象，不擅自等同于其他神话角色。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-4",
+        "cell": 5,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-4.png"
+      }
+    },
+    {
+      "id": "ghost-42",
+      "name": "阿那吒王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "、祁利叉王、大祁利叉王、阿那吒王、大阿那吒王。如是等大鬼王，各各與百千諸小鬼王，盡居閻浮提，各有所執，各有所主。是諸鬼王，與閻羅天子"
+        }
+      ],
+      "appearance": "蓝环巾、橙绿衣、花饰。",
+      "identity": "仅按经文名号设计独立形象，不擅自等同于其他神话角色。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-4",
+        "cell": 6,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-4.png"
+      }
+    },
+    {
+      "id": "ghost-43",
+      "name": "大阿那吒王",
+      "category": "鬼王",
+      "aliases": [],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "、大祁利叉王、阿那吒王、大阿那吒王。如是等大鬼王，各各與百千諸小鬼王，盡居閻浮提，各有所執，各有所主。是諸鬼王，與閻羅天子，承佛威神，"
+        }
+      ],
+      "appearance": "紫环巾、红金礼服、长幡。",
+      "identity": "仅按经文名号设计独立形象，不擅自等同于其他神话角色。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-4",
+        "cell": 7,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-4.png"
+      }
+    },
+    {
+      "id": "yama",
+      "name": "阎罗天子",
+      "category": "护法诸神",
+      "aliases": [
+        "阎罗"
+      ],
+      "chapters": [
+        8
+      ],
+      "passages": [
+        {
+          "chapter": 8,
+          "paragraph": "pT13p0784c0301",
+          "excerpt": "鐵圍山內，有無量鬼王，與閻羅天子，俱詣忉利，來到佛所。所謂惡毒鬼王、多惡鬼王、大諍鬼王、白虎鬼王、血虎鬼王、赤虎鬼王、散殃鬼王、飛身"
+        }
+      ],
+      "appearance": "官帽、酒红朝服、笏板。",
+      "identity": "",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "yama"
+      ],
+      "art": {
+        "atlas": "ghosts-4",
+        "cell": 8,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-4.png"
+      }
+    },
+    {
+      "id": "yaksha",
+      "name": "夜叉众",
+      "category": "天龙八部",
+      "aliases": [
+        "八部"
+      ],
+      "chapters": [
+        1,
+        6,
+        7,
+        12,
+        13
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a2105",
+          "excerpt": "即當信受。小果聲聞、天龍八部，及未來世諸眾生等，雖聞如來誠實之語，必懷疑惑，設使頂受，未免興謗。唯願世尊，廣說地藏菩薩摩訶薩因地"
+        },
+        {
+          "chapter": 6,
+          "paragraph": "pT13p0782b2809",
+          "excerpt": "益人天因果等事，使諸天龍八部，及未來世眾生，頂受佛語。」"
+        },
+        {
+          "chapter": 7,
+          "paragraph": "pT13p0784a1512",
+          "excerpt": "是故我今對佛世尊，及天龍八部、人、非人等，勸於閻浮提眾生：臨終之日，慎勿殺害，及造惡緣——拜祭鬼神，求諸魍魎。何以故？爾所殺害，"
+        },
+        {
+          "chapter": 12,
+          "paragraph": "pT13p0787b2201",
+          "excerpt": "出微妙音，告諸大眾、天龍八部、人、非人等：「聽吾今日於忉利天宮稱揚讚歎地藏菩薩於人天中利益等事、不思議事、超聖因事、證十地事、畢"
+        },
+        {
+          "chapter": 13,
+          "paragraph": "pT13p0789a2501",
+          "excerpt": "不可說一切諸佛菩薩、天龍八部大會之中，再以人天諸眾生等，未出三界，在火宅中者，付囑於汝。無令是諸眾生，墮惡趣中一日一夜，何況更落"
+        }
+      ],
+      "appearance": "多臂护持、青绿面容。",
+      "identity": "本图为群体的代表形象，并非经中具名个体。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-4",
+        "cell": 9,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-4.png"
+      }
+    },
+    {
+      "id": "nagaraja",
+      "name": "龙王",
+      "category": "天龙八部",
+      "aliases": [
+        "八部"
+      ],
+      "chapters": [
+        1,
+        6,
+        7,
+        12,
+        13
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a2105",
+          "excerpt": "即當信受。小果聲聞、天龍八部，及未來世諸眾生等，雖聞如來誠實之語，必懷疑惑，設使頂受，未免興謗。唯願世尊，廣說地藏菩薩摩訶薩因地"
+        },
+        {
+          "chapter": 6,
+          "paragraph": "pT13p0782b2809",
+          "excerpt": "益人天因果等事，使諸天龍八部，及未來世眾生，頂受佛語。」"
+        },
+        {
+          "chapter": 7,
+          "paragraph": "pT13p0784a1512",
+          "excerpt": "是故我今對佛世尊，及天龍八部、人、非人等，勸於閻浮提眾生：臨終之日，慎勿殺害，及造惡緣——拜祭鬼神，求諸魍魎。何以故？爾所殺害，"
+        },
+        {
+          "chapter": 12,
+          "paragraph": "pT13p0787b2201",
+          "excerpt": "出微妙音，告諸大眾、天龍八部、人、非人等：「聽吾今日於忉利天宮稱揚讚歎地藏菩薩於人天中利益等事、不思議事、超聖因事、證十地事、畢"
+        },
+        {
+          "chapter": 13,
+          "paragraph": "pT13p0789a2501",
+          "excerpt": "不可說一切諸佛菩薩、天龍八部大會之中，再以人天諸眾生等，未出三界，在火宅中者，付囑於汝。無令是諸眾生，墮惡趣中一日一夜，何況更落"
+        }
+      ],
+      "appearance": "鹿角、青金龙纹王服、宝珠。",
+      "identity": "本图为群体的代表形象，并非经中具名个体。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-4",
+        "cell": 10,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-4.png"
+      }
+    },
+    {
+      "id": "garuda",
+      "name": "迦楼罗",
+      "category": "天龙八部",
+      "aliases": [
+        "八部"
+      ],
+      "chapters": [
+        1,
+        6,
+        7,
+        12,
+        13
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a2105",
+          "excerpt": "即當信受。小果聲聞、天龍八部，及未來世諸眾生等，雖聞如來誠實之語，必懷疑惑，設使頂受，未免興謗。唯願世尊，廣說地藏菩薩摩訶薩因地"
+        },
+        {
+          "chapter": 6,
+          "paragraph": "pT13p0782b2809",
+          "excerpt": "益人天因果等事，使諸天龍八部，及未來世眾生，頂受佛語。」"
+        },
+        {
+          "chapter": 7,
+          "paragraph": "pT13p0784a1512",
+          "excerpt": "是故我今對佛世尊，及天龍八部、人、非人等，勸於閻浮提眾生：臨終之日，慎勿殺害，及造惡緣——拜祭鬼神，求諸魍魎。何以故？爾所殺害，"
+        },
+        {
+          "chapter": 12,
+          "paragraph": "pT13p0787b2201",
+          "excerpt": "出微妙音，告諸大眾、天龍八部、人、非人等：「聽吾今日於忉利天宮稱揚讚歎地藏菩薩於人天中利益等事、不思議事、超聖因事、證十地事、畢"
+        },
+        {
+          "chapter": 13,
+          "paragraph": "pT13p0789a2501",
+          "excerpt": "不可說一切諸佛菩薩、天龍八部大會之中，再以人天諸眾生等，未出三界，在火宅中者，付囑於汝。無令是諸眾生，墮惡趣中一日一夜，何況更落"
+        }
+      ],
+      "appearance": "金色鹰首、展翼、红绿衣饰。",
+      "identity": "本图为群体的代表形象，并非经中具名个体。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ghosts-4",
+        "cell": 11,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/ghosts-4.png"
+      }
+    },
+    {
+      "id": "dhritarashtra",
+      "name": "持国天王",
+      "category": "护法诸神",
+      "aliases": [
+        "四天王"
+      ],
+      "chapters": [
+        1,
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0777c2705",
+          "excerpt": "神，亦集到忉利天宮。所謂四天王天、忉利天、須焰摩天、兜率陀天、化樂天、他化自在天、梵眾天、梵輔天、大梵天、少光天、無量光天、光音天"
+        },
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0781b2107",
+          "excerpt": "佛告四天王：「善哉！善哉！吾今為汝，及未來現在天人眾等，廣利益故，說地藏菩薩於娑婆世界，閻浮提內，生死道中，慈"
+        }
+      ],
+      "appearance": "蓝金甲、琵琶。",
+      "identity": "本经以四天王合称；采用常见汉传持物。",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "kings"
+      ],
+      "art": {
+        "atlas": "assembly-1",
+        "cell": 0,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-1.png"
+      }
+    },
+    {
+      "id": "virudhaka",
+      "name": "增长天王",
+      "category": "护法诸神",
+      "aliases": [
+        "四天王"
+      ],
+      "chapters": [
+        1,
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0777c2705",
+          "excerpt": "神，亦集到忉利天宮。所謂四天王天、忉利天、須焰摩天、兜率陀天、化樂天、他化自在天、梵眾天、梵輔天、大梵天、少光天、無量光天、光音天"
+        },
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0781b2107",
+          "excerpt": "佛告四天王：「善哉！善哉！吾今為汝，及未來現在天人眾等，廣利益故，說地藏菩薩於娑婆世界，閻浮提內，生死道中，慈"
+        }
+      ],
+      "appearance": "红金甲、宝剑。",
+      "identity": "本经以四天王合称；采用常见汉传持物。",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "kings"
+      ],
+      "art": {
+        "atlas": "assembly-1",
+        "cell": 1,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-1.png"
+      }
+    },
+    {
+      "id": "virupaksha",
+      "name": "广目天王",
+      "category": "护法诸神",
+      "aliases": [
+        "四天王"
+      ],
+      "chapters": [
+        1,
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0777c2705",
+          "excerpt": "神，亦集到忉利天宮。所謂四天王天、忉利天、須焰摩天、兜率陀天、化樂天、他化自在天、梵眾天、梵輔天、大梵天、少光天、無量光天、光音天"
+        },
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0781b2107",
+          "excerpt": "佛告四天王：「善哉！善哉！吾今為汝，及未來現在天人眾等，廣利益故，說地藏菩薩於娑婆世界，閻浮提內，生死道中，慈"
+        }
+      ],
+      "appearance": "青金甲、臂上盘龙。",
+      "identity": "本经以四天王合称；采用常见汉传持物。",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "kings"
+      ],
+      "art": {
+        "atlas": "assembly-1",
+        "cell": 2,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-1.png"
+      }
+    },
+    {
+      "id": "vaisravana",
+      "name": "多闻天王",
+      "category": "护法诸神",
+      "aliases": [
+        "四天王"
+      ],
+      "chapters": [
+        1,
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0777c2705",
+          "excerpt": "神，亦集到忉利天宮。所謂四天王天、忉利天、須焰摩天、兜率陀天、化樂天、他化自在天、梵眾天、梵輔天、大梵天、少光天、無量光天、光音天"
+        },
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0781b2107",
+          "excerpt": "佛告四天王：「善哉！善哉！吾今為汝，及未來現在天人眾等，廣利益故，說地藏菩薩於娑婆世界，閻浮提內，生死道中，慈"
+        }
+      ],
+      "appearance": "蓝白金甲、宝伞。",
+      "identity": "本经以四天王合称；采用常见汉传持物。",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "kings"
+      ],
+      "art": {
+        "atlas": "assembly-1",
+        "cell": 3,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-1.png"
+      }
+    },
+    {
+      "id": "assembly-4",
+      "name": "海神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "復有他方國土，及娑婆世界海神、江神、河神、樹神、山神、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆"
+        }
+      ],
+      "appearance": "蓝白衣、浪冠、海螺。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-1",
+        "cell": 4,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-1.png"
+      }
+    },
+    {
+      "id": "assembly-5",
+      "name": "江神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "方國土，及娑婆世界海神、江神、河神、樹神、山神、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會"
+        }
+      ],
+      "appearance": "玉绿衣、江纹长带、芦杖。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-1",
+        "cell": 5,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-1.png"
+      }
+    },
+    {
+      "id": "assembly-6",
+      "name": "河神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "，及娑婆世界海神、江神、河神、樹神、山神、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+        }
+      ],
+      "appearance": "蓝白衣、净水器。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-1",
+        "cell": 6,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-1.png"
+      }
+    },
+    {
+      "id": "assembly-7",
+      "name": "树神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "婆世界海神、江神、河神、樹神、山神、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+        }
+      ],
+      "appearance": "叶冠、绿衣、枝杖。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-1",
+        "cell": 7,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-1.png"
+      }
+    },
+    {
+      "id": "assembly-8",
+      "name": "山神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "海神、江神、河神、樹神、山神、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+        }
+      ],
+      "appearance": "山形冠、赭灰衣。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-1",
+        "cell": 8,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-1.png"
+      }
+    },
+    {
+      "id": "assembly-9",
+      "name": "地神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1,
+        11
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "江神、河神、樹神、山神、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+        },
+        {
+          "chapter": 11,
+          "paragraph": "pT13p0787a1601",
+          "excerpt": "爾時，堅牢地神白佛言：「世尊！我從昔來，瞻視頂禮無量菩薩摩訶薩，皆是大不可思議神通智慧，廣度眾生。是地藏菩薩摩訶薩"
+        }
+      ],
+      "appearance": "褐白衣、土器。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-1",
+        "cell": 9,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-1.png"
+      }
+    },
+    {
+      "id": "assembly-10",
+      "name": "川泽神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "河神、樹神、山神、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+        }
+      ],
+      "appearance": "青绿衣、莲苇。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-1",
+        "cell": 10,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-1.png"
+      }
+    },
+    {
+      "id": "assembly-11",
+      "name": "苗稼神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "神、山神、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+        }
+      ],
+      "appearance": "绿金衣、谷穗。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-1",
+        "cell": 11,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-1.png"
+      }
+    },
+    {
+      "id": "assembly-12",
+      "name": "昼神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "、地神、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+        }
+      ],
+      "appearance": "金红衣、日轮饰。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-2",
+        "cell": 0,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-2.png"
+      }
+    },
+    {
+      "id": "assembly-13",
+      "name": "夜神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "、川澤神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+        }
+      ],
+      "appearance": "蓝银衣、月饰。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-2",
+        "cell": 1,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-2.png"
+      }
+    },
+    {
+      "id": "assembly-14",
+      "name": "空神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "神、苗稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+        }
+      ],
+      "appearance": "紫白长带、云冠。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-2",
+        "cell": 2,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-2.png"
+      }
+    },
+    {
+      "id": "assembly-15",
+      "name": "天神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "稼神、晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+        }
+      ],
+      "appearance": "蓝金礼服、合掌。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-2",
+        "cell": 3,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-2.png"
+      }
+    },
+    {
+      "id": "assembly-16",
+      "name": "饮食神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "晝神、夜神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+        }
+      ],
+      "appearance": "金绿衣、供果。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-2",
+        "cell": 4,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-2.png"
+      }
+    },
+    {
+      "id": "assembly-17",
+      "name": "草木神",
+      "category": "护法诸神",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a0616",
+          "excerpt": "神、空神、天神、飲食神、草木神，如是等神，皆來集會。"
+        }
+      ],
+      "appearance": "绿袍、花枝与叶冠。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-2",
+        "cell": 5,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-2.png"
+      }
+    },
+    {
+      "id": "assembly-18",
+      "name": "天众",
+      "category": "天龙八部",
+      "aliases": [],
+      "chapters": [
+        1
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0777c2705",
+          "excerpt": "乃至非想非非想處天，一切天眾、龍眾、鬼神等眾，悉來集會。"
+        }
+      ],
+      "appearance": "白粉天衣、珠冠。",
+      "identity": "本经列举的众生类别；本图为代表形象，不给整个群体指定唯一相貌。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-2",
+        "cell": 6,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-2.png"
+      }
+    },
+    {
+      "id": "assembly-19",
+      "name": "乾闼婆",
+      "category": "天龙八部",
+      "aliases": [
+        "八部"
+      ],
+      "chapters": [
+        1,
+        6,
+        7,
+        12,
+        13
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a2105",
+          "excerpt": "即當信受。小果聲聞、天龍八部，及未來世諸眾生等，雖聞如來誠實之語，必懷疑惑，設使頂受，未免興謗。唯願世尊，廣說地藏菩薩摩訶薩因地"
+        },
+        {
+          "chapter": 6,
+          "paragraph": "pT13p0782b2809",
+          "excerpt": "益人天因果等事，使諸天龍八部，及未來世眾生，頂受佛語。」"
+        },
+        {
+          "chapter": 7,
+          "paragraph": "pT13p0784a1512",
+          "excerpt": "是故我今對佛世尊，及天龍八部、人、非人等，勸於閻浮提眾生：臨終之日，慎勿殺害，及造惡緣——拜祭鬼神，求諸魍魎。何以故？爾所殺害，"
+        },
+        {
+          "chapter": 12,
+          "paragraph": "pT13p0787b2201",
+          "excerpt": "出微妙音，告諸大眾、天龍八部、人、非人等：「聽吾今日於忉利天宮稱揚讚歎地藏菩薩於人天中利益等事、不思議事、超聖因事、證十地事、畢"
+        },
+        {
+          "chapter": 13,
+          "paragraph": "pT13p0789a2501",
+          "excerpt": "不可說一切諸佛菩薩、天龍八部大會之中，再以人天諸眾生等，未出三界，在火宅中者，付囑於汝。無令是諸眾生，墮惡趣中一日一夜，何況更落"
+        }
+      ],
+      "appearance": "玫红青衣、弦乐器。",
+      "identity": "天龙八部的类别形象；八部名称参照《法华经》，本经以八部等总称提及。",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "lotus"
+      ],
+      "art": {
+        "atlas": "assembly-2",
+        "cell": 7,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-2.png"
+      }
+    },
+    {
+      "id": "assembly-20",
+      "name": "阿修罗",
+      "category": "天龙八部",
+      "aliases": [
+        "八部"
+      ],
+      "chapters": [
+        1,
+        6,
+        7,
+        12,
+        13
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a2105",
+          "excerpt": "即當信受。小果聲聞、天龍八部，及未來世諸眾生等，雖聞如來誠實之語，必懷疑惑，設使頂受，未免興謗。唯願世尊，廣說地藏菩薩摩訶薩因地"
+        },
+        {
+          "chapter": 6,
+          "paragraph": "pT13p0782b2809",
+          "excerpt": "益人天因果等事，使諸天龍八部，及未來世眾生，頂受佛語。」"
+        },
+        {
+          "chapter": 7,
+          "paragraph": "pT13p0784a1512",
+          "excerpt": "是故我今對佛世尊，及天龍八部、人、非人等，勸於閻浮提眾生：臨終之日，慎勿殺害，及造惡緣——拜祭鬼神，求諸魍魎。何以故？爾所殺害，"
+        },
+        {
+          "chapter": 12,
+          "paragraph": "pT13p0787b2201",
+          "excerpt": "出微妙音，告諸大眾、天龍八部、人、非人等：「聽吾今日於忉利天宮稱揚讚歎地藏菩薩於人天中利益等事、不思議事、超聖因事、證十地事、畢"
+        },
+        {
+          "chapter": 13,
+          "paragraph": "pT13p0789a2501",
+          "excerpt": "不可說一切諸佛菩薩、天龍八部大會之中，再以人天諸眾生等，未出三界，在火宅中者，付囑於汝。無令是諸眾生，墮惡趣中一日一夜，何況更落"
+        }
+      ],
+      "appearance": "三面多臂、红绿天衣。",
+      "identity": "天龙八部的类别形象；八部名称参照《法华经》，本经以八部等总称提及。",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "lotus"
+      ],
+      "art": {
+        "atlas": "assembly-2",
+        "cell": 8,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-2.png"
+      }
+    },
+    {
+      "id": "assembly-21",
+      "name": "紧那罗",
+      "category": "天龙八部",
+      "aliases": [
+        "八部"
+      ],
+      "chapters": [
+        1,
+        6,
+        7,
+        12,
+        13
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a2105",
+          "excerpt": "即當信受。小果聲聞、天龍八部，及未來世諸眾生等，雖聞如來誠實之語，必懷疑惑，設使頂受，未免興謗。唯願世尊，廣說地藏菩薩摩訶薩因地"
+        },
+        {
+          "chapter": 6,
+          "paragraph": "pT13p0782b2809",
+          "excerpt": "益人天因果等事，使諸天龍八部，及未來世眾生，頂受佛語。」"
+        },
+        {
+          "chapter": 7,
+          "paragraph": "pT13p0784a1512",
+          "excerpt": "是故我今對佛世尊，及天龍八部、人、非人等，勸於閻浮提眾生：臨終之日，慎勿殺害，及造惡緣——拜祭鬼神，求諸魍魎。何以故？爾所殺害，"
+        },
+        {
+          "chapter": 12,
+          "paragraph": "pT13p0787b2201",
+          "excerpt": "出微妙音，告諸大眾、天龍八部、人、非人等：「聽吾今日於忉利天宮稱揚讚歎地藏菩薩於人天中利益等事、不思議事、超聖因事、證十地事、畢"
+        },
+        {
+          "chapter": 13,
+          "paragraph": "pT13p0789a2501",
+          "excerpt": "不可說一切諸佛菩薩、天龍八部大會之中，再以人天諸眾生等，未出三界，在火宅中者，付囑於汝。無令是諸眾生，墮惡趣中一日一夜，何況更落"
+        }
+      ],
+      "appearance": "人身羽翼、笛。",
+      "identity": "天龙八部的类别形象；八部名称参照《法华经》，本经以八部等总称提及。",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "lotus"
+      ],
+      "art": {
+        "atlas": "assembly-2",
+        "cell": 9,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-2.png"
+      }
+    },
+    {
+      "id": "assembly-22",
+      "name": "摩睺罗伽",
+      "category": "天龙八部",
+      "aliases": [
+        "八部"
+      ],
+      "chapters": [
+        1,
+        6,
+        7,
+        12,
+        13
+      ],
+      "passages": [
+        {
+          "chapter": 1,
+          "paragraph": "pT13p0778a2105",
+          "excerpt": "即當信受。小果聲聞、天龍八部，及未來世諸眾生等，雖聞如來誠實之語，必懷疑惑，設使頂受，未免興謗。唯願世尊，廣說地藏菩薩摩訶薩因地"
+        },
+        {
+          "chapter": 6,
+          "paragraph": "pT13p0782b2809",
+          "excerpt": "益人天因果等事，使諸天龍八部，及未來世眾生，頂受佛語。」"
+        },
+        {
+          "chapter": 7,
+          "paragraph": "pT13p0784a1512",
+          "excerpt": "是故我今對佛世尊，及天龍八部、人、非人等，勸於閻浮提眾生：臨終之日，慎勿殺害，及造惡緣——拜祭鬼神，求諸魍魎。何以故？爾所殺害，"
+        },
+        {
+          "chapter": 12,
+          "paragraph": "pT13p0787b2201",
+          "excerpt": "出微妙音，告諸大眾、天龍八部、人、非人等：「聽吾今日於忉利天宮稱揚讚歎地藏菩薩於人天中利益等事、不思議事、超聖因事、證十地事、畢"
+        },
+        {
+          "chapter": 13,
+          "paragraph": "pT13p0789a2501",
+          "excerpt": "不可說一切諸佛菩薩、天龍八部大會之中，再以人天諸眾生等，未出三界，在火宅中者，付囑於汝。無令是諸眾生，墮惡趣中一日一夜，何況更落"
+        }
+      ],
+      "appearance": "人首蛇形、青蓝衣。",
+      "identity": "天龙八部的类别形象；八部名称参照《法华经》，本经以八部等总称提及。",
+      "evidence": "传统绘像或典籍参照",
+      "note": "借鉴所列传统特征，面容、衣色与姿态为本项目重绘。",
+      "references": [
+        "sutra",
+        "lotus"
+      ],
+      "art": {
+        "atlas": "assembly-2",
+        "cell": 10,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-2.png"
+      }
+    },
+    {
+      "id": "assembly-23",
+      "name": "饿鬼众",
+      "category": "六道众生",
+      "aliases": [
+        "饿鬼"
+      ],
+      "chapters": [
+        4,
+        6
+      ],
+      "passages": [
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0781a1409",
+          "excerpt": "拔，令離地獄惡趣、畜生、餓鬼等。如是罪報等人，盡成佛竟，我然後方成正覺。』"
+        },
+        {
+          "chapter": 6,
+          "paragraph": "pT13p0783a0213",
+          "excerpt": "受極重罪。過是劫已，方受餓鬼。又經千劫，復受畜生。又經千劫，方得人身。縱受人身，貧窮下賤，諸根不具，多被惡業，來結其心，不久之間"
+        }
+      ],
+      "appearance": "灰褐身、瘦颈大腹、破衣。",
+      "identity": "六道中的饿鬼代表，以克制的画法表现。",
+      "evidence": "艺术设定",
+      "note": "本经未规定完整相貌；此形象为依据名号或叙事作用设计的艺术表达，并非有据可考的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "assembly-2",
+        "cell": 11,
+        "columns": 4,
+        "rows": 3,
+        "file": "cast/assembly-2.png"
+      }
+    },
+    {
+      "id": "king-sarvajna",
+      "name": "发愿早成佛的国王",
+      "category": "经中人物",
+      "aliases": [
+        "一切智成就如来往昔国王"
+      ],
+      "chapters": [
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0780c0209",
+          "excerpt": "一王發願，早成佛道，當度是輩，令使無餘。"
+        },
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0780c1214",
+          "excerpt": "一王發願早成佛者，即一切智成就如來是。"
+        }
+      ],
+      "appearance": "无须青年国王，青绿与象牙白金绣衣、王冠，举掌与邻国王议论。",
+      "identity": "第四品两王故事中，愿早成佛再度尽众生者；经文说明后来是一切智成就如来。与地藏往昔发愿国王区分。",
+      "evidence": "艺术设定",
+      "note": "未出家为国王时不使用佛发髻或佛光。脸型、衣饰与年龄为叙事区分而设计，不是经文规定的定相。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ch04-king-sarvajna",
+        "cell": 0,
+        "columns": 1,
+        "rows": 1,
+        "file": "cast/ch04-king-sarvajna.png"
+      }
+    },
+    {
+      "id": "guangmu-child",
+      "name": "婢子（光目母转生）",
+      "category": "经中人物",
+      "aliases": [
+        "光目母转生婢子"
+      ],
+      "chapters": [
+        4
+      ],
+      "passages": [
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0781a0311",
+          "excerpt": "其後家內，婢生一子，未滿三日，而乃言說，稽首悲泣，告於光目："
+        },
+        {
+          "chapter": 4,
+          "paragraph": "pT13p0781a2807",
+          "excerpt": "光目母者，即解脫菩薩是。"
+        }
+      ],
+      "appearance": "襁褓中的新生婴儿，卧于浅藤篮，乳白衣被、自然面容。",
+      "identity": "经文中的婢子是光目家内婢女所生之子，自述是光目亡母转生；后来揭示光目母是解脱菩萨往昔身份。",
+      "evidence": "艺术设定",
+      "note": "仅依据经文婴儿身份绘制，不用成年菩萨面容冒充婴儿。藤篮、衣被颜色和表情属于艺术表达。",
+      "references": [
+        "sutra"
+      ],
+      "art": {
+        "atlas": "ch04-guangmu-child",
+        "cell": 0,
+        "columns": 1,
+        "rows": 1,
+        "file": "cast/ch04-guangmu-child.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "status": "通过",
+  "chapters": [
+    {
+      "number": 1,
+      "screens": 139,
+      "scenes": 5,
+      "explanations": 139
+    },
+    {
+      "number": 2,
+      "screens": 15,
+      "scenes": 1,
+      "explanations": 15
+    },
+    {
+      "number": 3,
+      "screens": 33,
+      "scenes": 1,
+      "explanations": 33
+    },
+    {
+      "number": 4,
+      "screens": 65,
+      "scenes": 6,
+      "explanations": 65
+    },
+    {
+      "number": 5,
+      "screens": 89,
+      "scenes": 54,
+      "explanations": 89
+    },
+    {
+      "number": 6,
+      "screens": 87,
+      "scenes": 1,
+      "explanations": 87
+    },
+    {
+      "number": 7,
+      "screens": 48,
+      "scenes": 1,
+      "explanations": 48
+    },
+    {
+      "number": 8,
+      "screens": 103,
+      "scenes": 5,
+      "explanations": 103
+    },
+    {
+      "number": 9,
+      "screens": 38,
+      "scenes": 12,
+      "explanations": 38
+    },
+    {
+      "number": 10,
+      "screens": 52,
+      "scenes": 1,
+      "explanations": 52
+    },
+    {
+      "number": 11,
+      "screens": 42,
+      "scenes": 1,
+      "explanations": 42
+    },
+    {
+      "number": 12,
+      "screens": 91,
+      "scenes": 1,
+      "explanations": 91
+    },
+    {
+      "number": 13,
+      "screens": 47,
+      "scenes": 1,
+      "explanations": 47
+    }
+  ],
+  "screens": 849,
+  "scenes": 90,
+  "sourceHash": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520"
+}

@@ -1,0 +1,1282 @@
+{
+  "method": "内置图像生成，逐幅绘制并实际看图审阅",
+  "sourceHash": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520",
+  "source": "《地藏菩萨本愿经》地狱名号品第五；采用项目保存底本",
+  "artistic": "按名号和意象作克制的随文示现，不补配经文未说明的罪因，不声称完整实景复原。",
+  "imageCount": 53,
+  "namedCount": 45,
+  "reviewedCount": 53,
+  "sourceReports": [
+    "work/hell-art-01-18.json",
+    "work/hell-art-19-36.json",
+    "work/hell-art-37-53.json"
+  ],
+  "images": [
+    {
+      "id": "hell-01",
+      "label": "极无间地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: An immeasurable black iron citadel enclosing a deep fire abyss, gigantic nested gates and endless red furnace glow. Composition and distinction: Exterior view from a high black rock causeway: concentric monumental gatehouses stretch left and right into near infinity, the deepest central gate lit like a continuous furnace. Distinguish layered fortified enclosure and immeasurable depth. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-9c99b739-fdf6-4137-a511-bd257e35a3a9.png",
+      "projectPath": "./apps/web/public/hells/hell-01.png",
+      "sha256": "1a8c869f4df233038efc1a321ab38d5187de05a6c1b4a1af395a6166d8760c2f",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：层层黑铁门城与中央炉火纵深清楚，空出近景石台，无文字或人物；符合极无间的无量铁城意象。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2938219,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-02",
+      "label": "大阿鼻地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: An overwhelming abyss inside an enormous iron-walled enclosure, fire filling all directions, long bridges and orange haze. Composition and distinction: Interior view from a low open stone observation ledge: enormously high iron walls recede around a vast open abyss, multiple extremely long narrow bridges vanish into orange luminous haze; no exterior castle facade, no central single tower. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-58b04667-56e7-4c50-a4e9-9bc85f86ba3d.png",
+      "projectPath": "./apps/web/public/hells/hell-02.png",
+      "sha256": "3875b3517312543d83b4db9f8f564e6ae86fffe46a799481b97e8c4dd54b18b9",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：巨型围墙内景、多层跨深渊长桥与环绕火光清楚；开阔空石前景，区别于极无间外观。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2745589,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 2
+    },
+    {
+      "id": "hell-03",
+      "label": "四角地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Four colossal black angular fortress towers at the corners of a pit, four converging bridges under ember clouds. Composition and distinction: A slightly elevated panoramic view clearly reveals FOUR distinct colossal corner towers arranged around a square abyss, with four converging ancient causeways. Four-corner structure is the primary unmistakable design. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-44d1a5de-809c-48f0-ab61-20b1762e8ab5.png",
+      "projectPath": "./apps/web/public/hells/hell-03.png",
+      "sha256": "ee944d2bf847c46bfcd108064c723a6367e609ac5284009b60a891eb9a781f3b",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：四座角楼和四条会聚桥道明确可辨，深渊与前景留白清晰；与层层铁城构图区分。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2924043,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-04",
+      "label": "飞刀地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Countless blade-shaped iron shards suspended and flying across a deep ravine, sharp silver reflections and red mist. Composition and distinction: Panorama of a WINDING EMPTY CANYON, scores of airborne dagger-shaped shards at many distances and angles; give the blades polished cold silver edges and physically clear metal planes. Sharp flying blades dominate the middle and upper area, different from a forest of rooted swords. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-bb0719ff-0483-403b-a52c-f8dc92c68af8.png",
+      "projectPath": "./apps/web/public/hells/hell-04.png",
+      "sha256": "3ec43c0786603597117bde808f0ca4b9d134721546e6473753851d20ec803c1f",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：大小飞刀分布于峡谷上空，金属锋刃清楚且方向有变化，与固定刀林区分；无人物受伤画面。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 3028233,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-05",
+      "label": "火箭地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Ancient burning arrows streaking in long crimson arcs across basalt cliffs; charred timber and arrow-studded ground. No modern rockets. Composition and distinction: Long ancient wooden arrows with fletching and pointed iron heads travel in fiery curved trajectories above basalt ridges; recognizable arrows, never missile or rocket shapes. Side cliffs and charred arrow-studded soil, red sparks in black wind. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-6e77e81c-a62d-47b0-9974-5513cdb2bcec.png",
+      "projectPath": "./apps/web/public/hells/hell-05.png",
+      "sha256": "6b4c7748bb8628399779003cb94fec5e561ef2d42f4299016fbb8cd6f812ee2d",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：古代箭杆、箭羽与箭头清楚可认，燃烧箭迹横贯玄岩山谷；不是现代火箭，留有空石前景。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2706783,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-06",
+      "label": "夹山地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Two colossal walls of dark iron mountains closing toward a narrow gorge, crushing scale, orange light in cracks. Composition and distinction: A very narrow vertical passage framed by TWO opposing immense jagged mountain faces leaning toward each other; looming dark iron cliffs almost touch overhead, glowing cracks and airborne rock dust reveal compressive pressure. Very little open sky, no castle. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-b25d3c4d-7e51-4baa-ba2a-492c848f1b26.png",
+      "projectPath": "./apps/web/public/hells/hell-06.png",
+      "sha256": "55e4ee84d440639b7be23845e78002ebc57384b561a4503209b867e075c12552",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：左右两面巨型铁岩峭壁相向倾压、夹缝纵深和悬落碎石可辨；压迫感明确，无伤害展示。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2772510,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 2
+    },
+    {
+      "id": "hell-07",
+      "label": "通枪地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: A dense forest of ancient iron spears piercing a scorched plain, dark steel shafts with ember-lit tips. Composition and distinction: Eye-level broad scorched plain covered in COUNTLESS rooted ancient iron spears, long straight shafts and narrow spearheads, arranged in dense jagged ranks out to the horizon. Empty clear foreground path; no modern guns and no sword forest. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-1a66a943-ed53-45ad-8ab3-5752094d3182.png",
+      "projectPath": "./apps/web/public/hells/hell-07.png",
+      "sha256": "8ae076d3bac66caf70d9715a6a78c3d64c4b80c01068a2b4f94ec866220129df",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：长直枪杆与窄枪头构成密集枪林，层层延展至地平线；空石站位与冷热层次清晰。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2802824,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-08",
+      "label": "铁车地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Enormous ancient iron wheeled chariots and heavy spoked wheels on a charred avenue, trailing ember dust. Composition and distinction: Several truly enormous heavy ancient iron carts and chariots seen from a low angle, dominant great spoked iron wheels, battered dark plate bodies, dragging chains and ember dust. Vehicles are moving through an old ash-paved avenue. No modern machinery. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-507f8cca-f03e-4013-8689-fd0e4f9289ed.png",
+      "projectPath": "./apps/web/public/hells/hell-08.png",
+      "sha256": "93435705396a36303eecb1b3057901030d6cc3fac7dff9805d26dec229ed91cc",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：巨大辐条铁轮、古代车身与锁链成为画面主体，车列纵深鲜明，无现代机械或受刑者。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 3117183,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-09",
+      "label": "铁床地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Rows of huge empty red-hot iron platforms shaped like ancient beds inside a cavern of smoky brick vaults. Composition and distinction: Vast ancient vaulted subterranean furnace hall, many large EMPTY iron beds with simple four-leg frames and horizontal red-hot surfaces, some close at edges and many diminishing into blue-gray steam. Recognizable bed silhouettes, not tables stacked with bodies. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-8d52108a-fe16-429e-8aef-e4630a6da355.png",
+      "projectPath": "./apps/web/public/hells/hell-09.png",
+      "sha256": "22e1075ce97fa09b33725269b1b660c654996e0f8072171bb51755e9ce26b140",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：古式四足空铁床排列于地下拱顶长厅，床面炽热、烟雾层次清楚；未描画受刑者。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2727006,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-10",
+      "label": "铁牛地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Massive living iron oxen with dark metallic hides roaming a smoldering black plain, powerful distinct silhouettes. Composition and distinction: Multiple LIVING iron OXEN with broad shoulders, thick necks, distinct curved horns and cloven hooves, heavy hammered black metal hides, natural muscular animal stances. Their warm eyes are small, orange heat in seams; no mechanical machines, no donkey ears. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-b64e7b79-1d9a-4679-aca2-3d2059809017.png",
+      "projectPath": "./apps/web/public/hells/hell-10.png",
+      "sha256": "d1e3379fb6596c0926995c8302d8c71224c8957bb69d4602dd5626a3da19082f",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：多头铁牛有明确牛角、宽肩和自然行走姿态，铁质肌体、热裂光及烟尘层次清楚；留有前景站位。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2705055,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-11",
+      "label": "铁衣地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Empty red-hot iron garments suspended in a furnace hall, metal robe shapes and interlocking glowing plates. Composition and distinction: A smoky ancient foundry hall showing many EMPTY wearable iron ROBES and coats hanging from chains, curved sleeves, skirts and articulated overlapping plates; red-hot edges and oxidized copper surfaces. No person wearing the garments, no bodies, not suits of modern armor. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-672ad66b-cf91-4102-8905-7eb17c5a9903.png",
+      "projectPath": "./apps/web/public/hells/hell-11.png",
+      "sha256": "8cb21260f1f23afc702cb3ad934c832a9fb2a2857b79f575cf6a7596d8d13bcf",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：悬挂的空铁衣有袖、襟和裙摆，金属片与炽热边缘突出；空领口清楚，无穿衣人物。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2877581,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-12",
+      "label": "千刃地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: A vast canyon lined with thousands of sharp iron edges like a blade forest, glittering cold steel against deep red haze. Composition and distinction: An enormous static canyon forest made of THOUSANDS of rooted knife and sword EDGES, broad double-edged metal blades rise like serrated cliffs and overlap in fan patterns. Cold blue-white polished edges against wine-red mist. Not airborne shards, not thin spears. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-d74018e8-7a79-4788-ab72-cb524be4dd5b.png",
+      "projectPath": "./apps/web/public/hells/hell-12.png",
+      "sha256": "a3319052b9296ec816e2135082b5437beec1f9fa21b8399c810ba8d453473592",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：宽刃刀片扎根山壁，形成层层固定刀刃峡谷，冷亮刀口与红雾有对比；区别于飞刀和通枪。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2860948,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-13",
+      "label": "铁驴地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Large iron donkeys with long ears and dark hammered metal hides crossing a charred rocky valley. Composition and distinction: Several LIVING iron DONKEYS in a broad rocky furnace valley: long upright donkey ears, small horse-like heads, short manes, stout working-animal bodies, sturdy hooves, hammered black metallic hides. Clear donkey species, no ox horns, no modern robots. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-87c5ba08-66bb-4e12-8f76-f215040960a9.png",
+      "projectPath": "./apps/web/public/hells/hell-13.png",
+      "sha256": "42ee170865e93d989795edd4ac1a239c8c308ad52b5d026e5ad3412a59488b54",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：长直耳、短鬃、小头与行走姿态明确表现铁驴，锤击金属外表清楚，未混入牛角或机械零件。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2810991,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-14",
+      "label": "洋铜地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: A vast river of molten copper pouring from copper cliffs, swirling golden-red metal currents and fuming shores. Composition and distinction: A mighty GOLDEN-COPPER molten river is the main subject, bright swirling copper metal flows from eroded copper cliffs in broad luminous streams; green verdigris above orange-red hot banks, reflective liquid metal visibly different from ordinary lava or fire. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-8e0b2eb2-bcec-42a2-9cfa-6aacbe681932.png",
+      "projectPath": "./apps/web/public/hells/hell-14.png",
+      "sha256": "db3bf7ed2facec97294eeeaa304007de4231e15155767289588387b0b846219c",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：洋铜呈流动的金橙铜液，岸壁有鲜明青绿色铜锈；宽阔旋涡和铜瀑与普通火坑明显不同。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 3059170,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-15",
+      "label": "抱柱地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Colossal glowing copper columns in a cavern, intricate oxidized surfaces, intense red heat inside the metal. Composition and distinction: A cathedral-scale cavern filled with immense heated COPPER COLUMNS, tall smooth cylindrical shafts with green oxidized patches, radiant orange cores and heat haze; repeating columns give deep perspective, empty bases with no attached people. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-ca0f44c0-4474-4ca1-a83e-b38bb02037cc.png",
+      "projectPath": "./apps/web/public/hells/hell-15.png",
+      "sha256": "e9e91d6da966ca3a7be7682eb80043a6fe0a83eae7e5dcc878f00b9ee169f704",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：高大铜柱在洞窟内成列延伸，柱体炽热、青绿铜锈与烟雾清晰，空柱与空前景没有受刑人物。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 3009327,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 3
+    },
+    {
+      "id": "hell-16",
+      "label": "流火地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Braided rivers and waterfalls of flowing fire descending black stone terraces into a broad basin. Composition and distinction: A panoramic mountain basin with many BRAIDED RIVERS OF ACTUAL FLOWING FLAME and several flame waterfalls, translucent tongues of fire and sparks pour over black stone terraces. The fiery streams dominate, not metal liquid, no fortress. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-520ed8ba-f87e-4758-9b75-71d2b642eae9.png",
+      "projectPath": "./apps/web/public/hells/hell-16.png",
+      "sha256": "5fc6d35beb36308110566130b8e82b4e4179ecc5eb00b9e879aa6bf2abc22c21",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：黑岩阶地间火瀑与交错火河连续展开，火舌边缘与烟雾可辨；区别于带铜锈岸壁和金属漩涡的洋铜。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2812486,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-17",
+      "label": "耕舌地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Ox-drawn ancient ploughs on a vast crimson furrowed plain, symbolic ribbon-like stone formations; no anatomical wounds. Composition and distinction: A vast CRIMSON mineral plain with parallel PLOUGH FURROWS, several ancient ox-drawn iron ploughs cross it; distant gray ox silhouettes, ancient wooden beams and iron shares, long ribbon-like weathered stone shapes suggest the symbolic title. ALL terrain is mineral earth, never flesh or anatomical tongues. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-8584b23d-708b-49d7-bee0-7592b7b52240.png",
+      "projectPath": "./apps/web/public/hells/hell-17.png",
+      "sha256": "cd18113c389cceaaa6b451cae61cd7a21c684ec4b97eab8cfa85410543e68d37",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：牛拉古犁穿行于矿物质朱红沟垄，远景带状岩层象征经名，近景为黑石地；未出现人体组织或创伤。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2753779,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-18",
+      "label": "剉首地狱",
+      "prompt": "Use case: stylized-concept. Asset: an original environment panorama for an immersive Chinese Buddhist scripture scene, one complete image, ultra-wide horizontal 2:1 composition, no collage, no frame. Input reference: reference image is STYLE AND MATERIAL QUALITY ONLY; do not reproduce its woman, figures, composition or the sea unless the new motif explicitly calls for liquid. Refined detailed painted/anime epic environmental concept art, hand-painted film quality, rich weathered black iron, copper and rock textures, elegant expressive light and atmospheric depth. Sole subject: Huge empty iron chopping blocks, suspended heavy chopping blades, dark ash and distant red light; no bodies or injury. Composition and distinction: A spacious black-stone execution-tool cavern shown EMPTY: giant weathered iron chopping blocks and raised heavy chopping blades suspended on old chains, ash on floor, dim distant crimson backlight and cool steel glints. NO heads, NO bodies, NO chopping action, NO stains that resemble blood. Lighting: grave and awe-inspiring, readable middle values with glowing ember highlights, cool smoke contrasting warm fire, layered foreground/midground/distant landscape, avoid flat black or an indistinguishable repeated generic fire pit. Leave the bottom central foreground as a calm EMPTY black stone ledge, about fifteen percent of the image, for a separate character to stand later. This is an artistic symbolic rendering of a religious scene, not documentary reconstruction. No Buddha, no bodhisattva, no priest, no main character, no close-up human faces. At most a few extremely tiny fully clothed distant silhouettes if needed for scale. NO wounds, dismemberment, blood, exposed flesh, nudity, or explicit physical torture. NO text, labels, Chinese writing, letters, logos or watermark anywhere. A distinctive environmental panorama, not a poster or UI.",
+      "reference": "./apps/web/public/stories/brahmin-sea.png",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e88-8128-7262-bcb1-af08400f2530/exec-0ddc1e31-4eb0-44db-b0dd-6b0f4b3fa0b9.png",
+      "projectPath": "./apps/web/public/hells/hell-18.png",
+      "sha256": "18ac1ee111fcf4a3193fbb2dc51abebe093799a6373a493b0fdb10baf8cd22eb",
+      "visualReview": "accepted",
+      "reviewNotes": "已实际查看：空铁砧与高悬重刃构成巨型器具洞窟，刃口、铁链和远景层次清楚；没有身体、首级或行刑动作。",
+      "width": 1774,
+      "height": 887,
+      "aspectRatio": "2:1",
+      "bytes": 2752604,
+      "hashVerified": true,
+      "generationTool": "image_gen.imagegen",
+      "generationAttempts": 1
+    },
+    {
+      "id": "hell-19",
+      "name": "燒脚",
+      "label": "烧脚地狱",
+      "motif": "A long path of glowing coals and red-hot iron footholds, flames licking upward from the ground; only distant silhouettes.",
+      "file": "hells/hell-19.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 烧脚地狱; DO NOT render this title or any writing. Main scene motif: A long path of glowing coals and red-hot iron footholds, flames licking upward from the ground; only distant silhouettes. Emphasize the dangerous ground: a winding causeway of irregular incandescent iron stepping plates above glowing coal trenches; the path dominates the panorama, not a volcano. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-abb559c3-228e-468a-bb03-911d27cc096f.png",
+      "selectedPath": "./apps/web/public/hells/hell-19.png",
+      "sha256": "82a5adb65a62b7c06fc225a7d6bf79979b1ad6eb5fa4f2c5cf41e48e869f3689",
+      "visualReview": "通过",
+      "visualReviewNotes": "已实看：炽热铁板长路与煤槽主导构图，近景石台留空，无文字、无露骨伤害。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2854280,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-abb559c3-228e-468a-bb03-911d27cc096f.png"
+        }
+      ]
+    },
+    {
+      "id": "hell-20",
+      "name": "啗眼",
+      "label": "啖眼地狱",
+      "motif": "Dark iron birds circling empty eye-shaped stone apertures in black cliffs, symbolic dim eye-like lights; no harmed faces.",
+      "file": "hells/hell-20.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 啖眼地狱; DO NOT render this title or any writing. Main scene motif: Dark iron birds circling empty eye-shaped stone apertures in black cliffs, symbolic dim eye-like lights; no harmed faces. Emphasize a haunted monumental cliff facade with large EMPTY almond-shaped openings. Metallic ravens wheel at several distances; cold steel-blue, ashen gray and muted crimson. These are architecture and birds, never real eyeballs. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-83de12ee-28bc-42bd-9c7c-3e95607a33cd.png",
+      "selectedPath": "./apps/web/public/hells/hell-20.png",
+      "sha256": "f245870546ecdc7e051846ee2d4df1fe43727b647d43007b24b5360d5e0975fe",
+      "visualReview": "通过",
+      "visualReviewNotes": "已实看：空眼形石壁与金属飞鸟清晰，蓝灰冷色与暗红裂隙独立可辨，前景留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2877071,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-83de12ee-28bc-42bd-9c7c-3e95607a33cd.png"
+        }
+      ]
+    },
+    {
+      "id": "hell-21",
+      "name": "鐵丸",
+      "label": "铁丸地狱",
+      "motif": "Enormous red-hot iron spheres piled beside furnace mouths, molten seams and rolling spheres in a deep ravine.",
+      "file": "hells/hell-21.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 铁丸地狱; DO NOT render this title or any writing. Main scene motif: Enormous red-hot iron spheres piled beside furnace mouths, molten seams and rolling spheres in a deep ravine. Emphasize clearly spherical massive iron balls with mottled hammered metal skin and white-hot seams, stacked and rolling down sloped foundry chutes. Strong scale contrast and rust-red metal. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-7d5c7dab-68c7-4126-9ac1-0831fa78f87a.png",
+      "selectedPath": "./apps/web/public/hells/hell-21.png",
+      "sha256": "f34e5ae04bc406a3376f133c0ada62997707448231f90d362eba6e22ff376ff5",
+      "visualReview": "通过",
+      "visualReviewNotes": "已实看：巨型铁丸与炉口、倾斜通道形成纵深，熔红金属质感清晰，前景留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2897973,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-7d5c7dab-68c7-4126-9ac1-0831fa78f87a.png"
+        }
+      ]
+    },
+    {
+      "id": "hell-22",
+      "name": "諍論",
+      "label": "诤论地狱",
+      "motif": "A labyrinth of opposing echoing stone walls with distant arguing shadow silhouettes separated by chasms; tense purple-red haze.",
+      "file": "hells/hell-22.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 诤论地狱; DO NOT render this title or any writing. Main scene motif: A labyrinth of opposing echoing stone walls with distant arguing shadow silhouettes separated by chasms; tense purple-red haze. Emphasize an endless argumentative echo maze, confronting walls and broken balconies facing one another across chasms, several tiny raised-arm clothed silhouettes far away. Indigo-purple stone with red haze, very little open fire. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-eff7d603-6dbc-4bed-b91a-85a7e570d09e.png",
+      "selectedPath": "./apps/web/public/hells/hell-22.png",
+      "sha256": "d02dce28eb3cea0f2590ed180e9a4174ce34c530e68418c0d76f3481bb3b1fda",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "失败",
+          "error": "image generation failed: connection failed: error sending request"
+        },
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-eff7d603-6dbc-4bed-b91a-85a7e570d09e.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：相向巨墙与悬崖阳台构成迷宫，隔空争执为小型着衣剪影，紫红雾区别其他环境，前景留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2682391,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-23",
+      "name": "鐵鈇",
+      "label": "铁鈇地狱",
+      "motif": "A procession of enormous ancient iron axes suspended above empty stone platforms, red furnace glow, heavy dark metal.",
+      "file": "hells/hell-23.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 铁鈇地狱; DO NOT render this title or any writing. Main scene motif: A procession of enormous ancient iron axes suspended above empty stone platforms, red furnace glow, heavy dark metal. Emphasize huge unmistakable traditional axe heads with curved cutting edges and long iron hafts, hanging above EMPTY stone plinths in a cavernous arsenal. No people beneath blades. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-860477a5-b45c-4fb4-af6a-62ef1e232a5a.png",
+      "selectedPath": "./apps/web/public/hells/hell-23.png",
+      "sha256": "607fd03842f85dc90749948d00bb8e0ea294e63cbfbf3ddc8772b82dfcd987bf",
+      "visualReview": "通过",
+      "visualReviewNotes": "已实看：悬挂巨斧、空石台及深窟纵深明确，无受伤身体、无文字，近景石台留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2712370,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-860477a5-b45c-4fb4-af6a-62ef1e232a5a.png"
+        }
+      ]
+    },
+    {
+      "id": "hell-24",
+      "name": "多瞋",
+      "label": "多嗔地狱",
+      "motif": "Jagged cliffs shaped by violent flame currents, distant angry shadow figures separated by fire fissures; red-purple atmosphere.",
+      "file": "hells/hell-24.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 多嗔地狱; DO NOT render this title or any writing. Main scene motif: Jagged cliffs shaped by violent flame currents, distant angry shadow figures separated by fire fissures; red-purple atmosphere. Emphasize turbulent flame winds lashing jagged cliffs, angry red-purple skies and many separated ledges with tiny faraway gesturing silhouettes; fissures divide them. No direct physical attack. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-ed16630a-bf0a-4fb7-9eae-a4ac6b0471ea.png",
+      "selectedPath": "./apps/web/public/hells/hell-24.png",
+      "sha256": "fd2e3806a3ede95def97c8f8882c6fb05578dc43bb37dc24df9c894b8d1f9c17",
+      "visualReview": "通过",
+      "visualReviewNotes": "已实看：紫红风暴、火风与断裂山谷区分多嗔意象；人物仅远处小剪影，前景留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2985240,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-ed16630a-bf0a-4fb7-9eae-a4ac6b0471ea.png"
+        }
+      ]
+    },
+    {
+      "id": "hell-25",
+      "name": "叫喚",
+      "label": "叫唤地狱",
+      "motif": "Vast echoing cavern galleries, distant small human shadow silhouettes calling into darkness, resonant wave-like mist.",
+      "file": "hells/hell-25.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 叫唤地狱; DO NOT render this title or any writing. Main scene motif: Vast echoing cavern galleries, distant small human shadow silhouettes calling into darkness, resonant wave-like mist. Emphasize a gigantic resonant cave auditorium with tiered natural basalt galleries fading into blue-gray darkness, concentric mist suggesting echoes, a few tiny clothed callers on very distant ledges. Sparse amber fissures; not a generic lava landscape. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-1e950de7-1016-4f38-91c4-0629aeabdd54.png",
+      "selectedPath": "./apps/web/public/hells/hell-25.png",
+      "sha256": "96b2ab27cf7439e722e0b07926808b7dceaed609d5bc8e1290510a1eb6f603ec",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-1e950de7-1016-4f38-91c4-0629aeabdd54.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：冷灰蓝巨窟、层层石廊与雾带表现回声，少量远处着衣剪影，无露骨伤害。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2702650,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-26",
+      "name": "拔舌",
+      "label": "拔舌地狱",
+      "motif": "Empty giant iron tongs and red ribbon-like banners above a dark pit, symbolic restraint without injured bodies.",
+      "file": "hells/hell-26.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 拔舌地狱; DO NOT render this title or any writing. Main scene motif: Empty giant iron tongs and red ribbon-like banners above a dark pit, symbolic restraint without injured bodies. Emphasize monumental empty iron pincers and tongs hanging from black gantries, alongside thin long red cloth ribbons fluttering over a pit. The ribbons are clearly FABRIC, not anatomy. No close people or faces. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-f9729a23-43d0-43e9-a92c-f200e0c89940.png",
+      "selectedPath": "./apps/web/public/hells/hell-26.png",
+      "sha256": "01385b751fe01635e104e479008fbfb680b1575e1ca840575bed4d6eb510ca66",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-f9729a23-43d0-43e9-a92c-f200e0c89940.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：巨型空铁钳和红色布带清楚可辨，无舌头或受伤身体，前景平台空置。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2804948,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-27",
+      "name": "糞尿",
+      "label": "粪尿地狱",
+      "motif": "A vast foul dark ochre mire with greenish steaming pools, decaying stone edges and polluted mist, no explicit excrement close-ups.",
+      "file": "hells/hell-27.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 粪尿地狱; DO NOT render this title or any writing. Main scene motif: A vast foul dark ochre mire with greenish steaming pools, decaying stone edges and polluted mist, no explicit excrement close-ups. Emphasize a sickly ochre-green mire, stagnant mineral pools with large bubbles, stained decaying stone banks and curling greenish vapor. Tactile mud and algae, no literal bodily waste detail, no orange lava. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-35239c6d-c5df-4852-b6f2-e3fe1ee5ecc0.png",
+      "selectedPath": "./apps/web/public/hells/hell-27.png",
+      "sha256": "f2388f3da486a8780c0255deb6bed593f48f43792038ad1e614c825692f7537d",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-35239c6d-c5df-4852-b6f2-e3fe1ee5ecc0.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：黄绿浊池、气泡、污泥与蒸气为主体，无直接排泄物特写，无露骨伤害，前景石台留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2881048,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-28",
+      "name": "銅鎖",
+      "label": "铜锁地狱",
+      "motif": "Gigantic bronze locks and intertwined copper chains spanning a pit, oxidized turquoise highlights with hot orange metal.",
+      "file": "hells/hell-28.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 铜锁地狱; DO NOT render this title or any writing. Main scene motif: Gigantic bronze locks and intertwined copper chains spanning a pit, oxidized turquoise highlights with hot orange metal. Emphasize monumental old bronze padlocks with massive keyholes and interwoven thick copper chains connecting opposite precipices. Verdigris turquoise corrosion and glowing orange copper seams. Ancient workmanship, no modern machine parts. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-9f1b1f94-a180-441f-9147-b7bc2271c072.png",
+      "selectedPath": "./apps/web/public/hells/hell-28.png",
+      "sha256": "f21c4eed5b6d6b8bcd4160b26ed4163c8081ea59781bca4314804c8196ed1f41",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-9f1b1f94-a180-441f-9147-b7bc2271c072.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：古铜巨锁与交错铜链特征鲜明，铜绿与橙色火光区分材质，前景留空，无文字。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 3091459,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-29",
+      "name": "火象",
+      "label": "火象地狱",
+      "motif": "Huge living elephants formed from dark iron and streaming fire, moving through an ember-filled cavern valley.",
+      "file": "hells/hell-29.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 火象地狱; DO NOT render this title or any writing. Main scene motif: Huge living elephants formed from dark iron and streaming fire, moving through an ember-filled cavern valley. Emphasize several anatomically recognizable majestic ELEPHANTS in the midground, long trunks and broad ears, dark iron skin, streaming flame along backs, ember-lit tusks, a smoky cavern valley. No riders and no attacks. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-3f7bba39-9546-4d6f-a21a-7edd52eec7d0.png",
+      "selectedPath": "./apps/web/public/hells/hell-29.png",
+      "sha256": "d5436db3e00b89c49435c15b32ce98acd27d960dbae8094308a946e53d493c98",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-3f7bba39-9546-4d6f-a21a-7edd52eec7d0.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：火焰巨象群穿行洞谷，象鼻、象牙与宽耳清楚，黑铁肌理和火光细致，无攻击和伤害，前景留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2953742,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-30",
+      "name": "火狗",
+      "label": "火狗地狱",
+      "motif": "A pack of fierce iron dogs with ember-lit metallic fur and fire trailing from their bodies on black rocky ground.",
+      "file": "hells/hell-30.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 火狗地狱; DO NOT render this title or any writing. Main scene motif: A pack of fierce iron dogs with ember-lit metallic fur and fire trailing from their bodies on black rocky ground. Emphasize a moving pack of powerful DOGS, mastiff-like broad muzzles and folded ears to distinguish them from wolves, dark iron fur glowing with coals and fire trailing behind. Intact bodies and no prey or attacks. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-64fd80c8-a5a8-456a-b4fb-947b589e1a54.png",
+      "selectedPath": "./apps/web/public/hells/hell-30.png",
+      "sha256": "1e3f7c4c7abeec5307414055ebf1a86830f0332283235ff8517205a58f279f07",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-64fd80c8-a5a8-456a-b4fb-947b589e1a54.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：宽吻垂耳的火焰犬群体态清楚，奔跑方向明确，无捕猎或伤害，中央近景留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2933929,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-31",
+      "name": "火馬",
+      "label": "火马地狱",
+      "motif": "Fiery horses with dark metal bodies and flowing flame manes racing across a broad scorched valley.",
+      "file": "hells/hell-31.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 火马地狱; DO NOT render this title or any writing. Main scene motif: Fiery horses with dark metal bodies and flowing flame manes racing across a broad scorched valley. Emphasize a herd of recognizable HORSES in a gallop, slender equine heads, flowing fire manes and tails, dark iron bodies, hooves scattering sparks across black earth. No riders or battle. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-0a01ab59-45cf-4387-8412-2fbb8dda0cce.png",
+      "selectedPath": "./apps/web/public/hells/hell-31.png",
+      "sha256": "d7d9919f4850fea64bee9155b2873d5dca9584c173b754056eae1faeba17a708",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-0a01ab59-45cf-4387-8412-2fbb8dda0cce.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：火马群的马头、长腿、鬃尾火焰清晰，与犬象区别明显，无骑手、无战斗，前景留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2878907,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-32",
+      "name": "火牛",
+      "label": "火牛地狱",
+      "motif": "Colossal fire oxen with fiery horns and smoky bodies beneath towering red-black cliffs.",
+      "file": "hells/hell-32.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 火牛地狱; DO NOT render this title or any writing. Main scene motif: Colossal fire oxen with fiery horns and smoky bodies beneath towering red-black cliffs. Emphasize broad, heavy OXEN with powerful shoulders and curved fiery horns, glowing tongues of fire along their massive backs, smoky charcoal bodies under immense red-black cliffs. Distinct from horses and elephants. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-11d96e62-1c1d-4a60-8df5-64c7d972dde0.png",
+      "selectedPath": "./apps/web/public/hells/hell-32.png",
+      "sha256": "38a24d22c2e4207a60f229bc4a51ed2a3f4fd012bdb3955b98ecaa28872afad6",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "失败",
+          "error": "image generation failed: connection failed: error sending request"
+        },
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-11d96e62-1c1d-4a60-8df5-64c7d972dde0.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：火牛群的宽厚体型与弯曲火角鲜明，烟火形体完整，无攻击、无伤口，前景留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2756336,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-33",
+      "name": "火山",
+      "label": "火山地狱",
+      "motif": "An enormous volcano range, lava cascading through multiple vents, black basalt ridges under red smoke.",
+      "file": "hells/hell-33.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 火山地狱; DO NOT render this title or any writing. Main scene motif: An enormous volcano range, lava cascading through multiple vents, black basalt ridges under red smoke. Emphasize gigantic active volcanic calderas and multiple vents, crimson lava cascades threading terraced basalt ridges. Landscape-wide geological scale, no people near lava, no buildings as the main subject. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-2553a0c6-e25f-4c34-bf95-21ca10874107.png",
+      "selectedPath": "./apps/web/public/hells/hell-33.png",
+      "sha256": "7a9f0d2a9300e7106cedd81776892a73216813a525959b376590228f19ffb48f",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-2553a0c6-e25f-4c34-bf95-21ca10874107.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：多座巨型火山口与层叠玄武岩熔岩瀑布构成完整远景，无建筑人物，前景留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2944554,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-34",
+      "name": "火石",
+      "label": "火石地狱",
+      "motif": "Giant burning boulders suspended and tumbling over a scorched plain, hot cracks, drifting embers and volcanic dust.",
+      "file": "hells/hell-34.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 火石地狱; DO NOT render this title or any writing. Main scene motif: Giant burning boulders suspended and tumbling over a scorched plain, hot cracks, drifting embers and volcanic dust. Emphasize huge incandescent BOULDERS with glowing cracks descending diagonally across the panorama, some suspended in smoky air and others gouging the far scorched ground, hot stone and dust. A rain of stones, not merely a mountain range. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-ac982cdf-d152-48dc-833e-65e6ca2cc8a3.png",
+      "selectedPath": "./apps/web/public/hells/hell-34.png",
+      "sha256": "b04c69981ca84b6982486bdd0911a0592bd931407d5a352cafd8f301994d0335",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-ac982cdf-d152-48dc-833e-65e6ca2cc8a3.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：斜向坠落的灼热巨石、裂隙与扬尘为主要意象，与火山场景明确区别，无伤害，前景留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2882978,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-35",
+      "name": "火床",
+      "label": "火床地狱",
+      "motif": "Empty stone and iron bed-like platforms engulfed by flames, orange light reflecting in dark vaults.",
+      "file": "hells/hell-35.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 火床地狱; DO NOT render this title or any writing. Main scene motif: Empty stone and iron bed-like platforms engulfed by flames, orange light reflecting in dark vaults. Emphasize rows of clearly EMPTY ancient stone and iron BED-LIKE platforms with raised headboards, flames engulfing the platforms under deep black vaulted chambers. The beds are the central visual motif, no bodies. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-0ba9201c-d01c-4e91-be1d-5d34c230c1bc.png",
+      "selectedPath": "./apps/web/public/hells/hell-35.png",
+      "sha256": "9a7e407841eb255195314219c084776dd1d188c56a15760998386317a0927c37",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-0ba9201c-d01c-4e91-be1d-5d34c230c1bc.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：空铁床、石床及床头板清楚可辨，火焰与深拱廊纵深明确，无人物和受伤身体，近景留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2921458,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-36",
+      "name": "火梁",
+      "label": "火梁地狱",
+      "motif": "Immense burning beams forming bridges over a fire abyss, charred timber and glowing iron supports.",
+      "file": "hells/hell-36.png",
+      "named": true,
+      "source": "《地藏菩萨本愿经》地狱名号品第五",
+      "artistic": "依经文名号或意象所作的艺术示现；没有在经文未说处补配具体罪因。",
+      "prompt": "Use case: stylized-concept. Asset type: individual illustrated panoramic environment for a Buddhist scripture exploration website. Create ONE finished image, not a grid or contact sheet, in a very wide 2:1 panoramic composition, preferably 2048x1024. Scene title for context only: 火梁地狱; DO NOT render this title or any writing. Main scene motif: Immense burning beams forming bridges over a fire abyss, charred timber and glowing iron supports. Emphasize colossal burning wooden BEAMS crossing and bridging an abyss, charred timber grain and glowing iron supports, several overlapping spans in deep perspective. Bridges of beams, no houses or palace architecture. Reference image is STYLE ONLY: match its fine painted/anime epic environment rendering, rich natural texture, layered atmospheric distance, solemn scale and readable dramatic lighting. Do not copy the reference's woman, people, coastline composition or specific mountains. Build this distinct environment fully across the frame, with an empty dark stone viewing ledge in the lower central foreground for a separate live guide character to be placed later. Environment-only composition; any humans must be tiny, distant, clothed silhouettes and are optional. No Buddha or Bodhisattva, no main character, no statue, no temples of heaven, no golden palaces. Rich black iron, bronze, stone, fire, smoke, mineral and surface detail appropriate to this motif. Dignified symbolic suffering; no blood, no wounds, no dismemberment, no exposed flesh, no visible physical torture. No text, letters, numbers, labels, logos, symbols resembling writing, or watermarks.",
+      "method": "内置图像生成",
+      "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-8259a97d-6929-4ae7-946a-77ae5c9d2317.png",
+      "selectedPath": "./apps/web/public/hells/hell-36.png",
+      "sha256": "9f53f32e28031377b5bad99b0abc2bcf25289ca87276a5ac3f7426c0133bdf0a",
+      "visualReview": "通过",
+      "generationAttempts": [
+        {
+          "status": "成功",
+          "generatedPath": "[本机目录]/.codex/generated_images/01a24e8a-1dfb-7723-a8df-a0d1b2558586/exec-8259a97d-6929-4ae7-946a-77ae5c9d2317.png"
+        }
+      ],
+      "visualReviewNotes": "已实看：交错燃烧木梁跨越深渊，焦木纹与铁箍支撑清晰，小剪影仅作远处比例，前景留空。",
+      "width": 1774,
+      "height": 887,
+      "bytes": 2937941,
+      "aspectRatio": 2.0,
+      "selected": true,
+      "status": "完成"
+    },
+    {
+      "id": "hell-37",
+      "name": "火鷹",
+      "file": "apps/web/public/hells/hell-37.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：火鹰地狱。\n场景特征：Giant fire eagles wheeling above a black ravine, ember wings and orange feather-like fire trails.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-9b8a5af5-3f38-4c1f-8063-81dcca7b1847.png",
+      "sha256": "d5ed8558bd9cc50b7342a277ca8f1192aef753b7ba5b5fe4c2c62a4d0cd0c1bb",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 2951156,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "两只近处火鹰与远处群鹰悬于深峡，羽翼、火焰与黑岩材质清楚；前景石地留空。"
+      }
+    },
+    {
+      "id": "hell-38",
+      "name": "鋸牙",
+      "file": "apps/web/public/hells/hell-38.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：锯牙地狱。\n场景特征：A serrated toothlike canyon with giant ancient saws and pale stone tooth-shaped formations, no injured mouths.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-3b45cbe8-2b7a-420b-a491-f080cf44bac6.png",
+      "sha256": "f81648c23cf316476a32dd89d214df74f350c005714dbfb73491b529117f7572",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 3127516,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "齿状白色石柱与巨大铁锯构成峡谷，未表现受伤口腔；铁锯、石齿与层次均可辨。"
+      }
+    },
+    {
+      "id": "hell-39",
+      "name": "剝皮",
+      "file": "apps/web/public/hells/hell-39.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：剥皮地狱。\n场景特征：Empty hanging translucent robe-like veils and discarded husks of cloth in a harsh wind above dark stone; symbolic, no exposed flesh.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-dfe7066a-e124-45bc-8d71-ec1889d51ab8.png",
+      "sha256": "6a5e7db86d91f3b528fa6de5b3a26e89c0713661e83ce3357ecea143693b5409",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 3062288,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "空的半透明衣纱在铁架间飘动，以衣壳象征，不含裸露人体或伤口。"
+      }
+    },
+    {
+      "id": "hell-40",
+      "name": "飲血",
+      "file": "apps/web/public/hells/hell-40.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：饮血地狱。\n场景特征：Dark crimson pools and empty ancient vessels under red mist, symbolic monochrome red water with no wounds or feeding.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-614bebac-a73f-4aee-8cd5-a1793886ca99.png",
+      "sha256": "0779a08e7af20488e281b29cfbe4318bc702bf3171e17f39fe4f40d91ef59c82",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 2947788,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "暗红水域、瀑流与空铜器形成主体，没有人体、饮食动作或伤口。"
+      }
+    },
+    {
+      "id": "hell-41",
+      "name": "燒手",
+      "file": "apps/web/public/hells/hell-41.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：烧手地狱。\n场景特征：Hot bronze hand-shaped stone motifs and flames rising around empty platforms, distant indistinct silhouettes, no burning bodies close-up.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-a454400c-1f1f-44f0-803e-1a87e09a76cf.png",
+      "sha256": "dec126f56c3963aaf8f88d61651f101a0ed5a0de2002cf16708403901df42e62",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 3172636,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "手形铜质意象与空台座环绕火谷，明确为金属形制，不表现人体灼伤。"
+      }
+    },
+    {
+      "id": "hell-42",
+      "name": "倒刺",
+      "file": "apps/web/public/hells/hell-42.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：倒刺地狱。\n场景特征：Huge backward-curving iron barbs growing from black cliffs over a narrow fiery path, intricate dark metallic detail.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-fc59e06d-10a0-4d70-989f-5dd460b7f089.png",
+      "sha256": "8344b6e0a52a5db6e05986e7be2d49292fb796e75807890612e26d258c42bbe5",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 3284955,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "反向弯曲铁刺密布峡谷，两侧金属轮廓与中部通道清楚。"
+      },
+      "generationRetry": {
+        "failedCalls": 1,
+        "reason": "工具连接失败，重试后已成功"
+      }
+    },
+    {
+      "id": "hell-43",
+      "name": "火屋",
+      "file": "apps/web/public/hells/hell-43.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：火屋地狱。\n场景特征：Vast rows of ancient houses engulfed in orange flames, walls of fire and drifting sparks under a dark sky.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-3fd2bd32-0b86-4787-94dd-559c8ea1e325.png",
+      "sha256": "18a59d8ecf29677faf3b8f5ff42d5034dfe92702ec6d0863a90c773ef2f4d52e",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 2959322,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "成片古屋沿山谷燃烧，屋檐、墙面与火焰层次区分清楚，近景无人物。"
+      }
+    },
+    {
+      "id": "hell-44",
+      "name": "鐵屋",
+      "file": "apps/web/public/hells/hell-44.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：铁屋地狱。\n场景特征：An immense oppressive enclosure of black iron houses and walls glowing at their seams, maze-like corridors.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-a7e3ac22-1a2d-4ea8-851e-fca8c2d4e011.png",
+      "sha256": "dc3802fc3a7add9aac85b09fcb02804dd2e7829e7b17c7a98cce6d1ea4be8137",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 3090084,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "铁屋、铆钉、墙缝与迷宫式通道构成封闭景象，与火屋木构外观不同。"
+      },
+      "generationRetry": {
+        "failedCalls": 1,
+        "reason": "工具连接失败，重试后已成功"
+      }
+    },
+    {
+      "id": "hell-45",
+      "name": "火狼",
+      "file": "apps/web/public/hells/hell-45.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：火狼地狱。\n场景特征：Powerful wolves of iron and flame roaming a smoky mountainous valley, red fiery eyes, hot metallic pelts.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-8faaacfe-5a0f-4694-9828-576723562b1d.png",
+      "sha256": "ed1e0b48973dfa6498b8f42dc5080dc2ecbde181d2a1a4445307c71b028b5c23",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 3152883,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "多只铁火狼沿谷地巡行，尖耳、吻部、四肢和金属皮毛可辨，没有攻击人体。"
+      },
+      "generationRetry": {
+        "failedCalls": 1,
+        "reason": "工具连接失败，重试后已成功"
+      }
+    },
+    {
+      "id": "hell-46",
+      "name": "鐵圍山",
+      "file": "apps/web/public/hells/hell-46.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：铁围山示现。\n场景特征：An immense encircling range of black iron mountains with no sun or moon, narrow passage toward a distant crimson abyss.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-827dd7f1-7c08-457b-9d9d-7256606d9987.png",
+      "sha256": "1a12d5fb1499c716763957def50695a9c51a1ca6fba4695dbd94265d6f1f9a7d",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 2720955,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "黑铁山脉层层围合，远处红光照见窄谷，没有日月；前景保留站位。"
+      }
+    },
+    {
+      "id": "hell-47",
+      "name": "夜叉",
+      "file": "apps/web/public/hells/hell-47.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：夜叉示现。\n场景特征：Distant giant yaksha shadow guardians beyond black temple gates, empty ritual vessels and ember fog; no explicit flesh or eating.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-78f5f92b-d67e-44df-b0d3-14683435d3ee.png",
+      "sha256": "9f1622513f6a7a91de419194b62a954075b223c6246f853c573db75cf05b661e",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "edits": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit this existing 2:1 panoramic illustration. Change ONLY the tiny pale line of accidental pseudo-writing along the bottom center edge. Completely remove every letter-like mark there, and restore natural continuous dark stone texture with subtle orange reflected light. Keep all other architecture, two distant yaksha guardians, composition, lighting, colors, proportions and wide 2:1 dimensions unchanged. No text, no watermark, no signature anywhere. This is a clean game environment background.",
+          "input": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-5ae3e086-44b3-4469-866a-0691da913792.png",
+          "reason": "清除底部伪文字"
+        }
+      ],
+      "bytes": 2576350,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "巨大夜叉身影位于远门之后，近景空器皿与石地清楚；底部伪文字已通过局部修改完全清除。"
+      },
+      "generationRetry": {
+        "failedCalls": 1,
+        "reason": "工具连接失败，重试后已成功"
+      }
+    },
+    {
+      "id": "hell-48",
+      "name": "鑊湯",
+      "file": "apps/web/public/hells/hell-48.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：镬汤示现。\n场景特征：A cavern filled with enormous boiling iron cauldrons, roiling liquid, dense steam and copper-orange furnace glow; no bodies in liquid.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-38ebb211-ff34-42ad-b2e4-9f01026b444d.png",
+      "sha256": "7eead128af26632380a66646d6269c79c097c7f6b93036b7df2e4f547cd2521d",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 2966438,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "多层铁镬置于洞窟炉台，沸液与蒸汽清楚，不含液体中的人体。"
+      }
+    },
+    {
+      "id": "hell-49",
+      "name": "寒氷",
+      "file": "apps/web/public/hells/hell-49.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：寒冰示现。\n场景特征：An endless frozen underworld of blue-black ice, crystalline crevasses and biting frost fog under a lightless sky.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-ffb29cc4-0702-4fc1-8686-8dfbf4b0a136.png",
+      "sha256": "355d3accd76274086c5c055372b751337a0f5024f3e0871da771f32f1b5adee8",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 3035854,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "蓝黑冰壁、裂隙、冰晶和寒雾，色调与火热诸图显著区分，前景完整。"
+      }
+    },
+    {
+      "id": "hell-50",
+      "name": "飛𨪏鏫",
+      "file": "apps/web/public/hells/hell-50.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：飞𨪏鏫示现。\n场景特征：Ancient iron agricultural blades, spades and ploughshares flying through dark air above a black ravine; no modern weapons.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-96297003-56cb-458c-9ddd-4ac22bc3a134.png",
+      "sha256": "8011da752ee11382bcefa4e8e6c4cc4570ff17cebece4a428e7e58a1c308ca1c",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 2900492,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "古代铲、犁与农具形铁刃在谷上飞行，未使用现代枪炮；近景留空。"
+      }
+    },
+    {
+      "id": "hell-51",
+      "name": "撞擊",
+      "file": "apps/web/public/hells/hell-51.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：撞击示现。\n场景特征：Gigantic opposing iron rams and hammers looming over an empty narrow corridor, impact dust and sparks, no injured bodies.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-0f6d8c7b-b8fd-471e-9370-ff292066c4d4.png",
+      "sha256": "269c0a2206d64659b7a4254309b9e0aaf6ff1cce8e6474d1df29c89efcd44361",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 3243678,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "成列对向重槌与横向铁撞木构成通道，火星和尘雾表现冲击，不含受伤人体。"
+      }
+    },
+    {
+      "id": "hell-52",
+      "name": "鐵蛇",
+      "file": "apps/web/public/hells/hell-52.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：铁蛇示现。\n场景特征：Huge intertwined iron snakes coiled around dark cliffs and pillars, metallic scales and red heat glowing through joints.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-c66bd28a-9ca6-4514-8557-35c89c35be17.png",
+      "sha256": "806fcf0c3fd73229d2694fbb9032f4c867fafdf481918209e621e8a27d60b918",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "edits": [
+        {
+          "prompt": "只做局部修改，保持这张横向二比一史诗彩绘的岩山、火河、金属蛇身、光线、构图和下方空石地不变。给左右最近的两条盘绕铁蛇各补一个清楚可辨的蛇头，并以弯曲颈部自然连上现有蛇身。蛇头有收窄的口鼻、小眼睛和完整黑铁鳞片，闭嘴，无龙角、无腿。左侧蛇头从左方高石柱的蛇圈伸出，右侧蛇头从右方中景的蛇圈伸出。所有表面延续黑铁及红热缝隙质感，不增加人物、佛菩萨、文字、水印。保持同一画面和二比一尺寸。",
+          "input": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-76f334bf-8dc1-4559-ba6c-9f2779cdcd17.png",
+          "reason": "补上两处清楚可辨的蛇头，保持盘绕蛇身与背景构图"
+        }
+      ],
+      "failedEditAttempts": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit this existing 2:1 panoramic illustration of iron snakes. Keep the current rocky landscape, fire rivers, iron serpent coils around the pillars, camera, palette and empty foreground stone platform unchanged. The current image lacks identifiable snake heads. Add TWO clearly recognizable anatomically convincing SNAKE HEADS, naturally connected by curved necks to the nearest existing coils: one emerging from the left tall coil, the other emerging from the right midground coil. Heads have tapered snouts, visible small slit-pupil eyes, closed mouths, precise overlapping black iron scales with glowing red seams. They must look like immense serpents, not ribbons or pipes; no dragon horns, no legs, no humanoid face. Match the existing detailed epic painted-anime style, metal texture and lighting. Preserve the wide 2:1 dimensions, all open foreground space and every unrelated feature. No people, Buddha, bodhisattva, text, captions or watermark.",
+          "input": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-76f334bf-8dc1-4559-ba6c-9f2779cdcd17.png",
+          "count": 2,
+          "error": "工具连接失败，未生成新输出"
+        }
+      ],
+      "bytes": 2789770,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "最终图有两个清楚蛇头自然连接最近铁蛇，闭口、小眼、鳞片与红热缝隙可辨；不再仅有盘绕金属纹理。"
+      }
+    },
+    {
+      "id": "hell-53",
+      "name": "鐵騾",
+      "file": "apps/web/public/hells/hell-53.png",
+      "prompt": "用途：精细史诗彩绘场景，供《地藏经》游历网站作为可环视背景。参照已查看的婆罗门女业海图的精致彩绘、电影感空间纵深和铁铜石火的真实质感，保持彩绘而非雕塑、玩偶、粗糙低模。输出一张独立横向宽画幅，宽高比 2:1，不拼贴，不分格。广阔环视全景、地平线清楚、左右边缘自然延展，中景及远景体现宏大尺度。近景下方留一片平坦、安全、无人物的暗石站位，让网站另行叠加地藏菩萨。黑铁、风化铜、岩层的质感丰富，以可辨认的轮廓和局部明亮反光呈现，不能全黑。不要文字、标注、题字、水印、边框。不要佛、菩萨、光圈或任何前景人物。所有人的身影如确有需要只作极小远景剪影。不要受伤的人体、伤口、肢解、裸露、食人、露骨折磨。以器具、地貌、风、烟、火等象征苦境；并不补绘经文未指定的具体罪因。\n这一幅唯一的场景主题（名称只供理解，绝不可写在画上）：铁骡示现。\n场景特征：Sturdy iron mules, short manes and long ears, pulling heavy ancient loads across a black rocky furnace valley.",
+      "status": "通过",
+      "source": "[本机目录]/.codex/generated_images/01a24e82-284a-7bd2-9950-f78feb8caaf0/exec-61ed41ac-1e83-4369-abd6-cf606c5cdcd8.png",
+      "sha256": "9ffa446043203e24002ec5af4fd05dee146ccb0acdc372c1c4911f4888844234",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "bytes": 2994689,
+      "review": {
+        "viewedUsingViewImage": true,
+        "noTextObserved": true,
+        "noBuddhaOrBodhisattvaPaintedIntoBackground": true,
+        "noGraphicInjuryObserved": true,
+        "clearForegroundStandingSpace": true,
+        "observation": "长耳短鬃铁骡拖载古代重物，近、中、远多层队列，完整空石地可作人物站位。"
+      }
+    }
+  ]
+}

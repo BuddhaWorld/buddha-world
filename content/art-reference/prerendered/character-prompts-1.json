@@ -1,0 +1,18 @@
+[
+  {
+    "role": "shakyamuni",
+    "paths": [
+      "[本机目录]/Documents/Codex/2026-12-10/w/work/face-source/shakyamuni-detail.png",
+      "[本机目录]/Documents/Codex/2026-12-10/w/work/characters/shakyamuni/front.png"
+    ],
+    "prompt": "Create an ultra-detailed cinematic sacred character cutout for a high quality pre-rendered interactive Buddhist assembly. Primary reference 1 is the APPROVED FACE: preserve that exact compassionate East Asian face, lowered eyes, natural soft closed-lip smile, realistic skin, long earlobes and dark curled hair. Reference 2 specifies the complete seated body, ivory and gold embroidered silk robes, gentle teaching right hand and left hand resting in lap, broad double lotus seat. Recreate the full-body seated Shakyamuni Buddha with the approved face from reference 1, with exceptionally clear eyes, lips, fingers and intricate flowing real fabric. The result should look like exquisite cinematic photorealistic 3D rendering, alive and warm, NOT a monochrome statue, not plastic, not an illustration. Straight frontal view, no tilt, full silhouette entirely inside frame with 5 percent transparent margin around crown, hands and lotus base. Soft neutral illumination from front-left with subtle warm rim, no baked halo, no light beams, no glow cloud, no ground or drop shadow. TRANSPARENT background including inside open spaces. Large square output, aim for 4096 by 4096 pixels; face must have premium close-up clarity. No text, frame, watermark or background. Keep the body proportional with a broad peaceful seated silhouette."
+  },
+  {
+    "role": "guanyin",
+    "paths": [
+      "[本机目录]/Documents/Codex/2026-12-10/w/work/face-source/guanyin-detail.png",
+      "[本机目录]/Documents/Codex/2026-12-10/w/work/characters/guanyin/front.png"
+    ],
+    "prompt": "Create an ultra-detailed cinematic sacred character cutout for a high quality pre-rendered interactive Buddhist assembly. Reference 1 is the APPROVED FACE: exactly preserve this beautiful East Asian Guanyin face, gentle lowered eyes, rose lips with natural compassionate closed-mouth smile, lifelike soft skin, pearl-white flower crown, black hair and delicate earrings. Reference 2 defines full standing body, ivory embroidered silk robes with gold edges, layered flowing fabric, willow sprig held in right hand and white porcelain vase in left, small pale lotus beneath feet. Recreate this complete full-body figure using exactly the approved facial identity of reference 1. Straight frontal view with softly lowered gaze, upright pose, graceful full robes, separate detailed fingers, crisp beautiful face. Premium cinematic photorealistic 3D render appearance, alive and warm, not a statue or plastic doll. Transparent background, clean isolated silhouette with 6 percent margin around all objects; show complete crown, willow, feet, drapery and lotus. Soft neutral studio illumination from front-left with subtle warm rim. No baked halo or light beams, no glow, no scenery, no floor, no cast shadow. Portrait format, aim for 3072 by 4096 pixels, abundant face detail. No text or watermark."
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "status": "通过",
+  "sourceHash": "d902a9fd2fc33f6042e893e6b059f8ab0a01218234363d13005d36f723f84520",
+  "number": 6,
+  "title": "如來讚歎品第六",
+  "paragraphs": 19,
+  "sentences": 77,
+  "segments": 87,
+  "sections": 13,
+  "scenes": 1,
+  "distinctActors": 9,
+  "speakerCounts": {
+    "narrator": 8,
+    "shakyamuni": 69,
+    "puguang": 10
+  },
+  "quotedSegments": 1,
+  "scriptureHash": "8de19bb996be414832b7f5758a91c01b7d5ca3117a7d024bf8ff6c8a6e24eb5a",
+  "checks": [
+    "同底本逐字覆盖",
+    "段落及原句偏移",
+    "段落内逐字行号",
+    "嵌套引语角色",
+    "所有白话独立且非空",
+    "人物与资产引用",
+    "镜头与事件引用",
+    "每屏恢复进度一致",
+    "主佛与主要菩萨尺度保留"
+  ],
+  "artistic": [],
+  "browserReview": {
+    "status": "通过",
+    "checkedSegments": 87,
+    "report": "work/chapters-06-09-browser-report.json",
+    "screenshotsViewed": true,
+    "mobileViewport": [
+      390,
+      844
+    ]
+  }
+}

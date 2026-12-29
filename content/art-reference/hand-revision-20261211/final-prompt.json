@@ -1,0 +1,34 @@
+{
+  "mode": "内置 image_gen",
+  "date": "2026-12-11",
+  "prompt": "精确局部删除一根多余手指，不是增加或细化手指。\n图片1是要修改的完整佛陀透明立绘。图片2只是图片1膝上左手的放大图，帮助辨认错误。\n\n现图错误：膝上手有五根并排伸向左侧的手指，再加上方的拇指，共六指。必须删除最前方、画面最下缘、指尖最靠右的那根短小多余手指（完整图中指尖约在 x=560,y=857；放大图中约在 x=235,y=360）。把这根多余手指的位置恢复为自然连续的掌缘与下方衣料。不得残留第二个指尖、指甲、分叉或独立短肉条。\n\n删除后只剩四根并排手指：画面最下缘靠镜头的那根为食指，其后从下向上依次为中指、无名指、小指；另有上方一根拇指。总数严格为五。四根非拇指有四个指尖和三道指缝；最下缘的食指必须完整自然，中指略长，最后方小指最短。手腕朝右，指尖朝左，掌心向上。只做这个减去一指的局部修复。\n\n请输出图片1的完整正方形透明人物，不输出放大图或拼图。保留人物的面容、头发、另一只举起的手、金白衣饰纹样、腿、莲台、坐姿和完整构图。保持真正透明背景。不要文字标记。",
+  "userClarification": "纠正六指：删除最下缘多余短指，保留前排食指、后排中指无名指小指及独立拇指",
+  "references": [
+    "content/art-reference/hand-revision-20261211/edit-input.png",
+    "content/art-reference/hand-revision-20261211/edit-input-hand-detail.png"
+  ],
+  "latestUserFeedback": "把圈出的多余凸起与指甲样阴影修平，避免多一根手指的观感。",
+  "output": "apps/web/public/cast/prerendered/shakyamuni.png",
+  "outputSha256": "b289534cfc7cd780891eafaca0be5b8d184ca926fec5c46e152c90929137c14f",
+  "generatedSource": "[本机目录]/.codex/generated_images/01a25f11-a5db-7ee0-91ad-48ce50ed9caa/exec-85f2c41b-604c-46ae-91ed-b62c026fe29a.png",
+  "review": {
+    "nonThumbFingers": 4,
+    "thumbs": 1,
+    "frontToBack": [
+      "食指",
+      "中指",
+      "无名指",
+      "小指"
+    ],
+    "notes": "人工放大检查四个独立指尖，前排食指指腹连续；原圈中重复指甲样凸起消除。保留生成原始透明通道，未用代码重绘人物。",
+    "imageSize": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ]
+  }
+}

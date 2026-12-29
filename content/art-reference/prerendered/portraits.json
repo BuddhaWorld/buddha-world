@@ -1,0 +1,162 @@
+{
+  "shakyamuni": {
+    "file": "cast/prerendered/shakyamuni.png",
+    "aspect": 1,
+    "headY": 0.81,
+    "appearance": "温和低眉、自然微笑，螺发与肉髻，白金袈裟，结跏趺坐于莲台，右手说法。"
+  },
+  "guanyin": {
+    "file": "cast/prerendered/guanyin.png",
+    "aspect": 0.75,
+    "headY": 0.84,
+    "appearance": "慈和端雅面容，花冠与黑发，白衣金饰，持净瓶与柳枝，立于白莲。"
+  },
+  "ksitigarbha": {
+    "file": "cast/prerendered/ksitigarbha.png",
+    "aspect": 0.75,
+    "headY": 0.83,
+    "appearance": "僧形低眉微笑，青蓝与金色袈裟，持锡杖与宝珠，立于莲台。"
+  },
+  "manjushri": {
+    "file": "cast/prerendered/manjushri.png",
+    "aspect": 0.75,
+    "headY": 0.84,
+    "appearance": "清俊温和面容，金冠黑发，青绿白金衣饰，持粉莲，立于莲台。"
+  },
+  "samantabhadra": {
+    "file": "cast/prerendered/samantabhadra.png",
+    "aspect": 0.75,
+    "headY": 0.84,
+    "appearance": "慈祥微笑，金冠黑发，绛红与白金衣饰，双手持如意，立于白莲。"
+  },
+  "maitreya": {
+    "file": "cast/prerendered/maitreya.png",
+    "aspect": 0.75,
+    "headY": 0.84,
+    "appearance": "温和圆润面容，金冠黑发，浅青与白金衣饰，双手合掌，立于莲台。"
+  },
+  "akasagarbha": {
+    "file": "cast/prerendered/akasagarbha.png",
+    "aspect": 0.75,
+    "headY": 0.85,
+    "appearance": "柔和微笑，紫宝金冠，紫色与白金衣饰，持金色宝剑，立于莲台。",
+    "headX": 0.035
+  },
+  "maya": {
+    "file": "cast/prerendered/maya.png",
+    "aspect": 0.75,
+    "headY": 0.81,
+    "appearance": "端雅慈和面容，白金衣饰与花冠，双手轻放膝前，坐于莲台。"
+  },
+  "elder": {
+    "file": "cast/prerendered/elder.png",
+    "aspect": 0.75,
+    "headY": 0.84,
+    "height": 3.65,
+    "bottomPadding": 0.020718232044198894,
+    "appearance": "年轻长者子，保留青绿与白金衣饰，双膝跪地、双手合掌，温和仰望。"
+  },
+  "brahmin": {
+    "file": "cast/prerendered/brahmin.png",
+    "aspect": 0.75,
+    "headY": 0.86,
+    "height": 5.6,
+    "bottomPadding": 0.008287292817679558,
+    "appearance": "紫衣白金纱丽、花饰黑发，双手合掌，慈和微笑，双足立地。"
+  },
+  "guangmu": {
+    "file": "cast/prerendered/guangmu.png",
+    "aspect": 0.75,
+    "headY": 0.86,
+    "height": 5.6,
+    "bottomPadding": 0.015193370165745856,
+    "appearance": "红金衣裙、青蓝披帛、长辫，双手端供果，温和微笑。"
+  },
+  "arhat": {
+    "file": "cast/prerendered/arhat.png",
+    "aspect": 1.3333333333333333,
+    "headY": 0.85,
+    "height": 3.2,
+    "bottomPadding": 0.010128913443830571,
+    "appearance": "年长僧人，赭色袈裟，双腿盘坐于地面，慈和微笑。"
+  },
+  "brahmin-seated": {
+    "file": "cast/prerendered/brahmin-seated.png",
+    "aspect": 1.0,
+    "headY": 0.84,
+    "height": 3.6,
+    "bottomPadding": 0.0215311004784689,
+    "appearance": "紫衣白金纱丽、花饰黑发，盘腿坐于蒲席，闭目静念。"
+  },
+  "lion-buddha": {
+    "file": "cast/prerendered/lion-buddha.png",
+    "aspect": 0.751209398756047,
+    "headY": 0.87,
+    "height": 5.6,
+    "bottomPadding": 0.022805805114029024,
+    "appearance": "螺发长耳、绛红金锦袈裟，右手说法、左掌平展，温和微笑立地。"
+  },
+  "flower-buddha": {
+    "file": "cast/prerendered/flower-buddha.png",
+    "aspect": 0.7482758620689656,
+    "headY": 0.87,
+    "height": 5.6,
+    "bottomPadding": 0.01793103448275862,
+    "appearance": "白金粉色衣饰、双手执粉莲，慈和微笑，立于供台。"
+  },
+  "buddha-4": {
+    "file": "cast/prerendered/buddha-4.png",
+    "aspect": 0.751209398756047,
+    "headY": 0.82,
+    "height": 4.6,
+    "bottomPadding": 0.031098825155494125,
+    "appearance": "粉金莲纹袈裟，结跏趺坐于粉莲，温和微笑。"
+  },
+  "king-sarvajna": {
+    "file": "cast/prerendered/king-sarvajna.png",
+    "aspect": 0.75,
+    "headY": 0.87,
+    "height": 5.6,
+    "bottomPadding": 0.006906077348066298,
+    "appearance": "年轻国王，青蓝白金礼服、金冠，伸手论愿，温和微笑。"
+  },
+  "vow-king": {
+    "file": "cast/prerendered/vow-king.png",
+    "aspect": 0.75,
+    "headY": 0.87,
+    "height": 5.6,
+    "bottomPadding": 0.006215469613259668,
+    "appearance": "蓄须国王，绛红白金礼服、金冠，手置胸前，温和微笑。"
+  },
+  "wudu": {
+    "file": "cast/prerendered/wudu.png",
+    "aspect": 0.75,
+    "headY": 0.87,
+    "height": 5.6,
+    "bottomPadding": 0.013121546961325966,
+    "appearance": "青蓝黑发、青金甲胄与白金披帛，合掌微笑，足立石岸。"
+  },
+  "guangmu-child": {
+    "file": "cast/prerendered/guangmu-child.png",
+    "aspect": 1.3333333333333333,
+    "headY": 0.73,
+    "height": 1.8,
+    "bottomPadding": 0.007366482504604052,
+    "appearance": "短发婴儿，白金包被，安卧藤篮，篮底接触地面。"
+  },
+  "yuedili": {
+    "file": "cast/prerendered/yuedili.png",
+    "aspect": 0.6666666666666666,
+    "headY": 0.87,
+    "height": 5.6,
+    "bottomPadding": 0.005859375,
+    "appearance": "年长灰发妇人，紫红纱丽与墨绿金边披帛，双手轻握，慈和微笑。"
+  },
+  "buddha-4-mural": {
+    "file": "cast/prerendered/buddha-4-mural.png",
+    "aspect": 0.7517289073305671,
+    "headY": 0.78,
+    "height": 7.4,
+    "appearance": "清净莲华目如来壁画，暖赭灰泥墙面上的粉金矿物彩绘，固定供养形像。"
+  }
+}

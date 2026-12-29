@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-07",
+  "status": "通过",
+  "scope": "南赡部洲三维样板；其他场景进行回归检查，未在本轮逐处精修。",
+  "checks": [
+    "npm run verify",
+    "最终修改后的 npm run scene:validate 与 npm run build",
+    "node scripts/atlas-landscape-browser-check.mjs",
+    "TEST_URL=http://127.0.0.1:5173/ npm run test:e2e",
+    "node scripts/atlas-browser-check.mjs"
+  ],
+  "sceneCountChecked": 122,
+  "landscape": {
+    "status": "通过",
+    "checks": [
+      "南赡部洲专属地形、近景模型、材质和天空加载；视点高度正确；中文界面",
+      "环绕产生真实视差；台面漫游与四十二级石阶高度衔接",
+      "画卷与三维切换、刷新恢复、三类其他场景与重复入境无残留天空",
+      "手机专属取景、无横向溢出、触屏行走"
+    ],
+    "desktop": {
+      "state": {
+        "scene": "jambudvipa",
+        "visiting": true,
+        "walking": false,
+        "presentation": "space",
+        "artLoaded": true,
+        "skyLoaded": true,
+        "extent": 2400,
+        "groups": 9,
+        "scenes": 122,
+        "drawCalls": 52,
+        "triangles": 1161020,
+        "camera": [
+          0,
+          118,
+          218
+        ],
+        "errors": []
+      },
+      "timing": {
+        "frames": 117,
+        "seconds": 2.518700000017881,
+        "medianMs": 16.69999999999891,
+        "p95Ms": 50
+      }
+    },
+    "phone": {
+      "state": {
+        "scene": "jambudvipa",
+        "visiting": true,
+        "walking": false,
+        "presentation": "space",
+        "artLoaded": true,
+        "skyLoaded": true,
+        "extent": 2400,
+        "groups": 9,
+        "scenes": 122,
+        "drawCalls": 39,
+        "triangles": 1152444,
+        "camera": [
+          8,
+          127.00000000000003,
+          370
+        ],
+        "errors": []
+      },
+      "timing": {
+        "frames": 151,
+        "seconds": 2.5022999999880793,
+        "medianMs": 16.699999999999818,
+        "p95Ms": 16.700000000000728
+      }
+    },
+    "errors": [],
+    "warnings": [],
+    "failures": [],
+    "environment": "本机谷歌浏览器无界面运行；桌面 1600×1000、手机模拟 390×844；帧间隔仅为这次采样，不代表所有设备。",
+    "scope": "南赡部洲三维环境改造；未宣称与概念图达到同等美术质量。"
+  },
+  "assetRecord": "docs/ATLAS_LANDSCAPE_ASSETS.json",
+  "hashes": {
+    "packages/world-atlas/jambudvipa.ts": "e20d21aa4fa1e061b9334d4c8ba61d6b109193b3f357091dda339588245da40b",
+    "packages/world-atlas/models.ts": "80833ddb429d8015a9a7e2253dfe1a23a1cfc15e0b976e33bbb4e3b7ecc6631e",
+    "packages/world-atlas/viewer.ts": "cf77aca2a42835b52a5905d83722485afc4f63f36d689b9fc82aa2577cc5cc0d",
+    "packages/world-atlas/landscapes.ts": "27a9864efb0282ea44c6e0e42654f530c4465bb3c48e3fa4ccb97dd56f1c0894",
+    "apps/web/src/atlas.ts": "90871c34c26b91d320d5f103c7d479a75569bf6d86a1d5bbe982141cd8278e00",
+    "apps/web/src/atlas.css": "4df2e1c4493dc6b018e3f68ba5f645313d8253fe38deb7d20c8a44795534cb84"
+  },
+  "visualReview": [
+    "实际查看桌面全景、侧向环绕、台阶漫游与手机截图。",
+    "修正树下与塔台支撑、过高的台阶、相机限制及水面过亮。",
+    "古树、建筑、台阶、地形为网格；远树叶片、天空与云采用贴图。"
+  ],
+  "remaining": [
+    "自然枝形与树冠仍有程序化重复感。",
+    "山脊侵蚀、聚落细部和真实水面反射仍需深化。",
+    "本轮三维与二维概念图仍有明显美术质量差距。"
+  ],
+  "testMaintenance": "全地图旧检查仍断言繁体显示；按项目全简体界面要求，修正祇树给孤独园与如是我闻两处断言后，全量通过。"
+}
