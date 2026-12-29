@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "title": "十六微妙音声",
+  "artistic": "依第一品音声名目创作的声音意境；低钵、磬、弓弦、无词合声、合成低吼与远雷，不是历史声音复原，也不是玩家录音。",
+  "source": {
+    "file": "content/sutras/dizang-jing/chapters/01-daolitian/scripture.json",
+    "segmentIds": [
+      "dz01-pT13p0777c1205-c0189",
+      "dz01-pT13p0777c1205-c0265"
+    ]
+  },
+  "bed": {
+    "id": "assembly-bed",
+    "name": "法会底韵",
+    "src": "/soundscapes/assembly-bed.mp3",
+    "durationSeconds": 64.0,
+    "sha256": "c0f45af759bc129f70292166f75bff97d3cdda9a371bccd4257be0eb9b874b4b",
+    "bytes": 1025324
+  },
+  "tracks": [
+    {
+      "id": "giving",
+      "name": "檀波罗蜜音",
+      "description": "舒展的低钵与稀疏弦音",
+      "src": "/soundscapes/giving.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "f6e50609ae07d56e37a20a326b53cf8d9325d303b4934a1f4c50145140561000",
+      "bytes": 481580
+    },
+    {
+      "id": "discipline",
+      "name": "尸波罗蜜音",
+      "description": "沉静的铜磬，疏朗有序",
+      "src": "/soundscapes/discipline.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "8bf350b8c5709a5bb03d38245b6f4d2c9e632f6a03e517c77027563e506dfa56",
+      "bytes": 481580
+    },
+    {
+      "id": "patience",
+      "name": "羼提波罗蜜音",
+      "description": "缓缓铺开的低弓弦与温厚共鸣",
+      "src": "/soundscapes/patience.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "fae10c1cc3f6ba7b368ced354d1c74671ad716d98e6b1a3ef7c7d8edf84dec00",
+      "bytes": 481580
+    },
+    {
+      "id": "diligence",
+      "name": "毘离耶波罗蜜音",
+      "description": "克制而连贯的拨弦，伴轻磬",
+      "src": "/soundscapes/diligence.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "d9c2cd5d53f0460f1f491f77461dc4df2e30212d710b7360d37a3355e3334646",
+      "bytes": 481580
+    },
+    {
+      "id": "meditation",
+      "name": "禅波罗蜜音",
+      "description": "低钵长鸣，留有安静的气息",
+      "src": "/soundscapes/meditation.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "3a92fc0b1b0065cfec0ded1ab46fedc4c6a2529aa89d07c9ea8bffc3b7ef148d",
+      "bytes": 481580
+    },
+    {
+      "id": "prajna",
+      "name": "般若波罗蜜音",
+      "description": "清透高磬与淡淡的泛音",
+      "src": "/soundscapes/prajna.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "0e1381aac0a93ac857291cd630d1618abca9bb53fb7a98395369796b7864be2e",
+      "bytes": 481580
+    },
+    {
+      "id": "compassion",
+      "name": "慈悲音",
+      "description": "柔和无词合声与温暖弦音",
+      "src": "/soundscapes/compassion.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "733828574df1008d4cd3f9d2fd69b986c53f14194fc7951164562893e109d58c",
+      "bytes": 481580
+    },
+    {
+      "id": "joy",
+      "name": "喜舍音",
+      "description": "轻盈散落的弦音与小铃",
+      "src": "/soundscapes/joy.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "f06c1bf25561c22f014a3da64b3509b524e88cdb2d152fe8cdc2f190e9b2fb76",
+      "bytes": 481580
+    },
+    {
+      "id": "liberation",
+      "name": "解脱音",
+      "description": "向上舒展的长笛与开阔余韵",
+      "src": "/soundscapes/liberation.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "f716ab86e5e240c53655ff5ff0c04d955eedbb2d5702205ce595f81794f635fb",
+      "bytes": 481580
+    },
+    {
+      "id": "undefiled",
+      "name": "无漏音",
+      "description": "纯净的钵音与细微水滴般的磬声",
+      "src": "/soundscapes/undefiled.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "e05c9fc7cd63c8fa7239185cdacb60c0f1cbb723e74cfb0e7ce03216bec5ab26",
+      "bytes": 481580
+    },
+    {
+      "id": "wisdom",
+      "name": "智慧音",
+      "description": "明净而疏朗的磬与古琴般拨弦",
+      "src": "/soundscapes/wisdom.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "d18873cfc534ee1f1a09f516e7fb19bc1e5b0c2fcbf1b058abbfc0b3e2a242c3",
+      "bytes": 481580
+    },
+    {
+      "id": "great-wisdom",
+      "name": "大智慧音",
+      "description": "宽广弓弦、低钵与无词合声",
+      "src": "/soundscapes/great-wisdom.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "5b510b6d0740a0631d7df09637843044c9c80fb1a302dc2fcec2f0e40f853fa2",
+      "bytes": 481580
+    },
+    {
+      "id": "lion",
+      "name": "师子吼音",
+      "description": "低沉、缓起的吼鸣与胸腔共振",
+      "src": "/soundscapes/lion.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "229f2e7d4182719d637c0605da4974d49d93ca14179f0b1ce5eae73d946bc21d",
+      "bytes": 481580
+    },
+    {
+      "id": "great-lion",
+      "name": "大师子吼音",
+      "description": "更宽厚的低吼，带远处呼应",
+      "src": "/soundscapes/great-lion.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "cfda57772108eb8503623e4d9018d9e6fdea83e7860f2b27c4f3689a721faa51",
+      "bytes": 481580
+    },
+    {
+      "id": "thunder",
+      "name": "云雷音",
+      "description": "绵长的远雷，缓缓掠过云层",
+      "src": "/soundscapes/thunder.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "f3b8825ed89cdebce28aee6341ec22a76e1f72bfe7c40ab83d0cf0a81d92c6c5",
+      "bytes": 481580
+    },
+    {
+      "id": "great-thunder",
+      "name": "大云雷音",
+      "description": "层叠云雷与深远低频，柔和收束",
+      "src": "/soundscapes/great-thunder.mp3",
+      "durationSeconds": 30.0,
+      "sha256": "56e1d2227935cc735959e029a1279c31a49981e305af03dd28d2abb8680c8309",
+      "bytes": 481580
+    }
+  ]
+}

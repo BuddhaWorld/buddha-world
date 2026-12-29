@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "label": "参会仪轨合成领诵与伴诵",
+  "humanSources": 0,
+  "authorIncluded": false,
+  "entries": {
+    "body": {
+      "src": "/voices/ceremony/body.mp3",
+      "durationMs": 6773,
+      "text": "唵。修多唎。修多唎。修摩唎。修摩唎。娑婆诃。",
+      "synthetic": true,
+      "voices": 2,
+      "sha256": "04e556214753348e418011bbee1ab0c5fdbc1b4b0efef18715f5e840cfb9ee16",
+      "sources": [
+        {
+          "synthetic": true,
+          "profile": "lead",
+          "cacheId": "5389ac78a09ddbb9be0944366d9ce18da1809fe3be4081b546417ab33e22aade"
+        },
+        {
+          "synthetic": true,
+          "profile": "companion",
+          "cacheId": "0559999536b8f447e08aa85865de54cd12752eb0094bbe453183f9bbab4508c8"
+        }
+      ],
+      "dryDurationMs": 5923,
+      "sampleRate": 32000,
+      "channels": 2,
+      "peak": 0.7365624801663656
+    },
+    "speech": {
+      "src": "/voices/ceremony/speech.mp3",
+      "durationMs": 6515,
+      "text": "唵。修唎修唎。摩诃修唎。修修唎。萨婆诃。",
+      "synthetic": true,
+      "voices": 2,
+      "sha256": "a284409e0e74c40bc1ad483857214c9aad7660e6facc005083fd1b9c9b85dbfc",
+      "sources": [
+        {
+          "synthetic": true,
+          "profile": "lead",
+          "cacheId": "ac66a325214160584e8ece43fabbba5dffced40fd41346caadf69c5c349d337e"
+        },
+        {
+          "synthetic": true,
+          "profile": "companion",
+          "cacheId": "58d37a66905fdb95ba468a32c629c836d6ba6ed6ea8c46a58bf7d2aed0cfa558"
+        }
+      ],
+      "dryDurationMs": 5665,
+      "sampleRate": 32000,
+      "channels": 2,
+      "peak": 0.7712415931695927
+    },
+    "mind": {
+      "src": "/voices/ceremony/mind.mp3",
+      "durationMs": 3503,
+      "text": "唵。嚩日啰怛诃贺斛。",
+      "synthetic": true,
+      "voices": 2,
+      "sha256": "9ec53edf5675bcdb3d77002e050c9b1defccbbd00464b5060ba008b54cdcc966",
+      "sources": [
+        {
+          "synthetic": true,
+          "profile": "lead",
+          "cacheId": "34f6df9a65d467b738e39428d0cd78d80d56b363463a4576c023161e62d590ee"
+        },
+        {
+          "synthetic": true,
+          "profile": "companion",
+          "cacheId": "4369049a15e792e815cf0e842a0e9897af44b33ce0ee0815c71474daabfd5ea1"
+        }
+      ],
+      "dryDurationMs": 2653,
+      "sampleRate": 32000,
+      "channels": 2,
+      "peak": 0.813191866113696
+    },
+    "purification": {
+      "src": "/voices/ceremony/purification.mp3",
+      "durationMs": 8493,
+      "text": "唵。娑嚩。婆嚩秫驮。娑嚩达摩娑嚩。婆嚩秫度憾。",
+      "synthetic": true,
+      "voices": 2,
+      "sha256": "ac93e726b39b6ae1da32358dfece333b6432624b04ba7faac90bc26345069c95",
+      "sources": [
+        {
+          "synthetic": true,
+          "profile": "lead",
+          "cacheId": "9b96ea0142ec6105c78eea037a7476345bbfd4de566b8e435cc27022c156a851"
+        },
+        {
+          "synthetic": true,
+          "profile": "companion",
+          "cacheId": "fe70e673a26f6463279abd396f179c9af8cbb99ff0bcd9705dd888650e563d5d"
+        }
+      ],
+      "dryDurationMs": 7643,
+      "sampleRate": 32000,
+      "channels": 2,
+      "peak": 0.7840424757884743
+    },
+    "land": {
+      "src": "/voices/ceremony/land.mp3",
+      "durationMs": 7942,
+      "text": "南无三满哆。母驮喃。唵。度噜度噜。地尾。娑婆诃。",
+      "synthetic": true,
+      "voices": 2,
+      "sha256": "2ab17134624dabe28b271c08f9d2ac3d42130c52eeac622e73c8b4933efddc69",
+      "sources": [
+        {
+          "synthetic": true,
+          "profile": "lead",
+          "cacheId": "7212f6c321fbf501e200d943069a45fce4e9ed6a52e3638d297f8c3db4952b62"
+        },
+        {
+          "synthetic": true,
+          "profile": "companion",
+          "cacheId": "f5ac56566f5b83c0fc14d40a62e53ac1e76b80ea7e7c6183f91b1c0c69a33cec"
+        }
+      ],
+      "dryDurationMs": 7092,
+      "sampleRate": 32000,
+      "channels": 2,
+      "peak": 0.650313481756728
+    },
+    "opening": {
+      "src": "/voices/ceremony/opening.mp3",
+      "durationMs": 9661,
+      "text": "无上甚深微妙法，百千万劫难遭遇。我今见闻得受持，愿解如来真实义。",
+      "synthetic": true,
+      "voices": 2,
+      "sha256": "b71d26ff031c8f5d4b5776bef62fed6e0516245a52329fa31504b62538686e84",
+      "sources": [
+        {
+          "synthetic": true,
+          "profile": "lead",
+          "cacheId": "5e12965e75731c3a1fc320e0a74f1f5232837e36fbd5350ecac4a4fdabf06c4d"
+        },
+        {
+          "synthetic": true,
+          "profile": "companion",
+          "cacheId": "908f6c36b7aa2e50dcb82990f7e7512c0a7d3b8234cc6479a6894f0e3f1bacff"
+        }
+      ],
+      "dryDurationMs": 8811,
+      "sampleRate": 32000,
+      "channels": 2,
+      "peak": 0.7890930647000451
+    },
+    "dedication": {
+      "src": "/voices/ceremony/dedication.mp3",
+      "durationMs": 14184,
+      "text": "愿以此功德，庄严佛净土。上报四重恩，下济三涂苦。若有见闻者，悉发菩提心。尽此一报身，同生极乐国。",
+      "speechText": "愿以此功德，庄严佛净土。上报四重恩，下济三涂苦。若有见闻者，悉发菩提心。尽此一报身，同生极乐国。",
+      "pronunciationChanges": [],
+      "synthetic": true,
+      "voices": 2,
+      "sha256": "de940aa2ee71d8bb7b626dd86a0efaf23e45e8546016d1e583d5f8ebb38b2eba",
+      "sources": [
+        {
+          "synthetic": true,
+          "profile": "lead",
+          "cacheId": "1c238b92a79abd69dff7e0ba5c6f3d4f35ffb8d632f559b675606e355a0b0bc8"
+        },
+        {
+          "synthetic": true,
+          "profile": "companion",
+          "cacheId": "ee128ca6a1c4815120ff1271e08d4573a84882d95f289faac3d0e345e94bcd15"
+        }
+      ],
+      "dryDurationMs": 13334,
+      "sampleRate": 32000,
+      "channels": 2,
+      "peak": 0.6727497577667236,
+      "processVersion": "headroom-v2"
+    },
+    "welcome-a": {
+      "src": "/voices/ceremony/welcome-a.mp3",
+      "durationMs": 4809,
+      "text": "善友，欢迎来到法会。这边请坐。",
+      "speechText": "善友，欢迎来到法会。这边请坐。",
+      "pronunciationChanges": [],
+      "synthetic": true,
+      "voices": 1,
+      "sha256": "40de9c984766a3ab48ff62d27b7c55d706ef4553155622c405e2e0d1ac6bc3fb",
+      "sources": [
+        {
+          "synthetic": true,
+          "profile": "author",
+          "cacheId": "a04a5d067502f3ed662cbcf58ff3736507da4b81a3f5a9c9635f69062051acbb"
+        }
+      ],
+      "dryDurationMs": 3959,
+      "sampleRate": 32000,
+      "channels": 2,
+      "peak": 0.7000785118723699
+    },
+    "welcome-b": {
+      "src": "/voices/ceremony/welcome-b.mp3",
+      "durationMs": 4948,
+      "text": "佛陀即将说法，让我们一同恭敬聆听。",
+      "speechText": "佛陀即将说法，让我们一同恭敬聆听。",
+      "pronunciationChanges": [],
+      "synthetic": true,
+      "voices": 1,
+      "sha256": "e0ba12451bd6f24afac9b9bba2abbe64b24445316b492e37d0a1e98dd0bcd97f",
+      "sources": [
+        {
+          "synthetic": true,
+          "profile": "author",
+          "cacheId": "3d3ec8171f61768229af533deba008c61da90037d848af0a3f2fbde1671ddb75"
+        }
+      ],
+      "dryDurationMs": 4098,
+      "sampleRate": 32000,
+      "channels": 2,
+      "peak": 0.6999767282834042
+    },
+    "welcome-c": {
+      "src": "/voices/ceremony/welcome-c.mp3",
+      "durationMs": 5513,
+      "text": "阿弥陀佛。请安心入座，与大众一起听法。",
+      "speechText": "啊弥陀佛。请安心入座，与大众一起听法。",
+      "pronunciationChanges": [
+        "阿弥陀佛"
+      ],
+      "pronunciationTones": [
+        "啊弥陀佛/(a1)(mi2)(tuo2)(fo2)"
+      ],
+      "synthetic": true,
+      "voices": 1,
+      "sha256": "c6f1b8d743d46c761c5dbdb99d8c0452b7c68fd4bb900ac613afb4569655f064",
+      "sources": [
+        {
+          "synthetic": true,
+          "profile": "author",
+          "cacheId": "397d4e7205207360bd1f0aff7d67af578f16b8ddb5996538ff7802a395fa6596"
+        }
+      ],
+      "dryDurationMs": 4663,
+      "sampleRate": 32000,
+      "channels": 2,
+      "peak": 0.6740809082984924,
+      "processVersion": "headroom-v2"
+    },
+    "invite-opening": {
+      "src": "/voices/ceremony/invite-opening.mp3",
+      "durationMs": 10813,
+      "text": "请随大众一起诵念，也可以静心聆听。若愿留下自己的声音，稍后可选择录音，试听后再决定是否贡献给未来合声。",
+      "synthetic": true,
+      "voices": 1,
+      "sha256": "95a3c07c9a0559536e2cb3b569a905936967fe9b0d54a5a3001ffc8c37f5d561",
+      "sources": [
+        {
+          "synthetic": true,
+          "profile": "lead",
+          "cacheId": "f0ceee8e42009a6cdb75a1526f9a3b7c454e48c285a596a03cd8be232f340426"
+        }
+      ],
+      "dryDurationMs": 9963,
+      "sampleRate": 32000,
+      "channels": 2,
+      "peak": 0.7000595086183257
+    },
+    "invite-dedication": {
+      "src": "/voices/ceremony/invite-dedication.mp3",
+      "durationMs": 8971,
+      "text": "请随大众一同回向。愿意的善友，也可留下这一段真实诵声，整理后与未来的参会者一同共诵。",
+      "synthetic": true,
+      "voices": 1,
+      "sha256": "92aa1ce7d660e1c8751555b963bcb9cdcbcd407e1a6ccf41e12c64a647fc280a",
+      "sources": [
+        {
+          "synthetic": true,
+          "profile": "lead",
+          "cacheId": "f7d3cfc1845b07e53031889fc719bffe8a9e3f2a9011345520c877a61698114c"
+        }
+      ],
+      "dryDurationMs": 8121,
+      "sampleRate": 32000,
+      "channels": 2,
+      "peak": 0.699986550177506
+    }
+  },
+  "complete": true,
+  "authorWelcome": true,
+  "authorWelcomeLabel": "迎请采用作者授权的合成音色"
+}
